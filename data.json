@@ -1,5 +1,5 @@
 {
-	"last_update": "Thursday, 03-Dec-26 01:00:12 CET",
+	"last_update": "Friday, 04-Dec-26 01:00:11 CET",
 	"languages": [
 		"en",
 		"ar",
@@ -8944,7 +8944,8 @@
 						"nl": 2,
 						"pt_BR": 2,
 						"ru": 2,
-						"tr": 2
+						"tr": 2,
+						"zh": 2
 					}
 				},
 				"dijkstra": {
@@ -53554,6 +53555,11 @@
 						"en": 2,
 						"ko": 2,
 						"nl": 2
+					}
+				},
+				"kbd_mode": {
+					"status": {
+						"en": 2
 					}
 				},
 				"kbdinfo": {
