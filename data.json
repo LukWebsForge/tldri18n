@@ -1,5 +1,5 @@
 {
-	"last_update": "Friday, 04-Dec-26 01:00:11 CET",
+	"last_update": "Saturday, 05-Dec-26 01:00:12 CET",
 	"languages": [
 		"en",
 		"ar",
@@ -4421,6 +4421,7 @@
 						"id": 2,
 						"it": 2,
 						"ko": 2,
+						"ru": 2,
 						"zh": 2
 					}
 				},
@@ -4432,6 +4433,7 @@
 						"id": 2,
 						"it": 2,
 						"ko": 2,
+						"ru": 2,
 						"zh": 2
 					}
 				},
@@ -4439,12 +4441,14 @@
 					"status": {
 						"en": 2,
 						"it": 2,
-						"ko": 2
+						"ko": 2,
+						"ru": 2
 					}
 				},
 				"brew-deps": {
 					"status": {
-						"en": 2
+						"en": 2,
+						"ru": 2
 					}
 				},
 				"brew-info": {
@@ -4454,7 +4458,8 @@
 						"es": 2,
 						"it": 2,
 						"ko": 2,
-						"nl": 2
+						"nl": 2,
+						"ru": 2
 					}
 				},
 				"brew-install": {
@@ -4463,6 +4468,7 @@
 						"id": 2,
 						"it": 2,
 						"ko": 2,
+						"ru": 2,
 						"zh": 2
 					}
 				},
@@ -4470,7 +4476,8 @@
 					"status": {
 						"en": 2,
 						"it": 2,
-						"ko": 2
+						"ko": 2,
+						"ru": 2
 					}
 				},
 				"brew-list": {
@@ -4479,6 +4486,7 @@
 						"id": 1,
 						"it": 2,
 						"ko": 1,
+						"ru": 2,
 						"zh": 2
 					}
 				},
@@ -4487,14 +4495,16 @@
 						"en": 2,
 						"id": 2,
 						"it": 2,
-						"ko": 2
+						"ko": 2,
+						"ru": 2
 					}
 				},
 				"brew-reinstall": {
 					"status": {
 						"en": 2,
 						"it": 2,
-						"ko": 2
+						"ko": 2,
+						"ru": 2
 					}
 				},
 				"brew-remove": {
@@ -4596,21 +4606,24 @@
 						"en": 2,
 						"id": 2,
 						"it": 2,
-						"ko": 2
+						"ko": 2,
+						"ru": 2
 					}
 				},
 				"brew-services": {
 					"status": {
 						"en": 2,
 						"it": 2,
-						"ko": 2
+						"ko": 2,
+						"ru": 2
 					}
 				},
 				"brew-tap": {
 					"status": {
 						"en": 2,
 						"it": 2,
-						"ko": 2
+						"ko": 2,
+						"ru": 2
 					}
 				},
 				"brew-uninstall": {
@@ -4629,14 +4642,16 @@
 					"status": {
 						"en": 2,
 						"it": 2,
-						"ko": 2
+						"ko": 2,
+						"ru": 2
 					}
 				},
 				"brew-upgrade": {
 					"status": {
 						"en": 2,
 						"it": 1,
-						"ko": 1
+						"ko": 1,
+						"ru": 2
 					}
 				},
 				"brittany": {
@@ -16399,13 +16414,13 @@
 				"git-reflog": {
 					"status": {
 						"en": 2,
-						"es": 2,
-						"fr": 2,
-						"it": 2,
-						"ja": 2,
-						"ko": 2,
-						"nl": 2,
-						"tr": 2
+						"es": 1,
+						"fr": 1,
+						"it": 1,
+						"ja": 1,
+						"ko": 1,
+						"nl": 1,
+						"tr": 1
 					}
 				},
 				"git-release": {
@@ -16521,7 +16536,8 @@
 						"ja": 2,
 						"ko": 2,
 						"pt_BR": 2,
-						"tr": 2
+						"tr": 2,
+						"zh": 2
 					}
 				},
 				"git-rev-list": {
@@ -16791,7 +16807,8 @@
 						"ko": 2,
 						"nl": 2,
 						"pt_BR": 2,
-						"tr": 2
+						"tr": 2,
+						"zh": 2
 					}
 				},
 				"git-status": {
@@ -17175,7 +17192,8 @@
 				},
 				"glab-ci": {
 					"status": {
-						"en": 2
+						"en": 2,
+						"ru": 2
 					}
 				},
 				"glab-co": {
@@ -17227,7 +17245,8 @@
 				},
 				"glab-config": {
 					"status": {
-						"en": 2
+						"en": 2,
+						"ru": 2
 					}
 				},
 				"glab-issue": {
@@ -17239,7 +17258,8 @@
 				},
 				"glab-label": {
 					"status": {
-						"en": 2
+						"en": 2,
+						"ru": 2
 					}
 				},
 				"glab-mr": {
@@ -17286,17 +17306,20 @@
 				},
 				"glab-schedule": {
 					"status": {
-						"en": 2
+						"en": 2,
+						"ru": 2
 					}
 				},
 				"glab-ssh-key": {
 					"status": {
-						"en": 2
+						"en": 2,
+						"ru": 2
 					}
 				},
 				"glab-variable": {
 					"status": {
-						"en": 2
+						"en": 2,
+						"ru": 2
 					}
 				},
 				"gladtex": {
@@ -23630,7 +23653,8 @@
 				"kubectl-config": {
 					"status": {
 						"en": 2,
-						"ko": 2
+						"ko": 2,
+						"ru": 2
 					}
 				},
 				"kubectl-cordon": {
@@ -23673,7 +23697,8 @@
 					"status": {
 						"de": 2,
 						"en": 2,
-						"ko": 2
+						"ko": 2,
+						"ru": 2
 					}
 				},
 				"kubectl-diff": {
@@ -23703,7 +23728,8 @@
 				"kubectl-exec": {
 					"status": {
 						"en": 2,
-						"ko": 2
+						"ko": 2,
+						"ru": 2
 					}
 				},
 				"kubectl-explain": {
@@ -23749,7 +23775,8 @@
 						"de": 1,
 						"en": 2,
 						"es": 2,
-						"ko": 2
+						"ko": 2,
+						"ru": 2
 					}
 				},
 				"kubectl-patch": {
@@ -23767,7 +23794,8 @@
 				"kubectl-port-forward": {
 					"status": {
 						"en": 2,
-						"ko": 2
+						"ko": 2,
+						"ru": 2
 					}
 				},
 				"kubectl-proxy": {
@@ -23786,20 +23814,23 @@
 					"status": {
 						"de": 2,
 						"en": 2,
-						"ko": 2
+						"ko": 2,
+						"ru": 2
 					}
 				},
 				"kubectl-run": {
 					"status": {
 						"de": 2,
 						"en": 2,
-						"ko": 2
+						"ko": 2,
+						"ru": 2
 					}
 				},
 				"kubectl-scale": {
 					"status": {
 						"en": 2,
-						"ko": 2
+						"ko": 2,
+						"ru": 2
 					}
 				},
 				"kubectl-set": {
@@ -39489,6 +39520,11 @@
 						"ko": 2
 					}
 				},
+				"terraform-force-unlock": {
+					"status": {
+						"en": 2
+					}
+				},
 				"terraform-get": {
 					"status": {
 						"en": 2
@@ -39562,6 +39598,11 @@
 					"status": {
 						"en": 2,
 						"ko": 2
+					}
+				},
+				"terraform-test": {
+					"status": {
+						"en": 2
 					}
 				},
 				"terraform-untaint": {
@@ -68691,8 +68732,8 @@
 				"log": {
 					"status": {
 						"en": 2,
-						"it": 2,
-						"ko": 2
+						"it": 1,
+						"ko": 1
 					}
 				},
 				"look": {
