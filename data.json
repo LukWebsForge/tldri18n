@@ -1,5 +1,5 @@
 {
-	"last_update": "Saturday, 05-Dec-26 01:00:12 CET",
+	"last_update": "Sunday, 06-Dec-26 01:00:12 CET",
 	"languages": [
 		"en",
 		"ar",
@@ -25902,7 +25902,8 @@
 				},
 				"markitdown": {
 					"status": {
-						"en": 2
+						"en": 2,
+						"ko": 2
 					}
 				},
 				"masscan": {
@@ -45992,7 +45993,7 @@
 				"es": 32,
 				"fa": 4,
 				"fi": 8,
-				"fr": 14,
+				"fr": 13,
 				"he": 3,
 				"hi": 5,
 				"id": 8,
@@ -46009,7 +46010,7 @@
 				"pt_BR": 11,
 				"pt_PT": 4,
 				"ro": 3,
-				"ru": 8,
+				"ru": 9,
 				"si": 3,
 				"sr": 3,
 				"sv": 3,
@@ -47011,7 +47012,8 @@
 				},
 				"apt-autoremove": {
 					"status": {
-						"en": 2
+						"en": 2,
+						"ru": 2
 					}
 				},
 				"apt-cache": {
@@ -47034,7 +47036,8 @@
 				},
 				"apt-clean": {
 					"status": {
-						"en": 2
+						"en": 2,
+						"ru": 2
 					}
 				},
 				"apt-clone": {
@@ -47044,6 +47047,7 @@
 						"es": 2,
 						"it": 2,
 						"ko": 2,
+						"ru": 2,
 						"zh": 2
 					}
 				},
@@ -47122,7 +47126,8 @@
 						"en": 2,
 						"es": 2,
 						"it": 2,
-						"ko": 2
+						"ko": 2,
+						"ru": 2
 					}
 				},
 				"apt-mark": {
@@ -47154,27 +47159,32 @@
 				},
 				"apt-purge": {
 					"status": {
-						"en": 2
+						"en": 2,
+						"ru": 2
 					}
 				},
 				"apt-reinstall": {
 					"status": {
-						"en": 2
+						"en": 2,
+						"ru": 2
 					}
 				},
 				"apt-remove": {
 					"status": {
-						"en": 2
+						"en": 2,
+						"ru": 2
 					}
 				},
 				"apt-show": {
 					"status": {
-						"en": 2
+						"en": 2,
+						"ru": 2
 					}
 				},
 				"apt-update": {
 					"status": {
-						"en": 2
+						"en": 2,
+						"ru": 2
 					}
 				},
 				"aptitude": {
@@ -47188,6 +47198,7 @@
 						"ko": 2,
 						"pl": 2,
 						"pt_BR": 2,
+						"ru": 2,
 						"ta": 2,
 						"tr": 2,
 						"uk": 2,
@@ -63065,6 +63076,11 @@
 					"status": {
 						"en": 2,
 						"ko": 2
+					}
+				},
+				"virt-convert": {
+					"status": {
+						"en": 2
 					}
 				},
 				"virt-install": {
