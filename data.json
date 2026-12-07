@@ -1,5 +1,5 @@
 {
-	"last_update": "Sunday, 06-Dec-26 01:00:12 CET",
+	"last_update": "Monday, 07-Dec-26 01:00:13 CET",
 	"languages": [
 		"en",
 		"ar",
@@ -2377,6 +2377,7 @@
 					"status": {
 						"de": 1,
 						"en": 2,
+						"es": 2,
 						"fr": 1,
 						"id": 1,
 						"it": 2,
@@ -2935,6 +2936,11 @@
 						"ko": 2,
 						"lo": 2,
 						"pt_BR": 2
+					}
+				},
+				"aws-dms": {
+					"status": {
+						"en": 2
 					}
 				},
 				"aws-dynamodb": {
@@ -3966,6 +3972,31 @@
 					"status": {
 						"en": 2,
 						"ko": 2
+					}
+				},
+				"bcftools-index": {
+					"status": {
+						"en": 2
+					}
+				},
+				"bcftools-norm": {
+					"status": {
+						"en": 2
+					}
+				},
+				"bcftools-query": {
+					"status": {
+						"en": 2
+					}
+				},
+				"bcftools-stats": {
+					"status": {
+						"en": 2
+					}
+				},
+				"bcftools-view": {
+					"status": {
+						"en": 2
 					}
 				},
 				"bcomps": {
@@ -6471,6 +6502,7 @@
 				"cheat": {
 					"status": {
 						"en": 2,
+						"es": 2,
 						"ko": 2,
 						"nl": 2
 					}
@@ -6478,6 +6510,7 @@
 				"cheatshh": {
 					"status": {
 						"en": 2,
+						"es": 2,
 						"ko": 2,
 						"nl": 2
 					}
@@ -9249,6 +9282,16 @@
 						"ru": 2
 					}
 				},
+				"docker-buildx-history": {
+					"status": {
+						"en": 2
+					}
+				},
+				"docker-buildx-imagetools": {
+					"status": {
+						"en": 2
+					}
+				},
 				"docker-buildx-inspect": {
 					"status": {
 						"en": 2,
@@ -9573,7 +9616,8 @@
 				},
 				"docker-container-restart": {
 					"status": {
-						"en": 2
+						"en": 2,
+						"es": 2
 					}
 				},
 				"docker-container-rm": {
@@ -17265,6 +17309,7 @@
 				"glab-mr": {
 					"status": {
 						"en": 2,
+						"es": 2,
 						"ko": 1,
 						"ru": 2
 					}
@@ -17308,6 +17353,11 @@
 					"status": {
 						"en": 2,
 						"ru": 2
+					}
+				},
+				"glab-snippet": {
+					"status": {
+						"en": 2
 					}
 				},
 				"glab-ssh-key": {
@@ -18045,7 +18095,7 @@
 				"grafana-cli-admin": {
 					"status": {
 						"en": 2,
-						"ko": 2
+						"ko": 1
 					}
 				},
 				"grafana-cli-plugins": {
@@ -37417,6 +37467,7 @@
 					"status": {
 						"ar": 2,
 						"en": 2,
+						"fr": 2,
 						"hi": 1,
 						"ko": 2,
 						"ru": 2,
@@ -38267,6 +38318,7 @@
 				"soffice": {
 					"status": {
 						"en": 2,
+						"es": 2,
 						"ko": 2,
 						"nl": 2
 					}
@@ -48595,6 +48647,7 @@
 					"status": {
 						"de": 2,
 						"en": 2,
+						"es": 2,
 						"fr": 2,
 						"id": 2,
 						"ko": 2,
@@ -49920,6 +49973,11 @@
 						"pt_BR": 2
 					}
 				},
+				"dont-starve-together": {
+					"status": {
+						"en": 2
+					}
+				},
 				"dos2unix": {
 					"status": {
 						"ca": 1,
@@ -50075,6 +50133,7 @@
 				"e2fsck": {
 					"status": {
 						"en": 2,
+						"es": 2,
 						"ko": 1,
 						"nl": 2
 					}
@@ -50741,6 +50800,16 @@
 						"en": 2
 					}
 				},
+				"flatpak-permissions": {
+					"status": {
+						"en": 2
+					}
+				},
+				"flatpak-pin": {
+					"status": {
+						"en": 2
+					}
+				},
 				"flatpak-ps": {
 					"status": {
 						"en": 2
@@ -50774,6 +50843,11 @@
 					}
 				},
 				"flatpak-remotes": {
+					"status": {
+						"en": 2
+					}
+				},
+				"flatpak-repair": {
 					"status": {
 						"en": 2
 					}
@@ -51086,6 +51160,11 @@
 						"en": 2,
 						"it": 2,
 						"ko": 2
+					}
+				},
+				"garrys-mod": {
+					"status": {
+						"en": 2
 					}
 				},
 				"gbp": {
@@ -54929,6 +55008,11 @@
 					"status": {
 						"en": 2,
 						"it": 2
+					}
+				},
+				"lxd": {
+					"status": {
+						"en": 2
 					}
 				},
 				"lxi": {
@@ -59294,6 +59378,7 @@
 				"rename.util": {
 					"status": {
 						"en": 2,
+						"es": 2,
 						"nl": 2
 					}
 				},
@@ -63070,6 +63155,11 @@
 						"es": 2,
 						"ko": 2,
 						"pl": 2
+					}
+				},
+				"virt-admin": {
+					"status": {
+						"en": 2
 					}
 				},
 				"virt-clone": {
