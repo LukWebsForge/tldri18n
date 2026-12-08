@@ -1,5 +1,5 @@
 {
-	"last_update": "Monday, 07-Dec-26 01:00:13 CET",
+	"last_update": "Tuesday, 08-Dec-26 01:00:15 CET",
 	"languages": [
 		"en",
 		"ar",
@@ -38011,6 +38011,11 @@
 						"nl": 2
 					}
 				},
+				"shuffledns": {
+					"status": {
+						"en": 2
+					}
+				},
 				"siege": {
 					"status": {
 						"en": 2,
@@ -47237,6 +47242,16 @@
 					"status": {
 						"en": 2,
 						"ru": 2
+					}
+				},
+				"apt-why": {
+					"status": {
+						"en": 2
+					}
+				},
+				"apt-why-not": {
+					"status": {
+						"en": 2
 					}
 				},
 				"aptitude": {
