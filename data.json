@@ -1,5 +1,5 @@
 {
-	"last_update": "Wednesday, 09-Dec-26 01:00:11 CET",
+	"last_update": "Thursday, 10-Dec-26 01:00:11 CET",
 	"languages": [
 		"en",
 		"ar",
@@ -37952,6 +37952,7 @@
 					"status": {
 						"bs": 1,
 						"en": 2,
+						"es": 2,
 						"ko": 1,
 						"nl": 2,
 						"ta": 1
@@ -39679,6 +39680,16 @@
 						"ko": 2
 					}
 				},
+				"terraform-metadata": {
+					"status": {
+						"en": 2
+					}
+				},
+				"terraform-modules": {
+					"status": {
+						"en": 2
+					}
+				},
 				"terraform-output": {
 					"status": {
 						"en": 2,
@@ -41364,6 +41375,7 @@
 				"unlink": {
 					"status": {
 						"en": 2,
+						"es": 2,
 						"ko": 2,
 						"nl": 2,
 						"zh": 2
@@ -46144,7 +46156,7 @@
 				"sr": 3,
 				"sv": 3,
 				"sw": 3,
-				"ta": 6,
+				"ta": 5,
 				"th": 3,
 				"tr": 7,
 				"uk": 4,
@@ -47139,6 +47151,11 @@
 						"zh_TW": 2
 					}
 				},
+				"apt-autoclean": {
+					"status": {
+						"en": 2
+					}
+				},
 				"apt-autoremove": {
 					"status": {
 						"en": 2,
@@ -47163,6 +47180,11 @@
 						"zh": 2
 					}
 				},
+				"apt-changelog": {
+					"status": {
+						"en": 2
+					}
+				},
 				"apt-clean": {
 					"status": {
 						"en": 2,
@@ -47178,6 +47200,11 @@
 						"ko": 2,
 						"ru": 2,
 						"zh": 2
+					}
+				},
+				"apt-download": {
+					"status": {
+						"en": 2
 					}
 				},
 				"apt-file": {
@@ -47196,6 +47223,11 @@
 						"ru": 2,
 						"uk": 2,
 						"zh": 2
+					}
+				},
+				"apt-full-upgrade": {
+					"status": {
+						"en": 2
 					}
 				},
 				"apt-get": {
@@ -47304,16 +47336,31 @@
 						"ru": 2
 					}
 				},
+				"apt-search": {
+					"status": {
+						"en": 2
+					}
+				},
 				"apt-show": {
 					"status": {
 						"en": 2,
 						"ru": 2
 					}
 				},
+				"apt-showsrc": {
+					"status": {
+						"en": 2
+					}
+				},
 				"apt-update": {
 					"status": {
 						"en": 2,
 						"ru": 2
+					}
+				},
+				"apt-upgrade": {
+					"status": {
+						"en": 2
 					}
 				},
 				"apt-why": {
@@ -48328,6 +48375,7 @@
 						"it": 2,
 						"ko": 2,
 						"pt_BR": 2,
+						"ru": 2,
 						"zh": 2
 					}
 				},
@@ -48337,7 +48385,8 @@
 						"es": 2,
 						"it": 2,
 						"ko": 2,
-						"pt_BR": 2
+						"pt_BR": 2,
+						"ru": 2
 					}
 				},
 				"btrfs-check": {
@@ -48347,7 +48396,8 @@
 						"fr": 2,
 						"it": 2,
 						"ko": 2,
-						"pt_BR": 2
+						"pt_BR": 2,
+						"ru": 2
 					}
 				},
 				"btrfs-device": {
@@ -48358,6 +48408,7 @@
 						"it": 2,
 						"ko": 2,
 						"pt_BR": 2,
+						"ru": 2,
 						"zh": 2
 					}
 				},
@@ -48369,6 +48420,7 @@
 						"it": 2,
 						"ko": 1,
 						"pt_BR": 1,
+						"ru": 2,
 						"zh": 1
 					}
 				},
@@ -48379,7 +48431,8 @@
 						"fr": 2,
 						"it": 2,
 						"ko": 2,
-						"pt_BR": 2
+						"pt_BR": 2,
+						"ru": 2
 					}
 				},
 				"btrfs-property": {
@@ -48388,12 +48441,14 @@
 						"es": 1,
 						"it": 1,
 						"ko": 1,
-						"pt_BR": 1
+						"pt_BR": 1,
+						"ru": 2
 					}
 				},
 				"btrfs-receive": {
 					"status": {
-						"en": 2
+						"en": 2,
+						"ru": 2
 					}
 				},
 				"btrfs-rescue": {
@@ -48403,7 +48458,8 @@
 						"fr": 2,
 						"it": 2,
 						"ko": 2,
-						"pt_BR": 2
+						"pt_BR": 2,
+						"ru": 2
 					}
 				},
 				"btrfs-restore": {
@@ -48413,7 +48469,8 @@
 						"fr": 2,
 						"it": 2,
 						"ko": 2,
-						"pt_BR": 2
+						"pt_BR": 2,
+						"ru": 2
 					}
 				},
 				"btrfs-scrub": {
@@ -48424,12 +48481,14 @@
 						"it": 2,
 						"ko": 2,
 						"pt_BR": 2,
+						"ru": 2,
 						"zh": 2
 					}
 				},
 				"btrfs-send": {
 					"status": {
-						"en": 2
+						"en": 2,
+						"ru": 2
 					}
 				},
 				"btrfs-subvolume": {
@@ -48440,6 +48499,7 @@
 						"it": 2,
 						"ko": 2,
 						"pt_BR": 2,
+						"ru": 2,
 						"zh": 2
 					}
 				},
@@ -48450,7 +48510,8 @@
 						"fr": 2,
 						"it": 2,
 						"ko": 2,
-						"pt_BR": 2
+						"pt_BR": 2,
+						"ru": 2
 					}
 				},
 				"bully": {
@@ -59824,6 +59885,11 @@
 						"en": 2
 					}
 				},
+				"runc": {
+					"status": {
+						"en": 2
+					}
+				},
 				"runcon": {
 					"status": {
 						"en": 2,
@@ -61734,6 +61800,11 @@
 						"en": 2,
 						"ko": 1,
 						"pl": 1
+					}
+				},
+				"systemd-analyze-calendar": {
+					"status": {
+						"en": 2
 					}
 				},
 				"systemd-ask-password": {
