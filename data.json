@@ -1,5 +1,5 @@
 {
-	"last_update": "Thursday, 10-Dec-26 01:00:11 CET",
+	"last_update": "Friday, 11-Dec-26 01:00:11 CET",
 	"languages": [
 		"en",
 		"ar",
@@ -791,7 +791,7 @@
 				"ml": 4,
 				"nb": 4,
 				"ne": 4,
-				"nl": 23,
+				"nl": 25,
 				"no": 4,
 				"pl": 6,
 				"pt_BR": 13,
@@ -1973,6 +1973,7 @@
 						"id": 2,
 						"it": 2,
 						"ko": 2,
+						"nl": 2,
 						"ru": 2
 					}
 				},
@@ -1985,6 +1986,7 @@
 						"id": 2,
 						"it": 2,
 						"ko": 2,
+						"nl": 2,
 						"ru": 2,
 						"zh": 2
 					}
@@ -1998,6 +2000,7 @@
 						"id": 2,
 						"it": 2,
 						"ko": 2,
+						"nl": 2,
 						"ru": 2
 					}
 				},
@@ -2008,6 +2011,7 @@
 						"id": 2,
 						"it": 2,
 						"ko": 2,
+						"nl": 2,
 						"zh": 2
 					}
 				},
@@ -2020,6 +2024,7 @@
 						"id": 2,
 						"it": 2,
 						"ko": 2,
+						"nl": 2,
 						"ru": 2,
 						"tr": 2,
 						"zh": 2
@@ -2033,7 +2038,8 @@
 						"fr": 2,
 						"id": 2,
 						"it": 2,
-						"ko": 2
+						"ko": 2,
+						"nl": 2
 					}
 				},
 				"ansible-vault": {
@@ -2044,6 +2050,7 @@
 						"id": 2,
 						"it": 2,
 						"ko": 2,
+						"nl": 2,
 						"ru": 2,
 						"zh": 2
 					}
@@ -8889,6 +8896,7 @@
 						"es": 2,
 						"fa": 1,
 						"fr": 1,
+						"id": 2,
 						"it": 1,
 						"ja": 2,
 						"ko": 2,
@@ -12225,49 +12233,57 @@
 				"exo": {
 					"status": {
 						"en": 2,
-						"ko": 2
+						"ko": 2,
+						"nl": 2
 					}
 				},
 				"exo-compute": {
 					"status": {
 						"en": 2,
-						"ko": 2
+						"ko": 2,
+						"nl": 2
 					}
 				},
 				"exo-compute-block-storage": {
 					"status": {
 						"en": 2,
-						"ko": 2
+						"ko": 2,
+						"nl": 2
 					}
 				},
 				"exo-compute-instance": {
 					"status": {
 						"en": 2,
-						"ko": 2
+						"ko": 2,
+						"nl": 2
 					}
 				},
 				"exo-compute-sks": {
 					"status": {
 						"en": 2,
-						"ko": 2
+						"ko": 2,
+						"nl": 2
 					}
 				},
 				"exo-dbaas": {
 					"status": {
 						"en": 2,
-						"ko": 2
+						"ko": 2,
+						"nl": 2
 					}
 				},
 				"exo-iam": {
 					"status": {
 						"en": 2,
-						"ko": 2
+						"ko": 2,
+						"nl": 2
 					}
 				},
 				"exo-storage": {
 					"status": {
 						"en": 2,
-						"ko": 2
+						"ko": 2,
+						"nl": 2
 					}
 				},
 				"expand": {
@@ -18120,29 +18136,34 @@
 				},
 				"grafana": {
 					"status": {
-						"en": 2
+						"en": 2,
+						"nl": 2
 					}
 				},
 				"grafana-cli": {
 					"status": {
 						"en": 2,
-						"ko": 1
+						"ko": 1,
+						"nl": 2
 					}
 				},
 				"grafana-cli-admin": {
 					"status": {
 						"en": 2,
-						"ko": 1
+						"ko": 1,
+						"nl": 2
 					}
 				},
 				"grafana-cli-plugins": {
 					"status": {
-						"en": 2
+						"en": 2,
+						"nl": 2
 					}
 				},
 				"grafana-server": {
 					"status": {
-						"en": 2
+						"en": 2,
+						"nl": 2
 					}
 				},
 				"grap": {
@@ -18587,6 +18608,11 @@
 						"zh": 2
 					}
 				},
+				"gxl2dot": {
+					"status": {
+						"en": 2
+					}
+				},
 				"gxl2gv": {
 					"status": {
 						"en": 2,
@@ -18752,6 +18778,7 @@
 						"en": 2,
 						"fa": 2,
 						"fr": 2,
+						"id": 2,
 						"it": 2,
 						"ko": 2,
 						"nl": 2,
@@ -23181,39 +23208,45 @@
 					"status": {
 						"en": 2,
 						"id": 2,
-						"ko": 2
+						"ko": 2,
+						"nl": 2
 					}
 				},
 				"kaggle-competitions": {
 					"status": {
 						"en": 2,
-						"ko": 2
+						"ko": 2,
+						"nl": 2
 					}
 				},
 				"kaggle-config": {
 					"status": {
 						"en": 2,
-						"ko": 2
+						"ko": 2,
+						"nl": 2
 					}
 				},
 				"kaggle-datasets": {
 					"status": {
 						"en": 2,
-						"ko": 2
+						"ko": 2,
+						"nl": 2
 					}
 				},
 				"kaggle-kernels": {
 					"status": {
 						"en": 2,
 						"id": 2,
-						"ko": 2
+						"ko": 2,
+						"nl": 2
 					}
 				},
 				"kaggle-models": {
 					"status": {
 						"en": 2,
 						"id": 2,
-						"ko": 2
+						"ko": 2,
+						"nl": 2
 					}
 				},
 				"kahlan": {
@@ -24495,28 +24528,33 @@
 					"status": {
 						"en": 2,
 						"es": 2,
-						"ko": 2
+						"ko": 2,
+						"nl": 2
 					}
 				},
 				"llm-install": {
 					"status": {
-						"en": 2
+						"en": 2,
+						"nl": 2
 					}
 				},
 				"llm-keys": {
 					"status": {
-						"en": 2
+						"en": 2,
+						"nl": 2
 					}
 				},
 				"llm-logs": {
 					"status": {
-						"en": 2
+						"en": 2,
+						"nl": 2
 					}
 				},
 				"llm-models": {
 					"status": {
 						"en": 2,
-						"ko": 2
+						"ko": 2,
+						"nl": 2
 					}
 				},
 				"llvd": {
@@ -24578,6 +24616,7 @@
 						"en": 2,
 						"es": 2,
 						"ko": 2,
+						"nl": 2,
 						"ru": 2
 					}
 				},
@@ -24586,6 +24625,7 @@
 						"en": 2,
 						"es": 2,
 						"ko": 2,
+						"nl": 2,
 						"ru": 2
 					}
 				},
@@ -24594,6 +24634,7 @@
 						"en": 2,
 						"es": 2,
 						"ko": 2,
+						"nl": 2,
 						"ru": 2
 					}
 				},
@@ -24602,6 +24643,7 @@
 						"en": 2,
 						"es": 2,
 						"ko": 2,
+						"nl": 2,
 						"ru": 2
 					}
 				},
@@ -24610,6 +24652,7 @@
 						"en": 2,
 						"es": 2,
 						"ko": 2,
+						"nl": 2,
 						"ru": 2
 					}
 				},
@@ -24712,6 +24755,7 @@
 						"en": 2,
 						"es": 2,
 						"ko": 2,
+						"nl": 2,
 						"ru": 2
 					}
 				},
@@ -24869,6 +24913,7 @@
 						"fa": 1,
 						"fr": 1,
 						"hi": 1,
+						"id": 2,
 						"it": 1,
 						"ko": 2,
 						"nl": 2,
@@ -26028,7 +26073,8 @@
 				"mate-dictionary": {
 					"status": {
 						"en": 2,
-						"ko": 2
+						"ko": 2,
+						"nl": 2
 					}
 				},
 				"matlab": {
@@ -28061,31 +28107,36 @@
 				"nh": {
 					"status": {
 						"en": 2,
-						"ko": 2
+						"ko": 2,
+						"nl": 2
 					}
 				},
 				"nh-clean": {
 					"status": {
 						"en": 2,
-						"ko": 2
+						"ko": 2,
+						"nl": 2
 					}
 				},
 				"nh-home": {
 					"status": {
 						"en": 2,
-						"ko": 2
+						"ko": 2,
+						"nl": 2
 					}
 				},
 				"nh-os": {
 					"status": {
 						"en": 2,
-						"ko": 2
+						"ko": 2,
+						"nl": 2
 					}
 				},
 				"nh-search": {
 					"status": {
 						"en": 2,
-						"ko": 2
+						"ko": 2,
+						"nl": 2
 					}
 				},
 				"nhentai": {
@@ -29788,6 +29839,7 @@
 						"en": 2,
 						"es": 2,
 						"ko": 2,
+						"nl": 2,
 						"ru": 2
 					}
 				},
@@ -29795,6 +29847,7 @@
 					"status": {
 						"en": 2,
 						"ko": 2,
+						"nl": 2,
 						"ru": 2
 					}
 				},
@@ -29802,6 +29855,7 @@
 					"status": {
 						"en": 2,
 						"ko": 2,
+						"nl": 2,
 						"ru": 2
 					}
 				},
@@ -29809,6 +29863,7 @@
 					"status": {
 						"en": 2,
 						"ko": 2,
+						"nl": 2,
 						"ru": 2
 					}
 				},
@@ -29816,6 +29871,7 @@
 					"status": {
 						"en": 2,
 						"ko": 2,
+						"nl": 2,
 						"ru": 2
 					}
 				},
@@ -29824,6 +29880,7 @@
 						"en": 2,
 						"es": 2,
 						"ko": 2,
+						"nl": 2,
 						"ru": 2
 					}
 				},
@@ -29832,6 +29889,7 @@
 						"en": 2,
 						"es": 2,
 						"ko": 2,
+						"nl": 2,
 						"ru": 2
 					}
 				},
@@ -29839,6 +29897,7 @@
 					"status": {
 						"en": 2,
 						"ko": 2,
+						"nl": 2,
 						"ru": 2
 					}
 				},
@@ -29846,6 +29905,7 @@
 					"status": {
 						"en": 2,
 						"ko": 2,
+						"nl": 2,
 						"ru": 2
 					}
 				},
@@ -29853,6 +29913,7 @@
 					"status": {
 						"en": 2,
 						"ko": 2,
+						"nl": 2,
 						"ru": 2
 					}
 				},
@@ -29971,43 +30032,50 @@
 				"odpscmd": {
 					"status": {
 						"en": 2,
-						"ko": 2
+						"ko": 2,
+						"nl": 2
 					}
 				},
 				"odpscmd-auth": {
 					"status": {
 						"en": 2,
-						"ko": 2
+						"ko": 2,
+						"nl": 2
 					}
 				},
 				"odpscmd-func": {
 					"status": {
 						"en": 2,
-						"ko": 2
+						"ko": 2,
+						"nl": 2
 					}
 				},
 				"odpscmd-inst": {
 					"status": {
 						"en": 2,
-						"ko": 2
+						"ko": 2,
+						"nl": 2
 					}
 				},
 				"odpscmd-resource": {
 					"status": {
 						"en": 2,
-						"ko": 2
+						"ko": 2,
+						"nl": 2
 					}
 				},
 				"odpscmd-table": {
 					"status": {
 						"en": 2,
-						"ko": 2
+						"ko": 2,
+						"nl": 2
 					}
 				},
 				"odpscmd-tunnel": {
 					"status": {
 						"en": 2,
-						"ko": 2
+						"ko": 2,
+						"nl": 2
 					}
 				},
 				"offlineimap": {
@@ -30416,49 +30484,57 @@
 				"openstack-flavor": {
 					"status": {
 						"en": 2,
-						"ko": 2
+						"ko": 2,
+						"nl": 2
 					}
 				},
 				"openstack-help": {
 					"status": {
 						"en": 2,
-						"ko": 2
+						"ko": 2,
+						"nl": 2
 					}
 				},
 				"openstack-image": {
 					"status": {
 						"en": 2,
-						"ko": 2
+						"ko": 2,
+						"nl": 2
 					}
 				},
 				"openstack-network": {
 					"status": {
 						"en": 2,
-						"ko": 2
+						"ko": 2,
+						"nl": 2
 					}
 				},
 				"openstack-port": {
 					"status": {
 						"en": 2,
-						"ko": 2
+						"ko": 2,
+						"nl": 2
 					}
 				},
 				"openstack-server": {
 					"status": {
 						"en": 2,
-						"ko": 2
+						"ko": 2,
+						"nl": 2
 					}
 				},
 				"openstack-subnet": {
 					"status": {
 						"en": 2,
-						"ko": 2
+						"ko": 2,
+						"nl": 2
 					}
 				},
 				"openstack-volume": {
 					"status": {
 						"en": 2,
-						"ko": 2
+						"ko": 2,
+						"nl": 2
 					}
 				},
 				"openttd": {
@@ -32746,6 +32822,7 @@
 					"status": {
 						"en": 2,
 						"ko": 2,
+						"nl": 2,
 						"ru": 2,
 						"zh": 2
 					}
@@ -32754,6 +32831,7 @@
 					"status": {
 						"en": 2,
 						"ko": 2,
+						"nl": 2,
 						"ru": 2
 					}
 				},
@@ -32761,6 +32839,7 @@
 					"status": {
 						"en": 2,
 						"ko": 2,
+						"nl": 2,
 						"ru": 2
 					}
 				},
@@ -32768,6 +32847,7 @@
 					"status": {
 						"en": 2,
 						"ko": 2,
+						"nl": 2,
 						"ru": 2
 					}
 				},
@@ -32775,6 +32855,7 @@
 					"status": {
 						"en": 2,
 						"ko": 2,
+						"nl": 2,
 						"ru": 2
 					}
 				},
@@ -34611,43 +34692,50 @@
 				"prowler": {
 					"status": {
 						"en": 2,
-						"ko": 2
+						"ko": 2,
+						"nl": 2
 					}
 				},
 				"prowler-aws": {
 					"status": {
 						"en": 2,
-						"ko": 2
+						"ko": 2,
+						"nl": 2
 					}
 				},
 				"prowler-azure": {
 					"status": {
 						"en": 2,
-						"ko": 2
+						"ko": 2,
+						"nl": 2
 					}
 				},
 				"prowler-gcp": {
 					"status": {
 						"en": 2,
-						"ko": 2
+						"ko": 2,
+						"nl": 2
 					}
 				},
 				"prowler-github": {
 					"status": {
 						"en": 2,
-						"ko": 2
+						"ko": 2,
+						"nl": 2
 					}
 				},
 				"prowler-kubernetes": {
 					"status": {
 						"en": 2,
-						"ko": 2
+						"ko": 2,
+						"nl": 2
 					}
 				},
 				"prowler-m365": {
 					"status": {
 						"en": 2,
-						"ko": 2
+						"ko": 2,
+						"nl": 2
 					}
 				},
 				"proxify": {
@@ -35893,6 +35981,7 @@
 					"status": {
 						"en": 2,
 						"ko": 2,
+						"nl": 2,
 						"ru": 2
 					}
 				},
@@ -35900,6 +35989,7 @@
 					"status": {
 						"en": 2,
 						"ko": 2,
+						"nl": 2,
 						"ru": 2
 					}
 				},
@@ -35907,6 +35997,7 @@
 					"status": {
 						"en": 2,
 						"ko": 2,
+						"nl": 2,
 						"ru": 2
 					}
 				},
@@ -35914,6 +36005,7 @@
 					"status": {
 						"en": 2,
 						"ko": 2,
+						"nl": 2,
 						"ru": 2
 					}
 				},
@@ -35921,6 +36013,7 @@
 					"status": {
 						"en": 2,
 						"ko": 2,
+						"nl": 2,
 						"ru": 2
 					}
 				},
@@ -35994,6 +36087,7 @@
 						"en": 2,
 						"id": 1,
 						"ko": 1,
+						"nl": 2,
 						"pt_BR": 1,
 						"ru": 2
 					}
@@ -36003,6 +36097,7 @@
 						"en": 2,
 						"es": 2,
 						"ko": 2,
+						"nl": 2,
 						"ru": 2
 					}
 				},
@@ -36011,6 +36106,7 @@
 						"en": 2,
 						"id": 2,
 						"ko": 2,
+						"nl": 2,
 						"ru": 2
 					}
 				},
@@ -36019,6 +36115,7 @@
 						"en": 2,
 						"id": 2,
 						"ko": 2,
+						"nl": 2,
 						"ru": 2
 					}
 				},
@@ -36027,6 +36124,7 @@
 						"en": 2,
 						"id": 2,
 						"ko": 2,
+						"nl": 2,
 						"pt_BR": 1,
 						"ru": 2
 					}
@@ -36036,6 +36134,7 @@
 						"en": 2,
 						"es": 2,
 						"ko": 2,
+						"nl": 2,
 						"ru": 2
 					}
 				},
@@ -36044,6 +36143,7 @@
 						"en": 2,
 						"id": 2,
 						"ko": 2,
+						"nl": 2,
 						"ru": 2
 					}
 				},
@@ -36052,6 +36152,7 @@
 						"en": 2,
 						"es": 2,
 						"ko": 2,
+						"nl": 2,
 						"ru": 2
 					}
 				},
@@ -38191,6 +38292,7 @@
 						"en": 2,
 						"fa": 1,
 						"hi": 1,
+						"id": 2,
 						"ko": 2,
 						"ml": 1,
 						"nl": 2,
@@ -38244,6 +38346,7 @@
 				"smbclient.py": {
 					"status": {
 						"en": 2,
+						"es": 2,
 						"ko": 2,
 						"nl": 2
 					}
@@ -38726,6 +38829,7 @@
 						"fr": 2,
 						"id": 2,
 						"ko": 2,
+						"nl": 2,
 						"pt_BR": 2,
 						"zh": 2
 					}
@@ -38737,6 +38841,7 @@
 						"fr": 2,
 						"id": 2,
 						"ko": 2,
+						"nl": 2,
 						"pt_BR": 2
 					}
 				},
@@ -38747,6 +38852,7 @@
 						"fr": 2,
 						"id": 2,
 						"ko": 2,
+						"nl": 2,
 						"pt_BR": 2,
 						"zh": 2
 					}
@@ -38759,6 +38865,7 @@
 						"id": 2,
 						"ja": 2,
 						"ko": 2,
+						"nl": 2,
 						"pt_BR": 2,
 						"ru": 2
 					}
@@ -38770,6 +38877,7 @@
 						"fr": 2,
 						"id": 2,
 						"ko": 2,
+						"nl": 2,
 						"pt_BR": 2
 					}
 				},
@@ -39416,6 +39524,7 @@
 					"status": {
 						"en": 2,
 						"ko": 2,
+						"nl": 2,
 						"ru": 2
 					}
 				},
@@ -39423,6 +39532,7 @@
 					"status": {
 						"en": 2,
 						"ko": 2,
+						"nl": 2,
 						"ru": 2
 					}
 				},
@@ -39430,18 +39540,21 @@
 					"status": {
 						"en": 2,
 						"ko": 1,
+						"nl": 2,
 						"ru": 2
 					}
 				},
 				"tailscale-serve": {
 					"status": {
-						"en": 2
+						"en": 2,
+						"nl": 2
 					}
 				},
 				"tailscale-set": {
 					"status": {
 						"en": 2,
 						"ko": 2,
+						"nl": 2,
 						"ru": 2
 					}
 				},
@@ -39449,6 +39562,7 @@
 					"status": {
 						"en": 2,
 						"ko": 2,
+						"nl": 2,
 						"ru": 2
 					}
 				},
@@ -39456,6 +39570,7 @@
 					"status": {
 						"en": 2,
 						"ko": 2,
+						"nl": 2,
 						"ru": 2
 					}
 				},
@@ -39573,6 +39688,7 @@
 					"status": {
 						"en": 2,
 						"es": 2,
+						"id": 2,
 						"ja": 2,
 						"ko": 2,
 						"nl": 2,
@@ -43018,6 +43134,7 @@
 						"en": 2,
 						"es": 2,
 						"fr": 2,
+						"id": 2,
 						"ko": 2,
 						"nl": 2,
 						"pl": 2,
@@ -43177,6 +43294,7 @@
 						"en": 2,
 						"es": 2,
 						"fr": 2,
+						"id": 2,
 						"ko": 2,
 						"nl": 2,
 						"pt_BR": 2,
@@ -44379,6 +44497,7 @@
 						"en": 2,
 						"es": 2,
 						"fr": 1,
+						"id": 2,
 						"ko": 2,
 						"nl": 2,
 						"pl": 2,
@@ -46145,7 +46264,7 @@
 				"ml": 9,
 				"nb": 3,
 				"ne": 3,
-				"nl": 20,
+				"nl": 23,
 				"no": 3,
 				"pl": 8,
 				"pt_BR": 11,
@@ -46305,6 +46424,7 @@
 						"id": 2,
 						"it": 2,
 						"ko": 2,
+						"nl": 2,
 						"ru": 2
 					}
 				},
@@ -46316,6 +46436,7 @@
 						"id": 2,
 						"it": 2,
 						"ko": 2,
+						"nl": 2,
 						"ru": 2
 					}
 				},
@@ -46339,6 +46460,7 @@
 						"id": 2,
 						"it": 2,
 						"ko": 2,
+						"nl": 2,
 						"ru": 2
 					}
 				},
@@ -46375,6 +46497,7 @@
 						"id": 2,
 						"it": 2,
 						"ko": 2,
+						"nl": 2,
 						"ru": 2
 					}
 				},
@@ -46385,6 +46508,7 @@
 						"id": 2,
 						"it": 2,
 						"ko": 2,
+						"nl": 2,
 						"ru": 2
 					}
 				},
@@ -46395,6 +46519,7 @@
 						"id": 2,
 						"it": 2,
 						"ko": 2,
+						"nl": 2,
 						"ru": 2
 					}
 				},
@@ -46404,6 +46529,7 @@
 						"id": 2,
 						"it": 2,
 						"ko": 2,
+						"nl": 2,
 						"ru": 2
 					}
 				},
@@ -46426,6 +46552,7 @@
 						"id": 2,
 						"it": 2,
 						"ko": 2,
+						"nl": 2,
 						"ru": 2
 					}
 				},
@@ -46435,6 +46562,7 @@
 						"id": 2,
 						"it": 2,
 						"ko": 2,
+						"nl": 2,
 						"ru": 2
 					}
 				},
@@ -46444,6 +46572,7 @@
 						"id": 2,
 						"it": 2,
 						"ko": 2,
+						"nl": 2,
 						"ru": 2
 					}
 				},
@@ -47910,31 +48039,36 @@
 				"b4": {
 					"status": {
 						"en": 2,
-						"ko": 2
+						"ko": 2,
+						"nl": 2
 					}
 				},
 				"b4-am": {
 					"status": {
 						"en": 2,
-						"ko": 2
+						"ko": 2,
+						"nl": 2
 					}
 				},
 				"b4-prep": {
 					"status": {
 						"en": 2,
-						"ko": 2
+						"ko": 2,
+						"nl": 2
 					}
 				},
 				"b4-send": {
 					"status": {
 						"en": 2,
-						"ko": 2
+						"ko": 2,
+						"nl": 2
 					}
 				},
 				"b4-shazam": {
 					"status": {
 						"en": 2,
-						"ko": 2
+						"ko": 2,
+						"nl": 2
 					}
 				},
 				"backlight_control": {
@@ -51089,35 +51223,40 @@
 						"ar": 1,
 						"en": 2,
 						"it": 2,
-						"ko": 2
+						"ko": 2,
+						"nl": 2
 					}
 				},
 				"fprintd-delete": {
 					"status": {
 						"en": 2,
 						"it": 2,
-						"ko": 2
+						"ko": 2,
+						"nl": 2
 					}
 				},
 				"fprintd-enroll": {
 					"status": {
 						"en": 2,
 						"it": 2,
-						"ko": 2
+						"ko": 2,
+						"nl": 2
 					}
 				},
 				"fprintd-list": {
 					"status": {
 						"en": 2,
 						"it": 2,
-						"ko": 2
+						"ko": 2,
+						"nl": 2
 					}
 				},
 				"fprintd-verify": {
 					"status": {
 						"en": 2,
 						"it": 2,
-						"ko": 2
+						"ko": 2,
+						"nl": 2
 					}
 				},
 				"free": {
@@ -51540,6 +51679,7 @@
 						"en": 2,
 						"it": 2,
 						"ko": 2,
+						"nl": 2,
 						"pt_BR": 2,
 						"ta": 2
 					}
@@ -51549,6 +51689,7 @@
 						"en": 2,
 						"it": 2,
 						"ko": 2,
+						"nl": 2,
 						"ta": 2
 					}
 				},
@@ -51558,6 +51699,7 @@
 						"es": 2,
 						"it": 2,
 						"ko": 2,
+						"nl": 2,
 						"ta": 2
 					}
 				},
@@ -51566,6 +51708,7 @@
 						"en": 2,
 						"it": 2,
 						"ko": 2,
+						"nl": 2,
 						"ta": 2
 					}
 				},
@@ -51575,6 +51718,7 @@
 						"it": 2,
 						"ko": 2,
 						"ml": 2,
+						"nl": 2,
 						"pt_BR": 2
 					}
 				},
@@ -55298,31 +55442,36 @@
 					"status": {
 						"en": 2,
 						"ko": 2,
+						"nl": 2,
 						"pl": 2
 					}
 				},
 				"mate-calc": {
 					"status": {
 						"en": 2,
-						"ko": 2
+						"ko": 2,
+						"nl": 2
 					}
 				},
 				"mate-calc-cmd": {
 					"status": {
 						"en": 2,
-						"ko": 2
+						"ko": 2,
+						"nl": 2
 					}
 				},
 				"mate-screenshot": {
 					"status": {
 						"en": 2,
-						"ko": 2
+						"ko": 2,
+						"nl": 2
 					}
 				},
 				"mate-search-tool": {
 					"status": {
 						"en": 2,
-						"ko": 2
+						"ko": 2,
+						"nl": 2
 					}
 				},
 				"mbw": {
@@ -59748,31 +59897,36 @@
 				"rpicam-hello": {
 					"status": {
 						"en": 2,
-						"ko": 2
+						"ko": 2,
+						"nl": 2
 					}
 				},
 				"rpicam-jpeg": {
 					"status": {
 						"en": 2,
-						"ko": 2
+						"ko": 2,
+						"nl": 2
 					}
 				},
 				"rpicam-raw": {
 					"status": {
 						"en": 2,
-						"ko": 2
+						"ko": 2,
+						"nl": 2
 					}
 				},
 				"rpicam-still": {
 					"status": {
 						"en": 2,
-						"ko": 2
+						"ko": 2,
+						"nl": 2
 					}
 				},
 				"rpicam-vid": {
 					"status": {
 						"en": 2,
-						"ko": 2
+						"ko": 2,
+						"nl": 2
 					}
 				},
 				"rpm": {
@@ -60646,27 +60800,32 @@
 				},
 				"spa-acp-tool": {
 					"status": {
-						"en": 2
+						"en": 2,
+						"nl": 2
 					}
 				},
 				"spa-inspect": {
 					"status": {
-						"en": 2
+						"en": 2,
+						"nl": 2
 					}
 				},
 				"spa-json-dump": {
 					"status": {
-						"en": 2
+						"en": 2,
+						"nl": 2
 					}
 				},
 				"spa-monitor": {
 					"status": {
-						"en": 2
+						"en": 2,
+						"nl": 2
 					}
 				},
 				"spa-resample": {
 					"status": {
-						"en": 2
+						"en": 2,
+						"nl": 2
 					}
 				},
 				"speaker-test": {
@@ -62274,6 +62433,7 @@
 						"es": 2,
 						"it": 2,
 						"ko": 1,
+						"nl": 2,
 						"ta": 1
 					}
 				},
@@ -62283,6 +62443,7 @@
 						"es": 2,
 						"it": 2,
 						"ko": 2,
+						"nl": 2,
 						"ta": 2
 					}
 				},
@@ -62292,6 +62453,7 @@
 						"es": 2,
 						"it": 2,
 						"ko": 2,
+						"nl": 2,
 						"ta": 2
 					}
 				},
@@ -62301,6 +62463,7 @@
 						"es": 2,
 						"it": 2,
 						"ko": 2,
+						"nl": 2,
 						"ta": 2
 					}
 				},
@@ -62310,6 +62473,7 @@
 						"es": 2,
 						"it": 2,
 						"ko": 2,
+						"nl": 2,
 						"ta": 2
 					}
 				},
@@ -62319,6 +62483,7 @@
 						"es": 2,
 						"it": 2,
 						"ko": 2,
+						"nl": 2,
 						"ta": 2
 					}
 				},
@@ -62328,6 +62493,7 @@
 						"es": 2,
 						"it": 2,
 						"ko": 2,
+						"nl": 2,
 						"ta": 2
 					}
 				},
@@ -62337,6 +62503,7 @@
 						"es": 2,
 						"it": 2,
 						"ko": 2,
+						"nl": 2,
 						"ta": 2
 					}
 				},
@@ -62346,6 +62513,7 @@
 						"es": 2,
 						"it": 2,
 						"ko": 2,
+						"nl": 2,
 						"ta": 2
 					}
 				},
@@ -62437,13 +62605,15 @@
 				"trash-empty": {
 					"status": {
 						"en": 2,
-						"fr": 2
+						"fr": 2,
+						"nl": 2
 					}
 				},
 				"trash-list": {
 					"status": {
 						"en": 2,
-						"fr": 2
+						"fr": 2,
+						"nl": 2
 					}
 				},
 				"trash-put": {
@@ -62496,13 +62666,15 @@
 				"trash-restore": {
 					"status": {
 						"en": 2,
-						"fr": 2
+						"fr": 2,
+						"nl": 2
 					}
 				},
 				"trash-rm": {
 					"status": {
 						"en": 2,
-						"fr": 2
+						"fr": 2,
+						"nl": 2
 					}
 				},
 				"trashy": {
@@ -63980,13 +64152,15 @@
 				"xdg-desktop-menu": {
 					"status": {
 						"en": 2,
-						"ko": 2
+						"ko": 2,
+						"nl": 2
 					}
 				},
 				"xdg-mime": {
 					"status": {
 						"en": 2,
-						"ko": 2
+						"ko": 2,
+						"nl": 2
 					}
 				},
 				"xdg-open": {
@@ -63994,29 +64168,34 @@
 						"ca": 2,
 						"en": 2,
 						"es": 2,
-						"ko": 2
+						"ko": 2,
+						"nl": 2
 					}
 				},
 				"xdg-settings": {
 					"status": {
 						"en": 2,
-						"ko": 2
+						"ko": 2,
+						"nl": 2
 					}
 				},
 				"xdg-terminal-exec": {
 					"status": {
-						"en": 2
+						"en": 2,
+						"nl": 2
 					}
 				},
 				"xdg-user-dir": {
 					"status": {
-						"en": 2
+						"en": 2,
+						"nl": 2
 					}
 				},
 				"xdg-user-dirs-update": {
 					"status": {
 						"en": 2,
-						"ko": 1
+						"ko": 1,
+						"nl": 2
 					}
 				},
 				"xdotool": {
@@ -69064,7 +69243,8 @@
 				"mate": {
 					"status": {
 						"en": 2,
-						"ko": 2
+						"ko": 2,
+						"nl": 2
 					}
 				},
 				"md5": {
@@ -69702,7 +69882,8 @@
 				"trash": {
 					"status": {
 						"en": 2,
-						"ko": 2
+						"ko": 2,
+						"nl": 2
 					}
 				},
 				"uname": {
