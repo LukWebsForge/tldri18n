@@ -1,5 +1,5 @@
 {
-	"last_update": "Friday, 11-Dec-26 01:00:11 CET",
+	"last_update": "Saturday, 12-Dec-26 01:00:12 CET",
 	"languages": [
 		"en",
 		"ar",
@@ -65,7 +65,7 @@
 				"he": 0,
 				"hi": 60,
 				"id": 69,
-				"it": 78,
+				"it": 91,
 				"ja": 60,
 				"ko": 95,
 				"lo": 0,
@@ -397,6 +397,7 @@
 					"status": {
 						"en": 2,
 						"es": 2,
+						"it": 2,
 						"ko": 2,
 						"nl": 2,
 						"ru": 2
@@ -406,6 +407,7 @@
 					"status": {
 						"en": 2,
 						"es": 2,
+						"it": 2,
 						"ko": 2,
 						"nl": 2,
 						"ru": 2
@@ -425,6 +427,7 @@
 					"status": {
 						"en": 2,
 						"es": 2,
+						"it": 2,
 						"ko": 2,
 						"nl": 2,
 						"ru": 2
@@ -784,14 +787,14 @@
 				"he": 4,
 				"hi": 6,
 				"id": 14,
-				"it": 17,
+				"it": 18,
 				"ja": 9,
 				"ko": 96,
 				"lo": 4,
 				"ml": 4,
 				"nb": 4,
 				"ne": 4,
-				"nl": 25,
+				"nl": 28,
 				"no": 4,
 				"pl": 6,
 				"pt_BR": 13,
@@ -3989,32 +3992,38 @@
 				"bcftools": {
 					"status": {
 						"en": 2,
-						"ko": 2
+						"ko": 2,
+						"nl": 2
 					}
 				},
 				"bcftools-index": {
 					"status": {
-						"en": 2
+						"en": 2,
+						"nl": 2
 					}
 				},
 				"bcftools-norm": {
 					"status": {
-						"en": 2
+						"en": 2,
+						"nl": 2
 					}
 				},
 				"bcftools-query": {
 					"status": {
-						"en": 2
+						"en": 2,
+						"nl": 2
 					}
 				},
 				"bcftools-stats": {
 					"status": {
-						"en": 2
+						"en": 2,
+						"nl": 2
 					}
 				},
 				"bcftools-view": {
 					"status": {
-						"en": 2
+						"en": 2,
+						"nl": 2
 					}
 				},
 				"bcomps": {
@@ -5040,6 +5049,7 @@
 				"bun-pm": {
 					"status": {
 						"en": 2,
+						"it": 2,
 						"ko": 2,
 						"ru": 2
 					}
@@ -5073,6 +5083,7 @@
 						"bn": 2,
 						"en": 2,
 						"es": 2,
+						"it": 2,
 						"ko": 2,
 						"nl": 2,
 						"ru": 2
@@ -5081,6 +5092,7 @@
 				"bun-pm-migrate": {
 					"status": {
 						"en": 2,
+						"it": 2,
 						"ko": 2,
 						"ru": 2
 					}
@@ -5088,6 +5100,7 @@
 				"bun-pm-pack": {
 					"status": {
 						"en": 2,
+						"it": 2,
 						"ko": 2,
 						"ru": 2
 					}
@@ -5095,6 +5108,7 @@
 				"bun-pm-pkg": {
 					"status": {
 						"en": 2,
+						"it": 2,
 						"ko": 2,
 						"ru": 2
 					}
@@ -5102,6 +5116,7 @@
 				"bun-pm-scan": {
 					"status": {
 						"en": 2,
+						"it": 2,
 						"ko": 2,
 						"ru": 2
 					}
@@ -5109,6 +5124,7 @@
 				"bun-pm-trust": {
 					"status": {
 						"en": 2,
+						"it": 2,
 						"ko": 2,
 						"ru": 2
 					}
@@ -5116,6 +5132,7 @@
 				"bun-pm-version": {
 					"status": {
 						"en": 2,
+						"it": 2,
 						"ko": 2,
 						"ru": 2
 					}
@@ -5123,6 +5140,7 @@
 				"bun-publish": {
 					"status": {
 						"en": 2,
+						"it": 2,
 						"ko": 2
 					}
 				},
@@ -5131,6 +5149,7 @@
 						"bn": 2,
 						"en": 2,
 						"es": 2,
+						"it": 2,
 						"ko": 2,
 						"nl": 2,
 						"ru": 2
@@ -5186,36 +5205,42 @@
 				"bun-run": {
 					"status": {
 						"en": 2,
+						"it": 2,
 						"ko": 2
 					}
 				},
 				"bun-test": {
 					"status": {
 						"en": 2,
+						"it": 2,
 						"ko": 2
 					}
 				},
 				"bun-unlink": {
 					"status": {
 						"en": 2,
+						"it": 2,
 						"ko": 2
 					}
 				},
 				"bun-update": {
 					"status": {
 						"en": 2,
+						"it": 2,
 						"ko": 2
 					}
 				},
 				"bun-upgrade": {
 					"status": {
 						"en": 2,
+						"it": 2,
 						"ko": 2
 					}
 				},
 				"bun-why": {
 					"status": {
 						"en": 2,
+						"it": 2,
 						"ko": 2
 					}
 				},
@@ -7936,7 +7961,8 @@
 						"en": 2,
 						"fa": 1,
 						"it": 1,
-						"ko": 2
+						"ko": 2,
+						"nl": 2
 					}
 				},
 				"cradle-deploy": {
@@ -7944,7 +7970,8 @@
 						"de": 2,
 						"en": 2,
 						"it": 2,
-						"ko": 2
+						"ko": 2,
+						"nl": 2
 					}
 				},
 				"cradle-elastic": {
@@ -7952,7 +7979,8 @@
 						"de": 2,
 						"en": 2,
 						"it": 2,
-						"ko": 2
+						"ko": 2,
+						"nl": 2
 					}
 				},
 				"cradle-install": {
@@ -7960,7 +7988,8 @@
 						"de": 2,
 						"en": 2,
 						"it": 2,
-						"ko": 2
+						"ko": 2,
+						"nl": 2
 					}
 				},
 				"cradle-package": {
@@ -7968,7 +7997,8 @@
 						"de": 2,
 						"en": 2,
 						"it": 2,
-						"ko": 2
+						"ko": 2,
+						"nl": 2
 					}
 				},
 				"cradle-sql": {
@@ -7976,7 +8006,8 @@
 						"de": 2,
 						"en": 2,
 						"it": 2,
-						"ko": 2
+						"ko": 2,
+						"nl": 2
 					}
 				},
 				"crane": {
@@ -8292,44 +8323,51 @@
 				"cs": {
 					"status": {
 						"en": 2,
-						"ko": 2
+						"ko": 2,
+						"nl": 2
 					}
 				},
 				"cs-complete-dep": {
 					"status": {
 						"en": 2,
-						"ko": 2
+						"ko": 2,
+						"nl": 2
 					}
 				},
 				"cs-fetch": {
 					"status": {
 						"en": 2,
-						"ko": 2
+						"ko": 2,
+						"nl": 2
 					}
 				},
 				"cs-install": {
 					"status": {
 						"en": 2,
-						"ko": 2
+						"ko": 2,
+						"nl": 2
 					}
 				},
 				"cs-java": {
 					"status": {
 						"de": 2,
 						"en": 2,
-						"ko": 2
+						"ko": 2,
+						"nl": 2
 					}
 				},
 				"cs-launch": {
 					"status": {
 						"en": 2,
-						"ko": 2
+						"ko": 2,
+						"nl": 2
 					}
 				},
 				"cs-resolve": {
 					"status": {
 						"en": 2,
-						"ko": 2
+						"ko": 2,
+						"nl": 2
 					}
 				},
 				"csc": {
@@ -11135,92 +11173,107 @@
 				"dolt": {
 					"status": {
 						"en": 2,
-						"ko": 1
+						"ko": 1,
+						"nl": 2
 					}
 				},
 				"dolt-add": {
 					"status": {
 						"en": 2,
-						"ko": 2
+						"ko": 2,
+						"nl": 2
 					}
 				},
 				"dolt-blame": {
 					"status": {
 						"en": 2,
-						"ko": 2
+						"ko": 2,
+						"nl": 2
 					}
 				},
 				"dolt-branch": {
 					"status": {
 						"en": 2,
-						"ko": 2
+						"ko": 2,
+						"nl": 2
 					}
 				},
 				"dolt-checkout": {
 					"status": {
 						"en": 2,
-						"ko": 2
+						"ko": 2,
+						"nl": 2
 					}
 				},
 				"dolt-clone": {
 					"status": {
 						"en": 2,
-						"ko": 2
+						"ko": 2,
+						"nl": 2
 					}
 				},
 				"dolt-commit": {
 					"status": {
 						"en": 2,
-						"ko": 2
+						"ko": 2,
+						"nl": 2
 					}
 				},
 				"dolt-config": {
 					"status": {
 						"en": 2,
-						"ko": 2
+						"ko": 2,
+						"nl": 2
 					}
 				},
 				"dolt-fetch": {
 					"status": {
 						"en": 2,
-						"ko": 2
+						"ko": 2,
+						"nl": 2
 					}
 				},
 				"dolt-gc": {
 					"status": {
 						"en": 2,
 						"es": 2,
-						"ko": 2
+						"ko": 2,
+						"nl": 2
 					}
 				},
 				"dolt-init": {
 					"status": {
 						"en": 2,
-						"ko": 2
+						"ko": 2,
+						"nl": 2
 					}
 				},
 				"dolt-merge": {
 					"status": {
 						"en": 2,
-						"ko": 2
+						"ko": 2,
+						"nl": 2
 					}
 				},
 				"dolt-sql": {
 					"status": {
 						"en": 2,
-						"ko": 2
+						"ko": 2,
+						"nl": 2
 					}
 				},
 				"dolt-status": {
 					"status": {
 						"en": 2,
-						"ko": 2
+						"ko": 2,
+						"nl": 2
 					}
 				},
 				"dolt-version": {
 					"status": {
 						"en": 2,
-						"ko": 2
+						"ko": 2,
+						"nl": 2
 					}
 				},
 				"done": {
@@ -15658,6 +15711,7 @@
 						"it": 1,
 						"ja": 2,
 						"ko": 2,
+						"nl": 2,
 						"pt_BR": 2,
 						"tr": 2,
 						"uk": 1,
@@ -16641,7 +16695,7 @@
 						"en": 2,
 						"es": 2,
 						"fr": 1,
-						"it": 1,
+						"it": 2,
 						"ja": 2,
 						"ko": 2,
 						"tr": 2
@@ -16663,7 +16717,7 @@
 						"en": 2,
 						"es": 1,
 						"fr": 1,
-						"it": 1,
+						"it": 2,
 						"ja": 2,
 						"ko": 1,
 						"nl": 2,
@@ -16677,7 +16731,7 @@
 						"es": 1,
 						"fr": 2,
 						"id": 1,
-						"it": 1,
+						"it": 2,
 						"ja": 2,
 						"ko": 1,
 						"nl": 2,
@@ -16751,7 +16805,7 @@
 						"es": 2,
 						"fr": 2,
 						"he": 2,
-						"it": 1,
+						"it": 2,
 						"ja": 2,
 						"ko": 2,
 						"tr": 2
@@ -16898,7 +16952,7 @@
 						"en": 2,
 						"es": 2,
 						"fr": 1,
-						"it": 1,
+						"it": 2,
 						"ja": 2,
 						"ko": 2,
 						"nl": 2,
@@ -18302,140 +18356,164 @@
 				"gst-launch-1.0-audiomixer": {
 					"status": {
 						"en": 2,
-						"ko": 2
+						"ko": 2,
+						"nl": 2
 					}
 				},
 				"gst-launch-1.0-audiotestsrc": {
 					"status": {
 						"en": 2,
-						"ko": 2
+						"ko": 2,
+						"nl": 2
 					}
 				},
 				"gst-launch-1.0-capsfilter": {
 					"status": {
 						"en": 2,
-						"ko": 2
+						"ko": 2,
+						"nl": 2
 					}
 				},
 				"gst-launch-1.0-decodebin": {
 					"status": {
 						"en": 2,
-						"ko": 2
+						"ko": 2,
+						"nl": 2
 					}
 				},
 				"gst-launch-1.0-fakesink": {
 					"status": {
 						"en": 2,
-						"ko": 2
+						"ko": 2,
+						"nl": 2
 					}
 				},
 				"gst-launch-1.0-filesrc": {
 					"status": {
 						"en": 2,
-						"ko": 2
+						"ko": 2,
+						"nl": 2
 					}
 				},
 				"gst-launch-1.0-identity": {
 					"status": {
 						"en": 2,
-						"ko": 2
+						"ko": 2,
+						"nl": 2
 					}
 				},
 				"gst-launch-1.0-libcamerasrc": {
 					"status": {
 						"en": 2,
-						"ko": 2
+						"ko": 2,
+						"nl": 2
 					}
 				},
 				"gst-launch-1.0-playbin": {
 					"status": {
 						"en": 2,
-						"ko": 2
+						"ko": 2,
+						"nl": 2
 					}
 				},
 				"gst-launch-1.0-pulsesrc": {
 					"status": {
 						"en": 2,
-						"ko": 2
+						"ko": 2,
+						"nl": 2
 					}
 				},
 				"gst-launch-1.0-queue": {
 					"status": {
 						"en": 2,
-						"ko": 2
+						"ko": 2,
+						"nl": 2
 					}
 				},
 				"gst-launch-1.0-tcpclientsink": {
 					"status": {
-						"en": 2
+						"en": 2,
+						"nl": 2
 					}
 				},
 				"gst-launch-1.0-tcpclientsrc": {
 					"status": {
-						"en": 2
+						"en": 2,
+						"nl": 2
 					}
 				},
 				"gst-launch-1.0-tcpserversink": {
 					"status": {
-						"en": 2
+						"en": 2,
+						"nl": 2
 					}
 				},
 				"gst-launch-1.0-tcpserversrc": {
 					"status": {
-						"en": 2
+						"en": 2,
+						"nl": 2
 					}
 				},
 				"gst-launch-1.0-uridecodebin": {
 					"status": {
 						"en": 2,
-						"ko": 2
+						"ko": 2,
+						"nl": 2
 					}
 				},
 				"gst-launch-1.0-videoconvert": {
 					"status": {
 						"en": 2,
-						"ko": 2
+						"ko": 2,
+						"nl": 2
 					}
 				},
 				"gst-launch-1.0-videorate": {
 					"status": {
 						"en": 2,
-						"ko": 1
+						"ko": 1,
+						"nl": 2
 					}
 				},
 				"gst-launch-1.0-videoscale": {
 					"status": {
 						"en": 2,
-						"ko": 2
+						"ko": 2,
+						"nl": 2
 					}
 				},
 				"gst-launch-1.0-videotestsrc": {
 					"status": {
 						"en": 2,
-						"ko": 2
+						"ko": 2,
+						"nl": 2
 					}
 				},
 				"gst-launch-1.0-vulkanh264enc": {
 					"status": {
-						"en": 2
+						"en": 2,
+						"nl": 2
 					}
 				},
 				"gst-play-1.0": {
 					"status": {
 						"en": 2,
-						"ko": 2
+						"ko": 2,
+						"nl": 2
 					}
 				},
 				"gst-transcoder-1.0": {
 					"status": {
 						"en": 2,
-						"ko": 2
+						"ko": 2,
+						"nl": 2
 					}
 				},
 				"gst-typefind-1.0": {
 					"status": {
 						"en": 2,
-						"ko": 2
+						"ko": 2,
+						"nl": 2
 					}
 				},
 				"gsutil": {
@@ -19645,7 +19723,8 @@
 					"status": {
 						"en": 2,
 						"es": 2,
-						"ko": 2
+						"ko": 2,
+						"nl": 2
 					}
 				},
 				"hyperfine": {
@@ -30226,55 +30305,64 @@
 				"openclaw": {
 					"status": {
 						"en": 2,
-						"ko": 2
+						"ko": 2,
+						"nl": 2
 					}
 				},
 				"openclaw-agent": {
 					"status": {
 						"en": 2,
-						"ko": 2
+						"ko": 2,
+						"nl": 2
 					}
 				},
 				"openclaw-channels": {
 					"status": {
 						"en": 2,
-						"ko": 2
+						"ko": 2,
+						"nl": 2
 					}
 				},
 				"openclaw-doctor": {
 					"status": {
 						"en": 2,
-						"ko": 2
+						"ko": 2,
+						"nl": 2
 					}
 				},
 				"openclaw-gateway": {
 					"status": {
 						"en": 2,
-						"ko": 2
+						"ko": 2,
+						"nl": 2
 					}
 				},
 				"openclaw-message": {
 					"status": {
 						"en": 2,
-						"ko": 2
+						"ko": 2,
+						"nl": 2
 					}
 				},
 				"openclaw-nodes": {
 					"status": {
 						"en": 2,
-						"ko": 2
+						"ko": 2,
+						"nl": 2
 					}
 				},
 				"openclaw-onboard": {
 					"status": {
 						"en": 2,
-						"ko": 2
+						"ko": 2,
+						"nl": 2
 					}
 				},
 				"openclaw-update": {
 					"status": {
 						"en": 2,
-						"ko": 2
+						"ko": 2,
+						"nl": 2
 					}
 				},
 				"opencode": {
@@ -34901,133 +34989,155 @@
 				"pueue": {
 					"status": {
 						"en": 2,
-						"ko": 1
+						"ko": 1,
+						"nl": 2
 					}
 				},
 				"pueue-add": {
 					"status": {
 						"en": 2,
-						"ko": 2
+						"ko": 2,
+						"nl": 2
 					}
 				},
 				"pueue-clean": {
 					"status": {
 						"en": 2,
-						"ko": 2
+						"ko": 2,
+						"nl": 2
 					}
 				},
 				"pueue-completions": {
 					"status": {
 						"en": 2,
-						"ko": 2
+						"ko": 2,
+						"nl": 2
 					}
 				},
 				"pueue-edit": {
 					"status": {
 						"en": 2,
-						"ko": 2
+						"ko": 2,
+						"nl": 2
 					}
 				},
 				"pueue-enqueue": {
 					"status": {
 						"en": 2,
-						"ko": 2
+						"ko": 2,
+						"nl": 2
 					}
 				},
 				"pueue-follow": {
 					"status": {
 						"en": 2,
-						"ko": 2
+						"ko": 2,
+						"nl": 2
 					}
 				},
 				"pueue-group": {
 					"status": {
 						"en": 2,
-						"ko": 2
+						"ko": 2,
+						"nl": 2
 					}
 				},
 				"pueue-help": {
 					"status": {
 						"en": 2,
-						"ko": 2
+						"ko": 2,
+						"nl": 2
 					}
 				},
 				"pueue-kill": {
 					"status": {
 						"en": 2,
-						"ko": 2
+						"ko": 2,
+						"nl": 2
 					}
 				},
 				"pueue-log": {
 					"status": {
 						"en": 2,
-						"ko": 2
+						"ko": 2,
+						"nl": 2
 					}
 				},
 				"pueue-parallel": {
 					"status": {
 						"en": 2,
-						"ko": 2
+						"ko": 2,
+						"nl": 2
 					}
 				},
 				"pueue-pause": {
 					"status": {
 						"en": 2,
-						"ko": 2
+						"ko": 2,
+						"nl": 2
 					}
 				},
 				"pueue-remove": {
 					"status": {
 						"en": 2,
-						"ko": 2
+						"ko": 2,
+						"nl": 2
 					}
 				},
 				"pueue-reset": {
 					"status": {
 						"en": 2,
-						"ko": 2
+						"ko": 2,
+						"nl": 2
 					}
 				},
 				"pueue-restart": {
 					"status": {
 						"en": 2,
-						"ko": 2
+						"ko": 2,
+						"nl": 2
 					}
 				},
 				"pueue-send": {
 					"status": {
 						"en": 2,
-						"ko": 2
+						"ko": 2,
+						"nl": 2
 					}
 				},
 				"pueue-shutdown": {
 					"status": {
 						"en": 2,
-						"ko": 2
+						"ko": 2,
+						"nl": 2
 					}
 				},
 				"pueue-start": {
 					"status": {
 						"en": 2,
-						"ko": 2
+						"ko": 2,
+						"nl": 2
 					}
 				},
 				"pueue-stash": {
 					"status": {
 						"en": 2,
-						"ko": 2
+						"ko": 2,
+						"nl": 2
 					}
 				},
 				"pueue-status": {
 					"status": {
 						"en": 2,
-						"ko": 2
+						"ko": 2,
+						"nl": 2
 					}
 				},
 				"pueue-switch": {
 					"status": {
 						"en": 2,
-						"ko": 2
+						"ko": 2,
+						"nl": 2
 					}
 				},
 				"pulumi": {
@@ -37121,6 +37231,7 @@
 					"status": {
 						"en": 2,
 						"ko": 2,
+						"nl": 2,
 						"ru": 2,
 						"zh": 2
 					}
@@ -37129,6 +37240,7 @@
 					"status": {
 						"en": 2,
 						"ko": 2,
+						"nl": 2,
 						"ru": 2,
 						"zh": 2
 					}
@@ -37137,6 +37249,7 @@
 					"status": {
 						"en": 2,
 						"ko": 2,
+						"nl": 2,
 						"ru": 2,
 						"zh": 2
 					}
@@ -37145,6 +37258,7 @@
 					"status": {
 						"en": 2,
 						"ko": 2,
+						"nl": 2,
 						"ru": 2,
 						"zh": 2
 					}
@@ -37153,6 +37267,7 @@
 					"status": {
 						"en": 2,
 						"ko": 2,
+						"nl": 2,
 						"ru": 2,
 						"zh": 2
 					}
@@ -39257,31 +39372,36 @@
 				"sui": {
 					"status": {
 						"en": 2,
-						"ko": 2
+						"ko": 2,
+						"nl": 2
 					}
 				},
 				"sui-client": {
 					"status": {
 						"en": 2,
-						"ko": 2
+						"ko": 2,
+						"nl": 2
 					}
 				},
 				"sui-client-faucet": {
 					"status": {
 						"en": 2,
-						"ko": 2
+						"ko": 2,
+						"nl": 2
 					}
 				},
 				"sui-client-ptb": {
 					"status": {
 						"en": 2,
-						"ko": 2
+						"ko": 2,
+						"nl": 2
 					}
 				},
 				"sui-move": {
 					"status": {
 						"en": 2,
-						"ko": 2
+						"ko": 2,
+						"nl": 2
 					}
 				},
 				"sum": {
@@ -42572,6 +42692,7 @@
 						"en": 2,
 						"es": 2,
 						"ko": 2,
+						"nl": 2,
 						"pt_BR": 2
 					}
 				},
@@ -42579,32 +42700,37 @@
 					"status": {
 						"en": 2,
 						"ko": 2,
+						"nl": 2,
 						"pt_BR": 2
 					}
 				},
 				"virsh-domblkinfo": {
 					"status": {
 						"en": 2,
-						"ko": 2
+						"ko": 2,
+						"nl": 2
 					}
 				},
 				"virsh-domblklist": {
 					"status": {
 						"en": 2,
 						"ko": 1,
+						"nl": 2,
 						"pt_BR": 1
 					}
 				},
 				"virsh-dumpxml": {
 					"status": {
 						"en": 2,
-						"ko": 2
+						"ko": 2,
+						"nl": 2
 					}
 				},
 				"virsh-help": {
 					"status": {
 						"en": 2,
 						"ko": 2,
+						"nl": 2,
 						"pt_BR": 2
 					}
 				},
@@ -42612,6 +42738,7 @@
 					"status": {
 						"en": 2,
 						"ko": 2,
+						"nl": 2,
 						"pt_BR": 2
 					}
 				},
@@ -42619,6 +42746,7 @@
 					"status": {
 						"en": 2,
 						"ko": 2,
+						"nl": 2,
 						"pt_BR": 2
 					}
 				},
@@ -42626,6 +42754,7 @@
 					"status": {
 						"en": 2,
 						"ko": 2,
+						"nl": 2,
 						"pt_BR": 2
 					}
 				},
@@ -42633,6 +42762,7 @@
 					"status": {
 						"en": 2,
 						"ko": 2,
+						"nl": 2,
 						"pt_BR": 2
 					}
 				},
@@ -42640,6 +42770,7 @@
 					"status": {
 						"en": 2,
 						"ko": 2,
+						"nl": 2,
 						"pt_BR": 2
 					}
 				},
@@ -42647,6 +42778,7 @@
 					"status": {
 						"en": 2,
 						"ko": 2,
+						"nl": 2,
 						"pt_BR": 2
 					}
 				},
@@ -42654,6 +42786,7 @@
 					"status": {
 						"en": 2,
 						"ko": 2,
+						"nl": 2,
 						"pt_BR": 2
 					}
 				},
@@ -42661,6 +42794,7 @@
 					"status": {
 						"en": 2,
 						"ko": 2,
+						"nl": 2,
 						"pt_BR": 2
 					}
 				},
@@ -42668,6 +42802,7 @@
 					"status": {
 						"en": 2,
 						"ko": 2,
+						"nl": 2,
 						"pt_BR": 2
 					}
 				},
@@ -42675,31 +42810,36 @@
 					"status": {
 						"en": 2,
 						"ko": 2,
+						"nl": 2,
 						"pt_BR": 2
 					}
 				},
 				"virsh-snapshot-delete": {
 					"status": {
 						"en": 2,
-						"ko": 2
+						"ko": 2,
+						"nl": 2
 					}
 				},
 				"virsh-snapshot-dumpxml": {
 					"status": {
 						"en": 2,
-						"ko": 2
+						"ko": 2,
+						"nl": 2
 					}
 				},
 				"virsh-snapshot-list": {
 					"status": {
 						"en": 2,
-						"ko": 2
+						"ko": 2,
+						"nl": 2
 					}
 				},
 				"virsh-undefine": {
 					"status": {
 						"en": 2,
 						"ko": 2,
+						"nl": 2,
 						"pt_BR": 2
 					}
 				},
@@ -42889,85 +43029,99 @@
 				"wacli": {
 					"status": {
 						"en": 2,
-						"ko": 2
+						"ko": 2,
+						"nl": 2
 					}
 				},
 				"wacli-auth": {
 					"status": {
 						"en": 2,
-						"ko": 2
+						"ko": 2,
+						"nl": 2
 					}
 				},
 				"wacli-contacts-alias-set": {
 					"status": {
 						"en": 2,
-						"ko": 2
+						"ko": 2,
+						"nl": 2
 					}
 				},
 				"wacli-contacts-refresh": {
 					"status": {
 						"en": 2,
-						"ko": 2
+						"ko": 2,
+						"nl": 2
 					}
 				},
 				"wacli-contacts-search": {
 					"status": {
 						"en": 2,
-						"ko": 2
+						"ko": 2,
+						"nl": 2
 					}
 				},
 				"wacli-contacts-show": {
 					"status": {
 						"en": 2,
-						"ko": 2
+						"ko": 2,
+						"nl": 2
 					}
 				},
 				"wacli-contacts-tags-add": {
 					"status": {
 						"en": 2,
-						"ko": 2
+						"ko": 2,
+						"nl": 2
 					}
 				},
 				"wacli-messages-context": {
 					"status": {
 						"en": 2,
-						"ko": 2
+						"ko": 2,
+						"nl": 2
 					}
 				},
 				"wacli-messages-list": {
 					"status": {
 						"en": 2,
-						"ko": 2
+						"ko": 2,
+						"nl": 2
 					}
 				},
 				"wacli-messages-search": {
 					"status": {
 						"en": 2,
-						"ko": 2
+						"ko": 2,
+						"nl": 2
 					}
 				},
 				"wacli-messages-show": {
 					"status": {
 						"en": 2,
-						"ko": 2
+						"ko": 2,
+						"nl": 2
 					}
 				},
 				"wacli-send-file": {
 					"status": {
 						"en": 2,
-						"ko": 2
+						"ko": 2,
+						"nl": 2
 					}
 				},
 				"wacli-send-text": {
 					"status": {
 						"en": 2,
-						"ko": 2
+						"ko": 2,
+						"nl": 2
 					}
 				},
 				"wacli-sync": {
 					"status": {
 						"en": 2,
-						"ko": 2
+						"ko": 2,
+						"nl": 2
 					}
 				},
 				"wafw00f": {
@@ -44294,6 +44448,7 @@
 					"status": {
 						"en": 2,
 						"ko": 2,
+						"nl": 2,
 						"zh": 2
 					}
 				},
@@ -44301,6 +44456,7 @@
 					"status": {
 						"en": 2,
 						"ko": 2,
+						"nl": 2,
 						"zh": 2
 					}
 				},
@@ -44308,6 +44464,7 @@
 					"status": {
 						"en": 2,
 						"ko": 2,
+						"nl": 2,
 						"zh": 2
 					}
 				},
@@ -44315,6 +44472,7 @@
 					"status": {
 						"en": 2,
 						"ko": 2,
+						"nl": 2,
 						"zh": 2
 					}
 				},
@@ -44322,6 +44480,7 @@
 					"status": {
 						"en": 2,
 						"ko": 2,
+						"nl": 2,
 						"zh": 2
 					}
 				},
@@ -44329,6 +44488,7 @@
 					"status": {
 						"en": 2,
 						"ko": 2,
+						"nl": 2,
 						"zh": 2
 					}
 				},
@@ -44336,6 +44496,7 @@
 					"status": {
 						"en": 2,
 						"ko": 2,
+						"nl": 2,
 						"zh": 2
 					}
 				},
@@ -44343,6 +44504,7 @@
 					"status": {
 						"en": 2,
 						"ko": 2,
+						"nl": 2,
 						"zh": 2
 					}
 				},
@@ -44350,6 +44512,7 @@
 					"status": {
 						"en": 2,
 						"ko": 2,
+						"nl": 2,
 						"zh": 2
 					}
 				},
@@ -44357,6 +44520,7 @@
 					"status": {
 						"en": 2,
 						"ko": 2,
+						"nl": 2,
 						"zh": 2
 					}
 				},
@@ -44364,6 +44528,7 @@
 					"status": {
 						"en": 2,
 						"ko": 2,
+						"nl": 2,
 						"zh": 2
 					}
 				},
@@ -44371,6 +44536,7 @@
 					"status": {
 						"en": 2,
 						"ko": 2,
+						"nl": 2,
 						"zh": 2
 					}
 				},
@@ -44378,6 +44544,7 @@
 					"status": {
 						"en": 2,
 						"ko": 2,
+						"nl": 2,
 						"zh": 2
 					}
 				},
@@ -44385,6 +44552,7 @@
 					"status": {
 						"en": 2,
 						"ko": 2,
+						"nl": 2,
 						"zh": 2
 					}
 				},
@@ -44392,6 +44560,7 @@
 					"status": {
 						"en": 2,
 						"ko": 2,
+						"nl": 2,
 						"zh": 2
 					}
 				},
@@ -44399,6 +44568,7 @@
 					"status": {
 						"en": 2,
 						"ko": 2,
+						"nl": 2,
 						"zh": 2
 					}
 				},
@@ -44991,91 +45161,106 @@
 				"zeroclaw": {
 					"status": {
 						"en": 2,
-						"ko": 2
+						"ko": 2,
+						"nl": 2
 					}
 				},
 				"zeroclaw-agent": {
 					"status": {
 						"en": 2,
-						"ko": 2
+						"ko": 2,
+						"nl": 2
 					}
 				},
 				"zeroclaw-channel": {
 					"status": {
 						"en": 2,
-						"ko": 2
+						"ko": 2,
+						"nl": 2
 					}
 				},
 				"zeroclaw-cron": {
 					"status": {
 						"en": 2,
-						"ko": 2
+						"ko": 2,
+						"nl": 2
 					}
 				},
 				"zeroclaw-daemon": {
 					"status": {
 						"en": 2,
-						"ko": 2
+						"ko": 2,
+						"nl": 2
 					}
 				},
 				"zeroclaw-doctor": {
 					"status": {
 						"en": 2,
-						"ko": 2
+						"ko": 2,
+						"nl": 2
 					}
 				},
 				"zeroclaw-gateway": {
 					"status": {
 						"en": 2,
-						"ko": 2
+						"ko": 2,
+						"nl": 2
 					}
 				},
 				"zeroclaw-hardware": {
 					"status": {
 						"en": 2,
-						"ko": 2
+						"ko": 2,
+						"nl": 2
 					}
 				},
 				"zeroclaw-integrations": {
 					"status": {
 						"en": 2,
-						"ko": 2
+						"ko": 2,
+						"nl": 2
 					}
 				},
 				"zeroclaw-migrate": {
 					"status": {
 						"en": 2,
-						"ko": 2
+						"ko": 2,
+						"nl": 2
 					}
 				},
 				"zeroclaw-models": {
 					"status": {
 						"en": 2,
-						"ko": 2
+						"ko": 2,
+						"nl": 2
 					}
 				},
 				"zeroclaw-onboard": {
 					"status": {
 						"en": 2,
-						"ko": 2
+						"ko": 2,
+						"nl": 2
 					}
 				},
 				"zeroclaw-service": {
 					"status": {
 						"en": 2,
-						"ko": 2
+						"ko": 2,
+						"nl": 2
 					}
 				},
 				"zeroclaw-skills": {
 					"status": {
 						"en": 2,
-						"ko": 2
+						"ko": 2,
+						"nl": 2
 					}
 				},
 				"zeroclaw-status": {
 					"status": {
 						"en": 2,
-						"ko": 2
+						"ko": 2,
+						"nl": 2
 					}
 				},
 				"zerotier-cli": {
@@ -46250,7 +46435,7 @@
 				"de": 7,
 				"el": 3,
 				"en": 100,
-				"es": 32,
+				"es": 31,
 				"fa": 4,
 				"fi": 8,
 				"fr": 13,
@@ -46259,12 +46444,12 @@
 				"id": 8,
 				"it": 18,
 				"ja": 4,
-				"ko": 72,
+				"ko": 71,
 				"lo": 3,
 				"ml": 9,
 				"nb": 3,
 				"ne": 3,
-				"nl": 23,
+				"nl": 24,
 				"no": 3,
 				"pl": 8,
 				"pt_BR": 11,
@@ -47329,6 +47514,11 @@
 						"ko": 2,
 						"ru": 2,
 						"zh": 2
+					}
+				},
+				"apt-depends": {
+					"status": {
+						"en": 2
 					}
 				},
 				"apt-download": {
@@ -60958,7 +61148,8 @@
 				"steamos-add-to-steam": {
 					"status": {
 						"en": 2,
-						"ko": 2
+						"ko": 2,
+						"nl": 2
 					}
 				},
 				"steamos-boot-install": {
@@ -61010,34 +61201,40 @@
 				},
 				"steamos-bootdebug": {
 					"status": {
-						"en": 2
+						"en": 2,
+						"nl": 2
 					}
 				},
 				"steamos-chroot": {
 					"status": {
 						"en": 2,
-						"es": 2
+						"es": 2,
+						"nl": 2
 					}
 				},
 				"steamos-devmode": {
 					"status": {
-						"en": 2
+						"en": 2,
+						"nl": 2
 					}
 				},
 				"steamos-dump-info": {
 					"status": {
 						"en": 2,
-						"ko": 2
+						"ko": 2,
+						"nl": 2
 					}
 				},
 				"steamos-factory-reset": {
 					"status": {
-						"en": 2
+						"en": 2,
+						"nl": 2
 					}
 				},
 				"steamos-factory-reset-config": {
 					"status": {
-						"en": 2
+						"en": 2,
+						"nl": 2
 					}
 				},
 				"steamos-finalize-install": {
@@ -61050,18 +61247,21 @@
 				"steamos-readonly": {
 					"status": {
 						"en": 2,
-						"ko": 1
+						"ko": 1,
+						"nl": 2
 					}
 				},
 				"steamos-select-branch": {
 					"status": {
-						"en": 2
+						"en": 2,
+						"nl": 2
 					}
 				},
 				"steamos-session-select": {
 					"status": {
 						"en": 2,
-						"ko": 1
+						"ko": 1,
+						"nl": 2
 					}
 				},
 				"steamos-update": {
@@ -70382,7 +70582,7 @@
 				"ml": 8,
 				"nb": 7,
 				"ne": 8,
-				"nl": 36,
+				"nl": 44,
 				"no": 8,
 				"pl": 16,
 				"pt_BR": 15,
@@ -70528,7 +70728,7 @@
 						"fr": 2,
 						"hi": 1,
 						"id": 2,
-						"it": 1,
+						"it": 2,
 						"ja": 1,
 						"ko": 2,
 						"ml": 2,
@@ -70577,7 +70777,7 @@
 						"es": 2,
 						"hi": 1,
 						"id": 1,
-						"it": 1,
+						"it": 2,
 						"ja": 1,
 						"ko": 1,
 						"nl": 2,
@@ -71051,7 +71251,7 @@
 						"fr": 2,
 						"hi": 2,
 						"id": 2,
-						"it": 1,
+						"it": 2,
 						"ja": 1,
 						"ko": 2,
 						"lo": 1,
@@ -71071,7 +71271,7 @@
 						"es": 2,
 						"hi": 2,
 						"id": 2,
-						"it": 1,
+						"it": 2,
 						"ja": 1,
 						"ko": 2,
 						"nl": 2,
@@ -71283,7 +71483,7 @@
 						"de": 1,
 						"en": 2,
 						"es": 2,
-						"it": 1,
+						"it": 2,
 						"ko": 2,
 						"nl": 2,
 						"ta": 2,
@@ -71300,7 +71500,7 @@
 						"fr": 2,
 						"hi": 1,
 						"id": 2,
-						"it": 1,
+						"it": 2,
 						"ja": 1,
 						"ko": 1,
 						"nl": 2,
@@ -71596,7 +71796,8 @@
 					"status": {
 						"en": 2,
 						"es": 2,
-						"ko": 2
+						"ko": 2,
+						"nl": 2
 					}
 				},
 				"get-alias": {
@@ -71611,7 +71812,8 @@
 					"status": {
 						"en": 2,
 						"es": 2,
-						"ko": 2
+						"ko": 2,
+						"nl": 2
 					}
 				},
 				"get-clipboard": {
@@ -71626,7 +71828,8 @@
 					"status": {
 						"en": 2,
 						"es": 2,
-						"ko": 2
+						"ko": 2,
+						"nl": 2
 					}
 				},
 				"get-content": {
@@ -71634,7 +71837,8 @@
 						"en": 2,
 						"es": 2,
 						"hi": 2,
-						"ko": 2
+						"ko": 2,
+						"nl": 2
 					}
 				},
 				"get-date": {
@@ -71642,14 +71846,16 @@
 						"en": 2,
 						"es": 2,
 						"id": 2,
-						"ko": 2
+						"ko": 2,
+						"nl": 2
 					}
 				},
 				"get-dedupproperties": {
 					"status": {
 						"en": 2,
 						"es": 2,
-						"ko": 2
+						"ko": 2,
+						"nl": 2
 					}
 				},
 				"get-filehash": {
@@ -71658,6 +71864,7 @@
 						"es": 1,
 						"id": 2,
 						"ko": 1,
+						"nl": 2,
 						"zh": 1
 					}
 				},
@@ -71692,21 +71899,24 @@
 					"status": {
 						"en": 2,
 						"es": 2,
-						"ko": 2
+						"ko": 2,
+						"nl": 2
 					}
 				},
 				"get-wuhistory": {
 					"status": {
 						"en": 2,
 						"es": 2,
-						"ko": 2
+						"ko": 2,
+						"nl": 2
 					}
 				},
 				"get-wusettings": {
 					"status": {
 						"en": 2,
 						"es": 2,
-						"ko": 2
+						"ko": 2,
+						"nl": 2
 					}
 				},
 				"gethelpcmd": {
@@ -72077,7 +72287,7 @@
 						"es": 2,
 						"hi": 2,
 						"id": 2,
-						"it": 1,
+						"it": 2,
 						"ja": 1,
 						"ko": 2,
 						"nl": 2,
@@ -72757,7 +72967,7 @@
 						"fr": 2,
 						"hi": 1,
 						"id": 2,
-						"it": 1,
+						"it": 2,
 						"ko": 2,
 						"ne": 1,
 						"nl": 2,
@@ -72794,6 +73004,7 @@
 						"en": 2,
 						"es": 2,
 						"ko": 2,
+						"nl": 2,
 						"zh": 2
 					}
 				},
@@ -72802,6 +73013,7 @@
 						"en": 2,
 						"es": 2,
 						"ko": 2,
+						"nl": 2,
 						"zh": 1
 					}
 				},
@@ -72810,6 +73022,7 @@
 						"en": 2,
 						"es": 2,
 						"ko": 2,
+						"nl": 2,
 						"zh": 2
 					}
 				},
@@ -72818,6 +73031,7 @@
 						"en": 2,
 						"es": 2,
 						"ko": 2,
+						"nl": 2,
 						"zh": 2
 					}
 				},
@@ -72826,6 +73040,7 @@
 						"en": 2,
 						"es": 2,
 						"ko": 2,
+						"nl": 2,
 						"zh": 2
 					}
 				},
@@ -72834,6 +73049,7 @@
 						"en": 2,
 						"es": 2,
 						"ko": 2,
+						"nl": 2,
 						"zh": 2
 					}
 				},
@@ -72842,6 +73058,7 @@
 						"en": 2,
 						"es": 2,
 						"ko": 2,
+						"nl": 2,
 						"zh": 2
 					}
 				},
@@ -72850,6 +73067,7 @@
 						"en": 2,
 						"es": 2,
 						"ko": 2,
+						"nl": 2,
 						"zh": 1
 					}
 				},
@@ -72858,6 +73076,7 @@
 						"en": 2,
 						"es": 2,
 						"ko": 2,
+						"nl": 2,
 						"zh": 2
 					}
 				},
@@ -72866,6 +73085,7 @@
 						"en": 2,
 						"es": 2,
 						"ko": 2,
+						"nl": 2,
 						"zh": 2
 					}
 				},
@@ -73424,6 +73644,7 @@
 						"en": 2,
 						"es": 2,
 						"ko": 2,
+						"nl": 2,
 						"pl": 2,
 						"ru": 2,
 						"zh": 2,
@@ -73434,7 +73655,8 @@
 					"status": {
 						"en": 2,
 						"es": 2,
-						"ko": 2
+						"ko": 2,
+						"nl": 2
 					}
 				},
 				"set-alias": {
@@ -73460,7 +73682,8 @@
 						"en": 2,
 						"es": 2,
 						"fr": 2,
-						"ko": 2
+						"ko": 2,
+						"nl": 2
 					}
 				},
 				"set-location": {
@@ -73478,14 +73701,16 @@
 						"en": 2,
 						"es": 2,
 						"fr": 2,
-						"ko": 2
+						"ko": 2,
+						"nl": 2
 					}
 				},
 				"set-volume": {
 					"status": {
 						"en": 2,
 						"es": 2,
-						"ko": 2
+						"ko": 2,
+						"nl": 2
 					}
 				},
 				"setx": {
@@ -74011,7 +74236,7 @@
 						"fr": 2,
 						"hi": 2,
 						"id": 2,
-						"it": 1,
+						"it": 2,
 						"ja": 2,
 						"ko": 2,
 						"ta": 2,
