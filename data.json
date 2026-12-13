@@ -1,5 +1,5 @@
 {
-	"last_update": "Saturday, 12-Dec-26 01:00:12 CET",
+	"last_update": "Sunday, 13-Dec-26 01:00:12 CET",
 	"languages": [
 		"en",
 		"ar",
@@ -794,7 +794,7 @@
 				"ml": 4,
 				"nb": 4,
 				"ne": 4,
-				"nl": 28,
+				"nl": 30,
 				"no": 4,
 				"pl": 6,
 				"pt_BR": 13,
@@ -2766,7 +2766,8 @@
 				},
 				"avifdec": {
 					"status": {
-						"en": 2
+						"en": 2,
+						"nl": 2
 					}
 				},
 				"avifenc": {
@@ -17670,6 +17671,7 @@
 						"it": 2,
 						"ja": 2,
 						"ko": 2,
+						"nl": 2,
 						"ru": 2,
 						"tr": 2,
 						"zh": 2
@@ -17681,6 +17683,7 @@
 						"it": 2,
 						"ja": 2,
 						"ko": 2,
+						"nl": 2,
 						"sv": 2,
 						"tr": 2,
 						"zh": 2
@@ -17691,6 +17694,7 @@
 						"en": 2,
 						"it": 2,
 						"ko": 2,
+						"nl": 2,
 						"ru": 2,
 						"tr": 2,
 						"zh": 2
@@ -17701,6 +17705,7 @@
 						"en": 2,
 						"it": 2,
 						"ko": 2,
+						"nl": 2,
 						"tr": 2,
 						"zh": 2
 					}
@@ -17710,6 +17715,7 @@
 						"en": 2,
 						"it": 2,
 						"ko": 2,
+						"nl": 2,
 						"tr": 2,
 						"zh": 2
 					}
@@ -17719,6 +17725,7 @@
 						"en": 2,
 						"it": 2,
 						"ko": 2,
+						"nl": 2,
 						"tr": 2,
 						"zh": 2
 					}
@@ -17728,6 +17735,7 @@
 						"en": 2,
 						"it": 2,
 						"ko": 2,
+						"nl": 2,
 						"sv": 2,
 						"tr": 2
 					}
@@ -17737,6 +17745,7 @@
 						"en": 2,
 						"it": 2,
 						"ko": 2,
+						"nl": 2,
 						"tr": 2
 					}
 				},
@@ -17745,6 +17754,7 @@
 						"en": 2,
 						"it": 2,
 						"ko": 2,
+						"nl": 2,
 						"tr": 2
 					}
 				},
@@ -17753,6 +17763,7 @@
 						"en": 2,
 						"it": 1,
 						"ko": 1,
+						"nl": 2,
 						"tr": 1
 					}
 				},
@@ -17761,6 +17772,7 @@
 						"en": 2,
 						"it": 2,
 						"ko": 2,
+						"nl": 2,
 						"tr": 2
 					}
 				},
@@ -17769,6 +17781,7 @@
 						"en": 2,
 						"it": 2,
 						"ko": 2,
+						"nl": 2,
 						"tr": 2
 					}
 				},
@@ -17777,6 +17790,7 @@
 						"en": 2,
 						"it": 2,
 						"ko": 2,
+						"nl": 2,
 						"tr": 2
 					}
 				},
@@ -17786,6 +17800,7 @@
 						"it": 2,
 						"ja": 2,
 						"ko": 2,
+						"nl": 2,
 						"tr": 2,
 						"zh": 2
 					}
@@ -17795,6 +17810,7 @@
 						"en": 2,
 						"it": 2,
 						"ko": 2,
+						"nl": 2,
 						"ru": 2,
 						"tr": 2
 					}
@@ -17804,6 +17820,7 @@
 						"en": 2,
 						"it": 2,
 						"ko": 2,
+						"nl": 2,
 						"tr": 2
 					}
 				},
@@ -17812,6 +17829,7 @@
 						"en": 2,
 						"it": 2,
 						"ko": 2,
+						"nl": 2,
 						"tr": 2
 					}
 				},
@@ -17820,6 +17838,7 @@
 						"en": 2,
 						"it": 2,
 						"ko": 2,
+						"nl": 2,
 						"tr": 2
 					}
 				},
@@ -18787,7 +18806,8 @@
 					"status": {
 						"en": 2,
 						"es": 2,
-						"ko": 2
+						"ko": 2,
+						"nl": 2
 					}
 				},
 				"haxelib": {
@@ -32834,7 +32854,8 @@
 						"en": 2,
 						"es": 2,
 						"fr": 2,
-						"ko": 2
+						"ko": 2,
+						"nl": 2
 					}
 				},
 				"piper": {
@@ -33949,6 +33970,7 @@
 						"es": 2,
 						"it": 1,
 						"ko": 2,
+						"nl": 2,
 						"ru": 2,
 						"ta": 2
 					}
@@ -33956,163 +33978,190 @@
 				"poetry-about": {
 					"status": {
 						"en": 2,
-						"ko": 2
+						"ko": 2,
+						"nl": 2
 					}
 				},
 				"poetry-add": {
 					"status": {
 						"en": 2,
-						"ko": 2
+						"ko": 2,
+						"nl": 2
 					}
 				},
 				"poetry-build": {
 					"status": {
 						"en": 2,
-						"ko": 2
+						"ko": 2,
+						"nl": 2
 					}
 				},
 				"poetry-cache": {
 					"status": {
 						"en": 2,
-						"ko": 2
+						"ko": 2,
+						"nl": 2
 					}
 				},
 				"poetry-check": {
 					"status": {
 						"en": 2,
-						"ko": 2
+						"ko": 2,
+						"nl": 2
 					}
 				},
 				"poetry-config": {
 					"status": {
 						"en": 2,
-						"ko": 2
+						"ko": 2,
+						"nl": 2
 					}
 				},
 				"poetry-debug": {
 					"status": {
 						"en": 2,
-						"ko": 2
+						"ko": 2,
+						"nl": 2
 					}
 				},
 				"poetry-env": {
 					"status": {
 						"en": 2,
-						"ko": 2
+						"ko": 2,
+						"nl": 2
 					}
 				},
 				"poetry-export": {
 					"status": {
 						"en": 2,
-						"ko": 2
+						"ko": 2,
+						"nl": 2
 					}
 				},
 				"poetry-help": {
 					"status": {
 						"en": 2,
-						"ko": 2
+						"ko": 2,
+						"nl": 2
 					}
 				},
 				"poetry-init": {
 					"status": {
 						"en": 2,
-						"ko": 2
+						"ko": 2,
+						"nl": 2
 					}
 				},
 				"poetry-install": {
 					"status": {
 						"en": 2,
-						"ko": 2
+						"ko": 2,
+						"nl": 2
 					}
 				},
 				"poetry-list": {
 					"status": {
 						"en": 2,
-						"ko": 2
+						"ko": 2,
+						"nl": 2
 					}
 				},
 				"poetry-lock": {
 					"status": {
 						"en": 2,
-						"ko": 2
+						"ko": 2,
+						"nl": 2
 					}
 				},
 				"poetry-new": {
 					"status": {
 						"en": 2,
-						"ko": 2
+						"ko": 2,
+						"nl": 2
 					}
 				},
 				"poetry-publish": {
 					"status": {
 						"en": 2,
-						"ko": 2
+						"ko": 2,
+						"nl": 2
 					}
 				},
 				"poetry-python": {
 					"status": {
 						"en": 2,
-						"ko": 2
+						"ko": 2,
+						"nl": 2
 					}
 				},
 				"poetry-remove": {
 					"status": {
 						"en": 2,
-						"ko": 2
+						"ko": 2,
+						"nl": 2
 					}
 				},
 				"poetry-run": {
 					"status": {
 						"en": 2,
-						"ko": 2
+						"ko": 2,
+						"nl": 2
 					}
 				},
 				"poetry-search": {
 					"status": {
 						"en": 2,
-						"ko": 2
+						"ko": 2,
+						"nl": 2
 					}
 				},
 				"poetry-self": {
 					"status": {
 						"en": 2,
-						"ko": 2
+						"ko": 2,
+						"nl": 2
 					}
 				},
 				"poetry-shell": {
 					"status": {
 						"en": 2,
-						"ko": 2
+						"ko": 2,
+						"nl": 2
 					}
 				},
 				"poetry-show": {
 					"status": {
 						"en": 2,
-						"ko": 2
+						"ko": 2,
+						"nl": 2
 					}
 				},
 				"poetry-source": {
 					"status": {
 						"en": 2,
-						"ko": 2
+						"ko": 2,
+						"nl": 2
 					}
 				},
 				"poetry-sync": {
 					"status": {
 						"en": 2,
-						"ko": 2
+						"ko": 2,
+						"nl": 2
 					}
 				},
 				"poetry-update": {
 					"status": {
 						"en": 2,
-						"ko": 2
+						"ko": 2,
+						"nl": 2
 					}
 				},
 				"poetry-version": {
 					"status": {
 						"en": 2,
-						"ko": 2
+						"ko": 2,
+						"nl": 2
 					}
 				},
 				"pokeget": {
@@ -38178,6 +38227,7 @@
 					"status": {
 						"bs": 1,
 						"en": 2,
+						"es": 2,
 						"ko": 1,
 						"nl": 2,
 						"ta": 1
@@ -38475,6 +38525,7 @@
 				"smbserver.py": {
 					"status": {
 						"en": 2,
+						"es": 2,
 						"ko": 2,
 						"nl": 2
 					}
@@ -42104,38 +42155,44 @@
 						"en": 2,
 						"es": 2,
 						"fr": 2,
-						"ko": 2
+						"ko": 2,
+						"nl": 2
 					}
 				},
 				"vagrant-box": {
 					"status": {
 						"en": 2,
 						"es": 2,
-						"ko": 2
+						"ko": 2,
+						"nl": 2
 					}
 				},
 				"vagrant-destroy": {
 					"status": {
 						"en": 2,
-						"ko": 2
+						"ko": 2,
+						"nl": 2
 					}
 				},
 				"vagrant-global-status": {
 					"status": {
 						"en": 2,
-						"ko": 2
+						"ko": 2,
+						"nl": 2
 					}
 				},
 				"vagrant-halt": {
 					"status": {
 						"en": 2,
-						"ko": 2
+						"ko": 2,
+						"nl": 2
 					}
 				},
 				"vagrant-init": {
 					"status": {
 						"en": 2,
-						"ko": 2
+						"ko": 2,
+						"nl": 2
 					}
 				},
 				"vagrant-plugin": {
@@ -42143,73 +42200,85 @@
 						"en": 2,
 						"es": 2,
 						"fr": 2,
-						"ko": 2
+						"ko": 2,
+						"nl": 2
 					}
 				},
 				"vagrant-port": {
 					"status": {
 						"en": 2,
-						"ko": 2
+						"ko": 2,
+						"nl": 2
 					}
 				},
 				"vagrant-reload": {
 					"status": {
 						"en": 2,
-						"ko": 2
+						"ko": 2,
+						"nl": 2
 					}
 				},
 				"vagrant-resume": {
 					"status": {
 						"en": 2,
-						"ko": 2
+						"ko": 2,
+						"nl": 2
 					}
 				},
 				"vagrant-snapshot": {
 					"status": {
 						"en": 2,
-						"ko": 2
+						"ko": 2,
+						"nl": 2
 					}
 				},
 				"vagrant-ssh": {
 					"status": {
 						"en": 2,
-						"ko": 2
+						"ko": 2,
+						"nl": 2
 					}
 				},
 				"vagrant-ssh-config": {
 					"status": {
 						"en": 2,
-						"ko": 2
+						"ko": 2,
+						"nl": 2
 					}
 				},
 				"vagrant-status": {
 					"status": {
 						"en": 2,
-						"ko": 2
+						"ko": 2,
+						"nl": 2
 					}
 				},
 				"vagrant-suspend": {
 					"status": {
 						"en": 2,
-						"ko": 2
+						"ko": 2,
+						"nl": 2
 					}
 				},
 				"vagrant-upload": {
 					"status": {
 						"en": 2,
-						"ko": 2
+						"ko": 2,
+						"nl": 2
 					}
 				},
 				"vagrant-validate": {
 					"status": {
 						"en": 2,
-						"ko": 2
+						"ko": 2,
+						"nl": 2
 					}
 				},
 				"vagrant-version": {
 					"status": {
 						"en": 2,
-						"ko": 2
+						"ko": 2,
+						"nl": 2
 					}
 				},
 				"vainfo": {
@@ -46449,13 +46518,13 @@
 				"ml": 9,
 				"nb": 3,
 				"ne": 3,
-				"nl": 24,
+				"nl": 25,
 				"no": 3,
 				"pl": 8,
 				"pt_BR": 11,
 				"pt_PT": 4,
 				"ro": 3,
-				"ru": 9,
+				"ru": 10,
 				"si": 3,
 				"sr": 3,
 				"sv": 3,
@@ -46954,7 +47023,7 @@
 						"fr": 2,
 						"hi": 2,
 						"id": 2,
-						"it": 1,
+						"it": 2,
 						"ko": 2,
 						"nl": 2,
 						"pt_BR": 2,
@@ -47157,7 +47226,7 @@
 						"fr": 1,
 						"hi": 1,
 						"id": 2,
-						"it": 1,
+						"it": 2,
 						"ja": 1,
 						"ko": 1,
 						"pl": 2,
@@ -47467,7 +47536,8 @@
 				},
 				"apt-autoclean": {
 					"status": {
-						"en": 2
+						"en": 2,
+						"ru": 2
 					}
 				},
 				"apt-autoremove": {
@@ -47496,7 +47566,8 @@
 				},
 				"apt-changelog": {
 					"status": {
-						"en": 2
+						"en": 2,
+						"ru": 2
 					}
 				},
 				"apt-clean": {
@@ -47518,12 +47589,14 @@
 				},
 				"apt-depends": {
 					"status": {
-						"en": 2
+						"en": 2,
+						"ru": 2
 					}
 				},
 				"apt-download": {
 					"status": {
-						"en": 2
+						"en": 2,
+						"ru": 2
 					}
 				},
 				"apt-file": {
@@ -47546,7 +47619,8 @@
 				},
 				"apt-full-upgrade": {
 					"status": {
-						"en": 2
+						"en": 2,
+						"ru": 2
 					}
 				},
 				"apt-get": {
@@ -47657,7 +47731,8 @@
 				},
 				"apt-search": {
 					"status": {
-						"en": 2
+						"en": 2,
+						"ru": 2
 					}
 				},
 				"apt-show": {
@@ -47668,7 +47743,8 @@
 				},
 				"apt-showsrc": {
 					"status": {
-						"en": 2
+						"en": 2,
+						"ru": 2
 					}
 				},
 				"apt-update": {
@@ -47679,17 +47755,20 @@
 				},
 				"apt-upgrade": {
 					"status": {
-						"en": 2
+						"en": 2,
+						"ru": 2
 					}
 				},
 				"apt-why": {
 					"status": {
-						"en": 2
+						"en": 2,
+						"ru": 2
 					}
 				},
 				"apt-why-not": {
 					"status": {
-						"en": 2
+						"en": 2,
+						"ru": 2
 					}
 				},
 				"aptitude": {
@@ -47778,7 +47857,7 @@
 						"en": 2,
 						"es": 1,
 						"hi": 1,
-						"it": 1,
+						"it": 2,
 						"ko": 1,
 						"nl": 2,
 						"pt_BR": 1,
@@ -52996,7 +53075,8 @@
 						"en": 2,
 						"es": 2,
 						"it": 2,
-						"ko": 2
+						"ko": 2,
+						"nl": 2
 					}
 				},
 				"grub-editenv": {
@@ -53004,7 +53084,8 @@
 						"en": 2,
 						"es": 2,
 						"it": 2,
-						"ko": 1
+						"ko": 1,
+						"nl": 2
 					}
 				},
 				"grub-file": {
@@ -53012,7 +53093,8 @@
 						"en": 2,
 						"es": 2,
 						"it": 2,
-						"ko": 2
+						"ko": 2,
+						"nl": 2
 					}
 				},
 				"grub-install": {
@@ -53021,6 +53103,7 @@
 						"es": 2,
 						"it": 2,
 						"ko": 1,
+						"nl": 2,
 						"tr": 2,
 						"zh": 1
 					}
@@ -53038,17 +53121,20 @@
 				},
 				"grub-mkfont": {
 					"status": {
-						"en": 2
+						"en": 2,
+						"nl": 2
 					}
 				},
 				"grub-mkimage": {
 					"status": {
-						"en": 2
+						"en": 2,
+						"nl": 2
 					}
 				},
 				"grub-mkrelpath": {
 					"status": {
-						"en": 2
+						"en": 2,
+						"nl": 2
 					}
 				},
 				"grub-mkrescue": {
@@ -53056,26 +53142,30 @@
 						"en": 2,
 						"es": 2,
 						"it": 2,
-						"ko": 2
+						"ko": 2,
+						"nl": 2
 					}
 				},
 				"grub-mkstandalone": {
 					"status": {
-						"en": 2
+						"en": 2,
+						"nl": 2
 					}
 				},
 				"grub-mount": {
 					"status": {
 						"en": 2,
 						"it": 2,
-						"ko": 2
+						"ko": 2,
+						"nl": 2
 					}
 				},
 				"grub-probe": {
 					"status": {
 						"en": 2,
 						"it": 2,
-						"ko": 2
+						"ko": 2,
+						"nl": 2
 					}
 				},
 				"grub-reboot": {
@@ -53084,6 +53174,7 @@
 						"es": 2,
 						"it": 2,
 						"ko": 2,
+						"nl": 2,
 						"tr": 2
 					}
 				},
@@ -53092,7 +53183,8 @@
 						"en": 2,
 						"es": 2,
 						"it": 2,
-						"ko": 2
+						"ko": 2,
+						"nl": 2
 					}
 				},
 				"grub-set-default": {
@@ -53100,7 +53192,8 @@
 						"en": 2,
 						"es": 2,
 						"it": 2,
-						"ko": 2
+						"ko": 2,
+						"nl": 2
 					}
 				},
 				"grub2-mkpasswd-pbkdf2": {
@@ -53190,7 +53283,7 @@
 						"en": 2,
 						"es": 2,
 						"id": 2,
-						"it": 1,
+						"it": 2,
 						"ko": 2
 					}
 				},
@@ -54023,7 +54116,7 @@
 					"status": {
 						"en": 2,
 						"es": 2,
-						"it": 1,
+						"it": 2,
 						"ko": 2,
 						"nl": 2,
 						"tr": 2,
@@ -55283,7 +55376,7 @@
 						"en": 2,
 						"es": 2,
 						"hi": 1,
-						"it": 1,
+						"it": 2,
 						"tr": 2
 					}
 				},
@@ -56074,7 +56167,7 @@
 					"status": {
 						"en": 2,
 						"es": 1,
-						"it": 1,
+						"it": 2,
 						"ko": 1,
 						"zh": 1
 					}
@@ -56125,7 +56218,7 @@
 						"de": 1,
 						"en": 2,
 						"es": 2,
-						"it": 1,
+						"it": 2,
 						"ko": 2,
 						"nl": 2,
 						"tr": 2
@@ -58326,7 +58419,7 @@
 						"en": 2,
 						"es": 2,
 						"id": 2,
-						"it": 1,
+						"it": 2,
 						"ko": 2,
 						"pt_BR": 2,
 						"zh": 2
@@ -63091,6 +63184,7 @@
 						"it": 2,
 						"ja": 2,
 						"ko": 2,
+						"nl": 2,
 						"pt_BR": 2,
 						"ru": 2,
 						"ta": 2
@@ -63100,30 +63194,35 @@
 					"status": {
 						"en": 2,
 						"fr": 2,
+						"nl": 2,
 						"ru": 2
 					}
 				},
 				"ufw-app": {
 					"status": {
 						"en": 2,
+						"nl": 2,
 						"ru": 2
 					}
 				},
 				"ufw-default": {
 					"status": {
 						"en": 2,
+						"nl": 2,
 						"ru": 2
 					}
 				},
 				"ufw-delete": {
 					"status": {
 						"en": 2,
+						"nl": 2,
 						"ru": 2
 					}
 				},
 				"ufw-deny": {
 					"status": {
 						"en": 2,
+						"nl": 2,
 						"ru": 2
 					}
 				},
@@ -63131,6 +63230,7 @@
 					"status": {
 						"en": 2,
 						"fr": 2,
+						"nl": 2,
 						"ru": 2
 					}
 				},
@@ -63138,65 +63238,85 @@
 					"status": {
 						"en": 2,
 						"fr": 2,
+						"nl": 2,
 						"ru": 2
 					}
 				},
 				"ufw-insert": {
 					"status": {
-						"en": 2
+						"en": 2,
+						"nl": 2,
+						"ru": 2
 					}
 				},
 				"ufw-limit": {
 					"status": {
 						"en": 2,
+						"nl": 2,
 						"ru": 2
 					}
 				},
 				"ufw-logging": {
 					"status": {
-						"en": 2
+						"en": 2,
+						"nl": 2,
+						"ru": 2
 					}
 				},
 				"ufw-prepend": {
 					"status": {
-						"en": 2
+						"en": 2,
+						"nl": 2,
+						"ru": 2
 					}
 				},
 				"ufw-reject": {
 					"status": {
-						"en": 2
+						"en": 2,
+						"nl": 2,
+						"ru": 2
 					}
 				},
 				"ufw-reload": {
 					"status": {
-						"en": 2
+						"en": 2,
+						"nl": 2,
+						"ru": 2
 					}
 				},
 				"ufw-reset": {
 					"status": {
-						"en": 2
+						"en": 2,
+						"nl": 2,
+						"ru": 2
 					}
 				},
 				"ufw-route": {
 					"status": {
-						"en": 2
+						"en": 2,
+						"nl": 2,
+						"ru": 2
 					}
 				},
 				"ufw-show": {
 					"status": {
-						"en": 2
+						"en": 2,
+						"nl": 2,
+						"ru": 2
 					}
 				},
 				"ufw-status": {
 					"status": {
 						"en": 2,
 						"fr": 2,
+						"nl": 2,
 						"ru": 2
 					}
 				},
 				"ufw-version": {
 					"status": {
 						"en": 2,
+						"nl": 2,
 						"ru": 2
 					}
 				},
@@ -64697,7 +64817,7 @@
 						"de": 1,
 						"en": 2,
 						"es": 1,
-						"it": 1,
+						"it": 2,
 						"ko": 1,
 						"nl": 2,
 						"pt_BR": 1
@@ -64779,7 +64899,7 @@
 						"en": 2,
 						"es": 2,
 						"fr": 2,
-						"it": 1,
+						"it": 2,
 						"ko": 2,
 						"pt_BR": 2,
 						"zh": 1
