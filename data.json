@@ -1,5 +1,5 @@
 {
-	"last_update": "Monday, 14-Dec-26 01:00:12 CET",
+	"last_update": "Tuesday, 15-Dec-26 01:00:13 CET",
 	"languages": [
 		"en",
 		"ar",
@@ -978,7 +978,8 @@
 				"2048": {
 					"status": {
 						"en": 2,
-						"ko": 2
+						"ko": 2,
+						"nl": 2
 					}
 				},
 				"2to3": {
@@ -2096,7 +2097,8 @@
 						"en": 2,
 						"fr": 2,
 						"id": 2,
-						"ko": 2
+						"ko": 2,
+						"nl": 2
 					}
 				},
 				"apg": {
@@ -24657,6 +24659,11 @@
 						"nl": 2
 					}
 				},
+				"llm-similar": {
+					"status": {
+						"en": 2
+					}
+				},
 				"llvd": {
 					"status": {
 						"en": 2,
@@ -33664,6 +33671,7 @@
 						"ko": 2,
 						"nl": 2,
 						"pt_BR": 2,
+						"ru": 2,
 						"ta": 2
 					}
 				},
@@ -33673,14 +33681,16 @@
 						"es": 2,
 						"ko": 2,
 						"nl": 2,
-						"pt_BR": 2
+						"pt_BR": 2,
+						"ru": 2
 					}
 				},
 				"podman-commit": {
 					"status": {
 						"en": 2,
 						"es": 2,
-						"nl": 2
+						"nl": 2,
+						"ru": 2
 					}
 				},
 				"podman-compose": {
@@ -33690,7 +33700,8 @@
 						"fr": 2,
 						"ko": 2,
 						"nl": 2,
-						"pt_BR": 2
+						"pt_BR": 2,
+						"ru": 2
 					}
 				},
 				"podman-container-commit": {
@@ -33743,7 +33754,8 @@
 				"podman-exec": {
 					"status": {
 						"en": 2,
-						"nl": 2
+						"nl": 2,
+						"ru": 2
 					}
 				},
 				"podman-export": {
@@ -33751,7 +33763,8 @@
 						"en": 2,
 						"es": 2,
 						"ko": 2,
-						"nl": 2
+						"nl": 2,
+						"ru": 2
 					}
 				},
 				"podman-image": {
@@ -33760,7 +33773,8 @@
 						"es": 2,
 						"ko": 2,
 						"nl": 2,
-						"pt_BR": 2
+						"pt_BR": 2,
+						"ru": 2
 					}
 				},
 				"podman-image-load": {
@@ -33863,7 +33877,8 @@
 						"es": 2,
 						"ko": 2,
 						"nl": 2,
-						"pt_BR": 2
+						"pt_BR": 2,
+						"ru": 2
 					}
 				},
 				"podman-import": {
@@ -33871,7 +33886,8 @@
 						"en": 2,
 						"es": 2,
 						"ko": 2,
-						"nl": 2
+						"nl": 2,
+						"ru": 2
 					}
 				},
 				"podman-load": {
@@ -33879,7 +33895,8 @@
 						"en": 2,
 						"es": 2,
 						"ko": 2,
-						"nl": 2
+						"nl": 2,
+						"ru": 2
 					}
 				},
 				"podman-login": {
@@ -33887,13 +33904,15 @@
 						"en": 2,
 						"es": 2,
 						"ko": 2,
-						"nl": 2
+						"nl": 2,
+						"ru": 2
 					}
 				},
 				"podman-logs": {
 					"status": {
 						"en": 2,
-						"nl": 2
+						"nl": 2,
+						"ru": 2
 					}
 				},
 				"podman-machine": {
@@ -33902,13 +33921,15 @@
 						"es": 2,
 						"ko": 2,
 						"nl": 2,
-						"pt_BR": 2
+						"pt_BR": 2,
+						"ru": 2
 					}
 				},
 				"podman-network": {
 					"status": {
 						"en": 2,
-						"nl": 2
+						"nl": 2,
+						"ru": 2
 					}
 				},
 				"podman-ps": {
@@ -40055,6 +40076,11 @@
 						"ko": 2
 					}
 				},
+				"terramate": {
+					"status": {
+						"en": 2
+					}
+				},
 				"tesseract": {
 					"status": {
 						"en": 2,
@@ -40385,7 +40411,8 @@
 						"de": 2,
 						"en": 2,
 						"id": 2,
-						"ko": 2
+						"ko": 2,
+						"nl": 2
 					}
 				},
 				"tlmgr-arch": {
@@ -40439,92 +40466,107 @@
 					"status": {
 						"en": 2,
 						"id": 2,
-						"ko": 2
+						"ko": 2,
+						"nl": 2
 					}
 				},
 				"tlmgr-candidates": {
 					"status": {
 						"en": 2,
-						"ko": 2
+						"ko": 2,
+						"nl": 2
 					}
 				},
 				"tlmgr-check": {
 					"status": {
 						"en": 2,
-						"ko": 2
+						"ko": 2,
+						"nl": 2
 					}
 				},
 				"tlmgr-conf": {
 					"status": {
 						"en": 2,
-						"ko": 2
+						"ko": 2,
+						"nl": 2
 					}
 				},
 				"tlmgr-dump-tlpdb": {
 					"status": {
 						"en": 2,
-						"ko": 2
+						"ko": 2,
+						"nl": 2
 					}
 				},
 				"tlmgr-generate": {
 					"status": {
 						"en": 2,
-						"ko": 2
+						"ko": 2,
+						"nl": 2
 					}
 				},
 				"tlmgr-gui": {
 					"status": {
 						"en": 2,
-						"ko": 2
+						"ko": 2,
+						"nl": 2
 					}
 				},
 				"tlmgr-info": {
 					"status": {
 						"en": 2,
-						"ko": 2
+						"ko": 2,
+						"nl": 2
 					}
 				},
 				"tlmgr-init-usertree": {
 					"status": {
-						"en": 2
+						"en": 2,
+						"nl": 2
 					}
 				},
 				"tlmgr-install": {
 					"status": {
 						"en": 2,
-						"ko": 2
+						"ko": 2,
+						"nl": 2
 					}
 				},
 				"tlmgr-key": {
 					"status": {
 						"en": 2,
 						"id": 2,
-						"ko": 2
+						"ko": 2,
+						"nl": 2
 					}
 				},
 				"tlmgr-option": {
 					"status": {
 						"en": 2,
 						"id": 2,
-						"ko": 2
+						"ko": 2,
+						"nl": 2
 					}
 				},
 				"tlmgr-paper": {
 					"status": {
 						"en": 2,
-						"ko": 2
+						"ko": 2,
+						"nl": 2
 					}
 				},
 				"tlmgr-path": {
 					"status": {
 						"en": 2,
-						"ko": 2
+						"ko": 2,
+						"nl": 2
 					}
 				},
 				"tlmgr-pinning": {
 					"status": {
 						"en": 2,
-						"ko": 2
+						"ko": 2,
+						"nl": 2
 					}
 				},
 				"tlmgr-platform": {
@@ -40540,43 +40582,50 @@
 				"tlmgr-recreate-tlpdb": {
 					"status": {
 						"en": 2,
-						"ko": 2
+						"ko": 2,
+						"nl": 2
 					}
 				},
 				"tlmgr-remove": {
 					"status": {
 						"en": 2,
-						"ko": 2
+						"ko": 2,
+						"nl": 2
 					}
 				},
 				"tlmgr-repository": {
 					"status": {
 						"en": 2,
-						"ko": 2
+						"ko": 2,
+						"nl": 2
 					}
 				},
 				"tlmgr-restore": {
 					"status": {
 						"en": 2,
-						"ko": 2
+						"ko": 2,
+						"nl": 2
 					}
 				},
 				"tlmgr-search": {
 					"status": {
 						"en": 2,
-						"ko": 2
+						"ko": 2,
+						"nl": 2
 					}
 				},
 				"tlmgr-shell": {
 					"status": {
 						"en": 2,
-						"ko": 2
+						"ko": 2,
+						"nl": 2
 					}
 				},
 				"tlmgr-update": {
 					"status": {
 						"en": 2,
-						"ko": 2
+						"ko": 2,
+						"nl": 2
 					}
 				},
 				"tlsx": {
@@ -46534,7 +46583,7 @@
 				"ml": 9,
 				"nb": 3,
 				"ne": 3,
-				"nl": 25,
+				"nl": 26,
 				"no": 3,
 				"pl": 8,
 				"pt_BR": 11,
@@ -47727,6 +47776,11 @@
 						"uk": 2
 					}
 				},
+				"apt-policy": {
+					"status": {
+						"en": 2
+					}
+				},
 				"apt-purge": {
 					"status": {
 						"en": 2,
@@ -47761,6 +47815,11 @@
 					"status": {
 						"en": 2,
 						"ru": 2
+					}
+				},
+				"apt-source": {
+					"status": {
+						"en": 2
 					}
 				},
 				"apt-update": {
@@ -51330,6 +51389,7 @@
 						"it": 2,
 						"ja": 2,
 						"ko": 2,
+						"nl": 2,
 						"pt_BR": 2,
 						"ta": 2,
 						"zh": 1
@@ -51391,44 +51451,52 @@
 				},
 				"flatpak-ps": {
 					"status": {
-						"en": 2
+						"en": 2,
+						"nl": 2
 					}
 				},
 				"flatpak-remote-add": {
 					"status": {
-						"en": 2
+						"en": 2,
+						"nl": 2
 					}
 				},
 				"flatpak-remote-delete": {
 					"status": {
-						"en": 2
+						"en": 2,
+						"nl": 2
 					}
 				},
 				"flatpak-remote-info": {
 					"status": {
 						"en": 2,
 						"it": 2,
-						"ko": 2
+						"ko": 2,
+						"nl": 2
 					}
 				},
 				"flatpak-remote-ls": {
 					"status": {
-						"en": 2
+						"en": 2,
+						"nl": 2
 					}
 				},
 				"flatpak-remote-modify": {
 					"status": {
-						"en": 2
+						"en": 2,
+						"nl": 2
 					}
 				},
 				"flatpak-remotes": {
 					"status": {
-						"en": 2
+						"en": 2,
+						"nl": 2
 					}
 				},
 				"flatpak-repair": {
 					"status": {
-						"en": 2
+						"en": 2,
+						"nl": 2
 					}
 				},
 				"flatpak-run": {
@@ -51436,24 +51504,28 @@
 						"en": 2,
 						"es": 1,
 						"it": 2,
-						"ko": 2
+						"ko": 2,
+						"nl": 2
 					}
 				},
 				"flatpak-search": {
 					"status": {
-						"en": 2
+						"en": 2,
+						"nl": 2
 					}
 				},
 				"flatpak-uninstall": {
 					"status": {
-						"en": 2
+						"en": 2,
+						"nl": 2
 					}
 				},
 				"flatpak-update": {
 					"status": {
 						"en": 2,
 						"it": 2,
-						"ko": 2
+						"ko": 2,
+						"nl": 2
 					}
 				},
 				"flex": {
@@ -55564,10 +55636,20 @@
 						"it": 2
 					}
 				},
+				"lxc-delete": {
+					"status": {
+						"en": 2
+					}
+				},
 				"lxc-destroy": {
 					"status": {
 						"en": 2,
 						"it": 2
+					}
+				},
+				"lxc-exec": {
+					"status": {
+						"en": 2
 					}
 				},
 				"lxc-info": {
@@ -55616,6 +55698,11 @@
 					"status": {
 						"en": 2,
 						"it": 2
+					}
+				},
+				"lxc-version": {
+					"status": {
+						"en": 2
 					}
 				},
 				"lxd": {
@@ -64096,6 +64183,11 @@
 					"status": {
 						"en": 2,
 						"ko": 2
+					}
+				},
+				"wifite": {
+					"status": {
+						"en": 2
 					}
 				},
 				"wine": {
