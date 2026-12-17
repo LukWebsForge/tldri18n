@@ -1,5 +1,5 @@
 {
-	"last_update": "Wednesday, 16-Dec-26 01:00:13 CET",
+	"last_update": "Thursday, 17-Dec-26 01:00:14 CET",
 	"languages": [
 		"en",
 		"ar",
@@ -775,9 +775,9 @@
 				"bn": 6,
 				"bs": 5,
 				"ca": 4,
-				"cs": 5,
+				"cs": 4,
 				"da": 4,
-				"de": 11,
+				"de": 10,
 				"el": 4,
 				"en": 100,
 				"es": 24,
@@ -787,7 +787,7 @@
 				"he": 4,
 				"hi": 6,
 				"id": 14,
-				"it": 18,
+				"it": 17,
 				"ja": 9,
 				"ko": 96,
 				"lo": 4,
@@ -33990,7 +33990,8 @@
 						"es": 2,
 						"ko": 2,
 						"nl": 2,
-						"pt_BR": 2
+						"pt_BR": 2,
+						"ru": 2
 					}
 				},
 				"podman-pull": {
@@ -33998,13 +33999,15 @@
 						"en": 2,
 						"es": 2,
 						"ko": 2,
-						"nl": 2
+						"nl": 2,
+						"ru": 2
 					}
 				},
 				"podman-rm": {
 					"status": {
 						"en": 2,
-						"nl": 2
+						"nl": 2,
+						"ru": 2
 					}
 				},
 				"podman-rmi": {
@@ -34013,7 +34016,8 @@
 						"es": 2,
 						"ko": 2,
 						"nl": 2,
-						"pt_BR": 2
+						"pt_BR": 2,
+						"ru": 2
 					}
 				},
 				"podman-run": {
@@ -34022,7 +34026,8 @@
 						"es": 2,
 						"ko": 2,
 						"nl": 2,
-						"pt_BR": 2
+						"pt_BR": 2,
+						"ru": 2
 					}
 				},
 				"podman-save": {
@@ -34030,13 +34035,15 @@
 						"en": 2,
 						"es": 2,
 						"ko": 2,
-						"nl": 2
+						"nl": 2,
+						"ru": 2
 					}
 				},
 				"podman-volume": {
 					"status": {
 						"en": 2,
-						"nl": 2
+						"nl": 2,
+						"ru": 2
 					}
 				},
 				"poetry": {
@@ -37132,6 +37139,7 @@
 				"rpcmap.py": {
 					"status": {
 						"en": 2,
+						"es": 2,
 						"ko": 2,
 						"nl": 2
 					}
@@ -41660,6 +41668,7 @@
 				"unexpand": {
 					"status": {
 						"en": 2,
+						"es": 2,
 						"ko": 2,
 						"nl": 2,
 						"zh": 2
@@ -41722,6 +41731,7 @@
 				"unhash": {
 					"status": {
 						"en": 2,
+						"es": 2,
 						"ko": 2,
 						"nl": 2
 					}
@@ -41752,6 +41762,7 @@
 				"units": {
 					"status": {
 						"en": 2,
+						"es": 2,
 						"ko": 2,
 						"nl": 2,
 						"pt_BR": 2,
@@ -43735,6 +43746,115 @@
 						"en": 2,
 						"ko": 2,
 						"pt_BR": 2
+					}
+				},
+				"wine": {
+					"status": {
+						"en": 2,
+						"es": 1,
+						"ko": 1,
+						"ta": 1
+					}
+				},
+				"wine-net": {
+					"status": {
+						"en": 2
+					}
+				},
+				"wine-reg": {
+					"status": {
+						"en": 2
+					}
+				},
+				"wine-reg-add": {
+					"status": {
+						"en": 2
+					}
+				},
+				"wine-reg-copy": {
+					"status": {
+						"en": 2
+					}
+				},
+				"wine-reg-delete": {
+					"status": {
+						"en": 2
+					}
+				},
+				"wine-reg-export": {
+					"status": {
+						"en": 2
+					}
+				},
+				"wine-reg-import": {
+					"status": {
+						"en": 2
+					}
+				},
+				"wine-reg-query": {
+					"status": {
+						"en": 2
+					}
+				},
+				"wine-sc": {
+					"status": {
+						"en": 2
+					}
+				},
+				"wine-start": {
+					"status": {
+						"en": 2
+					}
+				},
+				"wine-uninstaller": {
+					"status": {
+						"en": 2
+					}
+				},
+				"wine64": {
+					"status": {
+						"en": 2
+					}
+				},
+				"wineboot": {
+					"status": {
+						"en": 2
+					}
+				},
+				"winecfg": {
+					"status": {
+						"en": 2
+					}
+				},
+				"winedbg": {
+					"status": {
+						"en": 2
+					}
+				},
+				"winedump": {
+					"status": {
+						"en": 2
+					}
+				},
+				"winemaker": {
+					"status": {
+						"en": 2
+					}
+				},
+				"winepath": {
+					"status": {
+						"en": 2
+					}
+				},
+				"wineserver": {
+					"status": {
+						"en": 2
+					}
+				},
+				"winetricks": {
+					"status": {
+						"en": 2,
+						"ko": 2
 					}
 				},
 				"winicontopam": {
@@ -46621,7 +46741,7 @@
 				"de": 7,
 				"el": 3,
 				"en": 100,
-				"es": 31,
+				"es": 32,
 				"fa": 4,
 				"fi": 8,
 				"fr": 13,
@@ -46630,7 +46750,7 @@
 				"id": 8,
 				"it": 18,
 				"ja": 4,
-				"ko": 71,
+				"ko": 72,
 				"lo": 3,
 				"ml": 9,
 				"nb": 3,
@@ -46641,7 +46761,7 @@
 				"pt_BR": 11,
 				"pt_PT": 4,
 				"ro": 3,
-				"ru": 10,
+				"ru": 11,
 				"si": 3,
 				"sr": 3,
 				"sv": 3,
@@ -51443,6 +51563,7 @@
 						"ko": 2,
 						"nl": 2,
 						"pt_BR": 2,
+						"ru": 2,
 						"ta": 2,
 						"zh": 1
 					}
@@ -51464,25 +51585,29 @@
 				"flatpak-history": {
 					"status": {
 						"en": 2,
-						"nl": 2
+						"nl": 2,
+						"ru": 2
 					}
 				},
 				"flatpak-info": {
 					"status": {
 						"en": 2,
-						"nl": 2
+						"nl": 2,
+						"ru": 2
 					}
 				},
 				"flatpak-install": {
 					"status": {
 						"en": 2,
-						"nl": 2
+						"nl": 2,
+						"ru": 2
 					}
 				},
 				"flatpak-list": {
 					"status": {
 						"en": 2,
-						"nl": 2
+						"nl": 2,
+						"ru": 2
 					}
 				},
 				"flatpak-mask": {
@@ -51520,13 +51645,15 @@
 				"flatpak-remote-add": {
 					"status": {
 						"en": 2,
-						"nl": 2
+						"nl": 2,
+						"ru": 2
 					}
 				},
 				"flatpak-remote-delete": {
 					"status": {
 						"en": 2,
-						"nl": 2
+						"nl": 2,
+						"ru": 2
 					}
 				},
 				"flatpak-remote-info": {
@@ -51540,7 +51667,8 @@
 				"flatpak-remote-ls": {
 					"status": {
 						"en": 2,
-						"nl": 2
+						"nl": 2,
+						"ru": 2
 					}
 				},
 				"flatpak-remote-modify": {
@@ -51552,13 +51680,15 @@
 				"flatpak-remotes": {
 					"status": {
 						"en": 2,
-						"nl": 2
+						"nl": 2,
+						"ru": 2
 					}
 				},
 				"flatpak-repair": {
 					"status": {
 						"en": 2,
-						"nl": 2
+						"nl": 2,
+						"ru": 2
 					}
 				},
 				"flatpak-run": {
@@ -51567,19 +51697,22 @@
 						"es": 1,
 						"it": 2,
 						"ko": 2,
-						"nl": 2
+						"nl": 2,
+						"ru": 2
 					}
 				},
 				"flatpak-search": {
 					"status": {
 						"en": 2,
-						"nl": 2
+						"nl": 2,
+						"ru": 2
 					}
 				},
 				"flatpak-uninstall": {
 					"status": {
 						"en": 2,
-						"nl": 2
+						"nl": 2,
+						"ru": 2
 					}
 				},
 				"flatpak-update": {
@@ -51587,7 +51720,8 @@
 						"en": 2,
 						"it": 2,
 						"ko": 2,
-						"nl": 2
+						"nl": 2,
+						"ru": 2
 					}
 				},
 				"flex": {
@@ -64250,110 +64384,6 @@
 				"wifite": {
 					"status": {
 						"en": 2
-					}
-				},
-				"wine": {
-					"status": {
-						"en": 2,
-						"es": 1,
-						"ko": 1,
-						"ta": 1
-					}
-				},
-				"wine-net": {
-					"status": {
-						"en": 2
-					}
-				},
-				"wine-reg": {
-					"status": {
-						"en": 2
-					}
-				},
-				"wine-reg-add": {
-					"status": {
-						"en": 2
-					}
-				},
-				"wine-reg-copy": {
-					"status": {
-						"en": 2
-					}
-				},
-				"wine-reg-delete": {
-					"status": {
-						"en": 2
-					}
-				},
-				"wine-reg-export": {
-					"status": {
-						"en": 2
-					}
-				},
-				"wine-reg-import": {
-					"status": {
-						"en": 2
-					}
-				},
-				"wine-reg-query": {
-					"status": {
-						"en": 2
-					}
-				},
-				"wine-sc": {
-					"status": {
-						"en": 2
-					}
-				},
-				"wine-start": {
-					"status": {
-						"en": 2
-					}
-				},
-				"wine-uninstaller": {
-					"status": {
-						"en": 2
-					}
-				},
-				"wineboot": {
-					"status": {
-						"en": 2
-					}
-				},
-				"winecfg": {
-					"status": {
-						"en": 2
-					}
-				},
-				"winedbg": {
-					"status": {
-						"en": 2
-					}
-				},
-				"winedump": {
-					"status": {
-						"en": 2
-					}
-				},
-				"winemaker": {
-					"status": {
-						"en": 2
-					}
-				},
-				"winepath": {
-					"status": {
-						"en": 2
-					}
-				},
-				"wineserver": {
-					"status": {
-						"en": 2
-					}
-				},
-				"winetricks": {
-					"status": {
-						"en": 2,
-						"ko": 2
 					}
 				},
 				"wipefs": {
