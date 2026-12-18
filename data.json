@@ -1,5 +1,5 @@
 {
-	"last_update": "Thursday, 17-Dec-26 01:00:14 CET",
+	"last_update": "Friday, 18-Dec-26 01:00:13 CET",
 	"languages": [
 		"en",
 		"ar",
@@ -38006,6 +38006,7 @@
 				"seq": {
 					"status": {
 						"en": 2,
+						"es": 2,
 						"ko": 1,
 						"nl": 2,
 						"zh": 1
@@ -46761,7 +46762,7 @@
 				"pt_BR": 11,
 				"pt_PT": 4,
 				"ro": 3,
-				"ru": 11,
+				"ru": 12,
 				"si": 3,
 				"sr": 3,
 				"sv": 3,
@@ -53365,7 +53366,8 @@
 						"es": 2,
 						"it": 2,
 						"ko": 2,
-						"nl": 2
+						"nl": 2,
+						"ru": 2
 					}
 				},
 				"grub-editenv": {
@@ -53374,7 +53376,8 @@
 						"es": 2,
 						"it": 2,
 						"ko": 1,
-						"nl": 2
+						"nl": 2,
+						"ru": 2
 					}
 				},
 				"grub-file": {
@@ -53383,7 +53386,8 @@
 						"es": 2,
 						"it": 2,
 						"ko": 2,
-						"nl": 2
+						"nl": 2,
+						"ru": 2
 					}
 				},
 				"grub-install": {
@@ -53393,6 +53397,7 @@
 						"it": 2,
 						"ko": 1,
 						"nl": 2,
+						"ru": 2,
 						"tr": 2,
 						"zh": 1
 					}
@@ -53404,6 +53409,7 @@
 						"it": 2,
 						"ko": 2,
 						"nl": 2,
+						"ru": 2,
 						"tr": 2,
 						"zh": 2
 					}
@@ -53411,19 +53417,22 @@
 				"grub-mkfont": {
 					"status": {
 						"en": 2,
-						"nl": 2
+						"nl": 2,
+						"ru": 2
 					}
 				},
 				"grub-mkimage": {
 					"status": {
 						"en": 2,
-						"nl": 2
+						"nl": 2,
+						"ru": 2
 					}
 				},
 				"grub-mkrelpath": {
 					"status": {
 						"en": 2,
-						"nl": 2
+						"nl": 2,
+						"ru": 2
 					}
 				},
 				"grub-mkrescue": {
@@ -53432,13 +53441,15 @@
 						"es": 2,
 						"it": 2,
 						"ko": 2,
-						"nl": 2
+						"nl": 2,
+						"ru": 2
 					}
 				},
 				"grub-mkstandalone": {
 					"status": {
 						"en": 2,
-						"nl": 2
+						"nl": 2,
+						"ru": 2
 					}
 				},
 				"grub-mount": {
@@ -53446,7 +53457,8 @@
 						"en": 2,
 						"it": 2,
 						"ko": 2,
-						"nl": 2
+						"nl": 2,
+						"ru": 2
 					}
 				},
 				"grub-probe": {
@@ -53454,7 +53466,8 @@
 						"en": 2,
 						"it": 2,
 						"ko": 2,
-						"nl": 2
+						"nl": 2,
+						"ru": 2
 					}
 				},
 				"grub-reboot": {
@@ -53464,6 +53477,7 @@
 						"it": 2,
 						"ko": 2,
 						"nl": 2,
+						"ru": 2,
 						"tr": 2
 					}
 				},
@@ -53473,7 +53487,8 @@
 						"es": 2,
 						"it": 2,
 						"ko": 2,
-						"nl": 2
+						"nl": 2,
+						"ru": 2
 					}
 				},
 				"grub-set-default": {
@@ -53482,7 +53497,8 @@
 						"es": 2,
 						"it": 2,
 						"ko": 2,
-						"nl": 2
+						"nl": 2,
+						"ru": 2
 					}
 				},
 				"grub2-mkpasswd-pbkdf2": {
@@ -53490,6 +53506,7 @@
 						"en": 2,
 						"es": 2,
 						"ko": 2,
+						"ru": 2,
 						"tr": 2
 					}
 				},
@@ -53498,6 +53515,7 @@
 						"en": 2,
 						"es": 2,
 						"ko": 2,
+						"ru": 2,
 						"zh": 2
 					}
 				},
@@ -63737,6 +63755,11 @@
 					"status": {
 						"en": 2,
 						"ko": 2
+					}
+				},
+				"unreal-tournament": {
+					"status": {
+						"en": 2
 					}
 				},
 				"unrtf": {
