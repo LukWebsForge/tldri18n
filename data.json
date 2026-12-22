@@ -1,5 +1,5 @@
 {
-	"last_update": "Monday, 21-Dec-26 01:00:10 CET",
+	"last_update": "Tuesday, 22-Dec-26 01:00:14 CET",
 	"languages": [
 		"en",
 		"ar",
@@ -783,7 +783,7 @@
 				"de": 10,
 				"el": 4,
 				"en": 100,
-				"es": 24,
+				"es": 25,
 				"fa": 6,
 				"fi": 4,
 				"fr": 12,
@@ -15969,7 +15969,8 @@
 						"it": 2,
 						"ja": 2,
 						"ko": 2,
-						"tr": 2
+						"tr": 2,
+						"zh": 2
 					}
 				},
 				"git-diff": {
@@ -16068,7 +16069,8 @@
 						"ko": 1,
 						"pt_BR": 2,
 						"tr": 2,
-						"uk": 1
+						"uk": 1,
+						"zh": 2
 					}
 				},
 				"git-filter-branch": {
@@ -16343,7 +16345,8 @@
 						"ja": 2,
 						"ko": 2,
 						"ru": 2,
-						"tr": 2
+						"tr": 2,
+						"zh": 2
 					}
 				},
 				"git-ls-remote": {
@@ -17109,7 +17112,7 @@
 						"nl": 2,
 						"pt_BR": 2,
 						"tr": 2,
-						"zh": 1
+						"zh": 2
 					}
 				},
 				"git-symbolic-ref": {
@@ -18401,6 +18404,7 @@
 					"status": {
 						"en": 2,
 						"es": 2,
+						"id": 2,
 						"ko": 2,
 						"nl": 2
 					}
@@ -20047,6 +20051,7 @@
 						"de": 1,
 						"en": 2,
 						"es": 1,
+						"id": 2,
 						"ko": 1,
 						"nl": 2,
 						"pt_BR": 1
@@ -26778,7 +26783,7 @@
 						"ru": 2,
 						"sr": 1,
 						"sw": 2,
-						"ta": 1,
+						"ta": 2,
 						"tr": 2,
 						"vi": 2,
 						"zh": 1,
@@ -32835,7 +32840,8 @@
 					"status": {
 						"en": 2,
 						"it": 2,
-						"ko": 2
+						"ko": 2,
+						"nl": 2
 					}
 				},
 				"pip-check": {
@@ -32843,6 +32849,7 @@
 						"en": 2,
 						"it": 2,
 						"ko": 2,
+						"nl": 2,
 						"zh": 2
 					}
 				},
@@ -32850,21 +32857,24 @@
 					"status": {
 						"en": 2,
 						"it": 2,
-						"ko": 2
+						"ko": 2,
+						"nl": 2
 					}
 				},
 				"pip-debug": {
 					"status": {
 						"en": 2,
 						"it": 2,
-						"ko": 2
+						"ko": 2,
+						"nl": 2
 					}
 				},
 				"pip-download": {
 					"status": {
 						"en": 2,
 						"it": 2,
-						"ko": 2
+						"ko": 2,
+						"nl": 2
 					}
 				},
 				"pip-freeze": {
@@ -32879,21 +32889,24 @@
 					"status": {
 						"en": 2,
 						"it": 2,
-						"ko": 2
+						"ko": 2,
+						"nl": 2
 					}
 				},
 				"pip-index": {
 					"status": {
 						"en": 2,
 						"it": 2,
-						"ko": 2
+						"ko": 2,
+						"nl": 2
 					}
 				},
 				"pip-inspect": {
 					"status": {
 						"en": 2,
 						"it": 2,
-						"ko": 2
+						"ko": 2,
+						"nl": 2
 					}
 				},
 				"pip-install": {
@@ -32911,28 +32924,32 @@
 					"status": {
 						"en": 2,
 						"it": 2,
-						"ko": 2
+						"ko": 2,
+						"nl": 2
 					}
 				},
 				"pip-lock": {
 					"status": {
 						"en": 2,
 						"it": 2,
-						"ko": 2
+						"ko": 2,
+						"nl": 2
 					}
 				},
 				"pip-search": {
 					"status": {
 						"en": 2,
 						"it": 2,
-						"ko": 2
+						"ko": 2,
+						"nl": 2
 					}
 				},
 				"pip-show": {
 					"status": {
 						"en": 2,
 						"it": 2,
-						"ko": 2
+						"ko": 2,
+						"nl": 2
 					}
 				},
 				"pip-uninstall": {
@@ -32948,7 +32965,8 @@
 					"status": {
 						"en": 2,
 						"it": 2,
-						"ko": 2
+						"ko": 2,
+						"nl": 2
 					}
 				},
 				"pip3": {
@@ -41310,6 +41328,7 @@
 				"truncate": {
 					"status": {
 						"en": 2,
+						"es": 2,
 						"ko": 2,
 						"nl": 2
 					}
@@ -41370,6 +41389,7 @@
 				"tsort": {
 					"status": {
 						"en": 2,
+						"es": 2,
 						"ko": 2,
 						"nl": 2
 					}
@@ -41843,6 +41863,7 @@
 				"uniq": {
 					"status": {
 						"en": 2,
+						"es": 2,
 						"ko": 1,
 						"nl": 2,
 						"tr": 2,
@@ -42267,6 +42288,7 @@
 				"uv-tool": {
 					"status": {
 						"en": 2,
+						"es": 2,
 						"ko": 2,
 						"nl": 2,
 						"ru": 2,
@@ -43762,6 +43784,7 @@
 						"ar": 1,
 						"en": 2,
 						"es": 1,
+						"id": 2,
 						"ko": 1,
 						"nl": 2,
 						"zh": 1
@@ -46875,13 +46898,13 @@
 				"ml": 9,
 				"nb": 3,
 				"ne": 3,
-				"nl": 26,
+				"nl": 28,
 				"no": 3,
 				"pl": 8,
 				"pt_BR": 11,
 				"pt_PT": 4,
 				"ro": 3,
-				"ru": 12,
+				"ru": 13,
 				"si": 3,
 				"sr": 3,
 				"sv": 3,
@@ -51703,13 +51726,15 @@
 						"en": 2,
 						"it": 2,
 						"ko": 2,
-						"nl": 2
+						"nl": 2,
+						"ru": 2
 					}
 				},
 				"flatpak-config": {
 					"status": {
 						"en": 2,
-						"nl": 2
+						"nl": 2,
+						"ru": 2
 					}
 				},
 				"flatpak-history": {
@@ -51745,31 +51770,36 @@
 						"en": 2,
 						"it": 2,
 						"ko": 2,
-						"nl": 2
+						"nl": 2,
+						"ru": 2
 					}
 				},
 				"flatpak-override": {
 					"status": {
 						"en": 2,
-						"nl": 2
+						"nl": 2,
+						"ru": 2
 					}
 				},
 				"flatpak-permissions": {
 					"status": {
 						"en": 2,
-						"nl": 2
+						"nl": 2,
+						"ru": 2
 					}
 				},
 				"flatpak-pin": {
 					"status": {
 						"en": 2,
-						"nl": 2
+						"nl": 2,
+						"ru": 2
 					}
 				},
 				"flatpak-ps": {
 					"status": {
 						"en": 2,
-						"nl": 2
+						"nl": 2,
+						"ru": 2
 					}
 				},
 				"flatpak-remote-add": {
@@ -51791,7 +51821,8 @@
 						"en": 2,
 						"it": 2,
 						"ko": 2,
-						"nl": 2
+						"nl": 2,
+						"ru": 2
 					}
 				},
 				"flatpak-remote-ls": {
@@ -51804,7 +51835,8 @@
 				"flatpak-remote-modify": {
 					"status": {
 						"en": 2,
-						"nl": 2
+						"nl": 2,
+						"ru": 2
 					}
 				},
 				"flatpak-remotes": {
@@ -55950,102 +55982,119 @@
 				"lxc": {
 					"status": {
 						"en": 2,
-						"it": 2
+						"it": 2,
+						"nl": 2
 					}
 				},
 				"lxc-attach": {
 					"status": {
 						"en": 2,
-						"it": 2
+						"it": 2,
+						"nl": 2
 					}
 				},
 				"lxc-checkconfig": {
 					"status": {
 						"en": 2,
-						"it": 2
+						"it": 2,
+						"nl": 2
 					}
 				},
 				"lxc-console": {
 					"status": {
 						"en": 2,
 						"es": 2,
-						"it": 2
+						"it": 2,
+						"nl": 2
 					}
 				},
 				"lxc-create": {
 					"status": {
 						"en": 2,
 						"es": 2,
-						"it": 2
+						"it": 2,
+						"nl": 2
 					}
 				},
 				"lxc-delete": {
 					"status": {
-						"en": 2
+						"en": 2,
+						"nl": 2
 					}
 				},
 				"lxc-destroy": {
 					"status": {
 						"en": 2,
-						"it": 2
+						"it": 2,
+						"nl": 2
 					}
 				},
 				"lxc-exec": {
 					"status": {
-						"en": 2
+						"en": 2,
+						"nl": 2
 					}
 				},
 				"lxc-info": {
 					"status": {
 						"en": 2,
-						"it": 2
+						"it": 2,
+						"nl": 2
 					}
 				},
 				"lxc-init": {
 					"status": {
-						"en": 2
+						"en": 2,
+						"nl": 2
 					}
 				},
 				"lxc-ls": {
 					"status": {
 						"en": 2,
 						"es": 1,
-						"it": 2
+						"it": 2,
+						"nl": 2
 					}
 				},
 				"lxc-network": {
 					"status": {
 						"en": 2,
-						"it": 2
+						"it": 2,
+						"nl": 2
 					}
 				},
 				"lxc-profile": {
 					"status": {
 						"en": 2,
-						"it": 2
+						"it": 2,
+						"nl": 2
 					}
 				},
 				"lxc-start": {
 					"status": {
 						"en": 2,
-						"it": 2
+						"it": 2,
+						"nl": 2
 					}
 				},
 				"lxc-stop": {
 					"status": {
 						"en": 2,
-						"it": 2
+						"it": 2,
+						"nl": 2
 					}
 				},
 				"lxc-top": {
 					"status": {
 						"en": 2,
-						"it": 2
+						"it": 2,
+						"nl": 2
 					}
 				},
 				"lxc-version": {
 					"status": {
-						"en": 2
+						"en": 2,
+						"nl": 2
 					}
 				},
 				"lxd": {
@@ -59150,13 +59199,15 @@
 						"en": 2,
 						"es": 2,
 						"it": 2,
-						"ko": 2
+						"ko": 2,
+						"nl": 2
 					}
 				},
 				"pw-container": {
 					"status": {
 						"en": 2,
-						"it": 2
+						"it": 2,
+						"nl": 2
 					}
 				},
 				"pw-dot": {
@@ -59218,6 +59269,7 @@
 						"en": 2,
 						"it": 2,
 						"ko": 1,
+						"nl": 2,
 						"pt_BR": 1
 					}
 				},
@@ -59271,7 +59323,8 @@
 				"pw-jack": {
 					"status": {
 						"en": 2,
-						"it": 2
+						"it": 2,
+						"nl": 2
 					}
 				},
 				"pw-link": {
@@ -59279,6 +59332,7 @@
 						"en": 2,
 						"it": 2,
 						"ko": 2,
+						"nl": 2,
 						"pt_BR": 2,
 						"tr": 1
 					}
@@ -59288,6 +59342,7 @@
 						"en": 2,
 						"it": 2,
 						"ko": 1,
+						"nl": 2,
 						"pt_BR": 1,
 						"tr": 1
 					}
@@ -59297,25 +59352,29 @@
 						"en": 2,
 						"es": 2,
 						"it": 2,
-						"ko": 2
+						"ko": 2,
+						"nl": 2
 					}
 				},
 				"pw-midi2play": {
 					"status": {
 						"en": 2,
-						"it": 2
+						"it": 2,
+						"nl": 2
 					}
 				},
 				"pw-midi2record": {
 					"status": {
 						"en": 2,
-						"it": 2
+						"it": 2,
+						"nl": 2
 					}
 				},
 				"pw-mididump": {
 					"status": {
 						"en": 2,
-						"it": 2
+						"it": 2,
+						"nl": 2
 					}
 				},
 				"pw-midiplay": {
@@ -59418,6 +59477,7 @@
 						"es": 2,
 						"it": 2,
 						"ko": 2,
+						"nl": 2,
 						"pt_BR": 2
 					}
 				},
@@ -59472,7 +59532,8 @@
 					"status": {
 						"en": 2,
 						"it": 2,
-						"ko": 2
+						"ko": 2,
+						"nl": 2
 					}
 				},
 				"pw-record": {
@@ -59525,7 +59586,8 @@
 				"pw-reserve": {
 					"status": {
 						"en": 2,
-						"it": 2
+						"it": 2,
+						"nl": 2
 					}
 				},
 				"pw-top": {
@@ -59533,13 +59595,15 @@
 						"en": 2,
 						"it": 2,
 						"ko": 2,
+						"nl": 2,
 						"pt_BR": 2
 					}
 				},
 				"pw-v4l2": {
 					"status": {
 						"en": 2,
-						"it": 2
+						"it": 2,
+						"nl": 2
 					}
 				},
 				"pwdx": {
@@ -64835,14 +64899,16 @@
 					"status": {
 						"en": 2,
 						"ko": 2,
-						"nl": 2
+						"nl": 2,
+						"ru": 2
 					}
 				},
 				"xdg-mime": {
 					"status": {
 						"en": 2,
 						"ko": 2,
-						"nl": 2
+						"nl": 2,
+						"ru": 2
 					}
 				},
 				"xdg-open": {
@@ -64851,33 +64917,38 @@
 						"en": 2,
 						"es": 2,
 						"ko": 2,
-						"nl": 2
+						"nl": 2,
+						"ru": 2
 					}
 				},
 				"xdg-settings": {
 					"status": {
 						"en": 2,
 						"ko": 2,
-						"nl": 2
+						"nl": 2,
+						"ru": 2
 					}
 				},
 				"xdg-terminal-exec": {
 					"status": {
 						"en": 2,
-						"nl": 2
+						"nl": 2,
+						"ru": 2
 					}
 				},
 				"xdg-user-dir": {
 					"status": {
 						"en": 2,
-						"nl": 2
+						"nl": 2,
+						"ru": 2
 					}
 				},
 				"xdg-user-dirs-update": {
 					"status": {
 						"en": 2,
 						"ko": 1,
-						"nl": 2
+						"nl": 2,
+						"ru": 2
 					}
 				},
 				"xdotool": {
