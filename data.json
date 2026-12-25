@@ -1,5 +1,5 @@
 {
-	"last_update": "Thursday, 24-Dec-26 01:00:14 CET",
+	"last_update": "Friday, 25-Dec-26 01:00:13 CET",
 	"languages": [
 		"en",
 		"ar",
@@ -792,7 +792,7 @@
 				"id": 14,
 				"it": 17,
 				"ja": 9,
-				"ko": 96,
+				"ko": 95,
 				"lo": 4,
 				"ml": 4,
 				"nb": 4,
@@ -803,7 +803,7 @@
 				"pt_BR": 13,
 				"pt_PT": 4,
 				"ro": 5,
-				"ru": 19,
+				"ru": 20,
 				"si": 4,
 				"sr": 4,
 				"sv": 5,
@@ -1409,6 +1409,7 @@
 						"pl": 2,
 						"pt_BR": 2,
 						"ru": 2,
+						"tr": 2,
 						"zh": 2
 					}
 				},
@@ -1417,7 +1418,8 @@
 						"en": 2,
 						"ko": 2,
 						"nl": 2,
-						"ru": 2
+						"ru": 2,
+						"tr": 2
 					}
 				},
 				"adb-kill-server": {
@@ -1443,6 +1445,7 @@
 						"nl": 2,
 						"pt_BR": 2,
 						"ru": 2,
+						"tr": 2,
 						"zh": 2
 					}
 				},
@@ -1469,6 +1472,7 @@
 						"ko": 2,
 						"nl": 2,
 						"ru": 2,
+						"tr": 2,
 						"zh": 2
 					}
 				},
@@ -1523,6 +1527,7 @@
 						"ko": 2,
 						"nl": 2,
 						"ru": 2,
+						"tr": 2,
 						"zh": 2
 					}
 				},
@@ -3793,6 +3798,11 @@
 						"id": 2,
 						"it": 2,
 						"ko": 2
+					}
+				},
+				"bagel": {
+					"status": {
+						"en": 2
 					}
 				},
 				"baidupcs-go": {
@@ -6498,6 +6508,7 @@
 						"sv": 1,
 						"sw": 2,
 						"ta": 2,
+						"tr": 2,
 						"vi": 2,
 						"zh": 2,
 						"zh_TW": 2
@@ -9432,9 +9443,15 @@
 						"zh_TW": 2
 					}
 				},
-				"docker-buildx-bake": {
+				"docker-buildx": {
 					"status": {
 						"en": 2
+					}
+				},
+				"docker-buildx-bake": {
+					"status": {
+						"en": 2,
+						"ru": 2
 					}
 				},
 				"docker-buildx-build": {
@@ -9457,12 +9474,14 @@
 				},
 				"docker-buildx-dap": {
 					"status": {
-						"en": 2
+						"en": 2,
+						"ru": 2
 					}
 				},
 				"docker-buildx-debug": {
 					"status": {
-						"en": 2
+						"en": 2,
+						"ru": 2
 					}
 				},
 				"docker-buildx-du": {
@@ -9477,13 +9496,15 @@
 				"docker-buildx-history": {
 					"status": {
 						"en": 2,
-						"nl": 2
+						"nl": 2,
+						"ru": 2
 					}
 				},
 				"docker-buildx-imagetools": {
 					"status": {
 						"en": 2,
-						"nl": 2
+						"nl": 2,
+						"ru": 2
 					}
 				},
 				"docker-buildx-inspect": {
@@ -9501,6 +9522,11 @@
 						"nl": 2,
 						"pt_BR": 2,
 						"ru": 2
+					}
+				},
+				"docker-buildx-policy": {
+					"status": {
+						"en": 2
 					}
 				},
 				"docker-buildx-prune": {
@@ -9826,7 +9852,8 @@
 					"status": {
 						"en": 2,
 						"es": 2,
-						"nl": 2
+						"nl": 2,
+						"ru": 2
 					}
 				},
 				"docker-container-rm": {
@@ -14774,6 +14801,7 @@
 						"en": 2,
 						"ko": 2,
 						"ru": 2,
+						"tr": 2,
 						"zh": 2
 					}
 				},
@@ -14961,6 +14989,7 @@
 					"status": {
 						"en": 2,
 						"ko": 2,
+						"tr": 2,
 						"zh": 2
 					}
 				},
@@ -16858,6 +16887,7 @@
 						"ko": 2,
 						"pt_BR": 2,
 						"tr": 2,
+						"vi": 2,
 						"zh": 2
 					}
 				},
@@ -16894,7 +16924,8 @@
 						"ja": 2,
 						"ko": 1,
 						"nl": 2,
-						"tr": 2
+						"tr": 2,
+						"zh": 2
 					}
 				},
 				"git-rm": {
@@ -17214,6 +17245,7 @@
 						"nl": 2,
 						"pt_BR": 2,
 						"tr": 2,
+						"vi": 2,
 						"zh": 2
 					}
 				},
@@ -19061,6 +19093,16 @@
 						"zh_TW": 2
 					}
 				},
+				"hdfs": {
+					"status": {
+						"en": 2
+					}
+				},
+				"hdfs-dfs": {
+					"status": {
+						"en": 2
+					}
+				},
 				"head": {
 					"status": {
 						"bs": 1,
@@ -19149,6 +19191,31 @@
 						"es": 2,
 						"ko": 2,
 						"nl": 2
+					}
+				},
+				"helm-list": {
+					"status": {
+						"en": 2
+					}
+				},
+				"helm-repo": {
+					"status": {
+						"en": 2
+					}
+				},
+				"helm-rollback": {
+					"status": {
+						"en": 2
+					}
+				},
+				"helm-template": {
+					"status": {
+						"en": 2
+					}
+				},
+				"helm-uninstall": {
+					"status": {
+						"en": 2
 					}
 				},
 				"helm-upgrade": {
@@ -23691,6 +23758,7 @@
 						"en": 2,
 						"es": 2,
 						"fr": 2,
+						"id": 2,
 						"ko": 2,
 						"nl": 2,
 						"pt_BR": 2,
@@ -24170,28 +24238,32 @@
 					"status": {
 						"en": 2,
 						"ko": 2,
-						"nl": 2
+						"nl": 2,
+						"ru": 2
 					}
 				},
 				"kubectl-drain": {
 					"status": {
 						"en": 2,
 						"ko": 2,
-						"nl": 2
+						"nl": 2,
+						"ru": 2
 					}
 				},
 				"kubectl-edit": {
 					"status": {
 						"en": 2,
 						"ko": 2,
-						"nl": 2
+						"nl": 2,
+						"ru": 2
 					}
 				},
 				"kubectl-events": {
 					"status": {
 						"en": 2,
 						"ko": 2,
-						"nl": 2
+						"nl": 2,
+						"ru": 2
 					}
 				},
 				"kubectl-exec": {
@@ -24206,14 +24278,16 @@
 					"status": {
 						"en": 2,
 						"ko": 2,
-						"nl": 2
+						"nl": 2,
+						"ru": 2
 					}
 				},
 				"kubectl-expose": {
 					"status": {
 						"en": 2,
 						"ko": 2,
-						"nl": 2
+						"nl": 2,
+						"ru": 2
 					}
 				},
 				"kubectl-get": {
@@ -24243,7 +24317,8 @@
 					"status": {
 						"en": 2,
 						"ko": 2,
-						"nl": 2
+						"nl": 2,
+						"ru": 2
 					}
 				},
 				"kubectl-logs": {
@@ -24260,7 +24335,8 @@
 					"status": {
 						"en": 2,
 						"ko": 2,
-						"nl": 2
+						"nl": 2,
+						"ru": 2
 					}
 				},
 				"kubectl-plugin": {
@@ -24336,7 +24412,8 @@
 					"status": {
 						"en": 2,
 						"ko": 2,
-						"nl": 2
+						"nl": 2,
+						"ru": 2
 					}
 				},
 				"kubectl-uncordon": {
@@ -26671,6 +26748,11 @@
 						"ru": 2
 					}
 				},
+				"microk8s": {
+					"status": {
+						"en": 2
+					}
+				},
 				"micromamba": {
 					"status": {
 						"en": 2,
@@ -28827,6 +28909,7 @@
 				"nl": {
 					"status": {
 						"en": 2,
+						"id": 2,
 						"ko": 2,
 						"nl": 2
 					}
@@ -32708,6 +32791,7 @@
 						"ko": 1,
 						"nl": 2,
 						"ru": 2,
+						"tr": 2,
 						"zh": 1,
 						"zh_TW": 1
 					}
@@ -34270,6 +34354,11 @@
 						"nl": 2,
 						"pt_BR": 2,
 						"ru": 2
+					}
+				},
+				"podman-machine-set": {
+					"status": {
+						"en": 2
 					}
 				},
 				"podman-network": {
@@ -36006,6 +36095,7 @@
 						"sw": 2,
 						"ta": 2,
 						"th": 2,
+						"tr": 2,
 						"ur": 2,
 						"vi": 2,
 						"zh": 2,
@@ -38341,6 +38431,7 @@
 					"status": {
 						"en": 2,
 						"es": 2,
+						"id": 2,
 						"ko": 1,
 						"nl": 2,
 						"zh": 1
@@ -38756,6 +38847,7 @@
 				"shuf": {
 					"status": {
 						"en": 2,
+						"id": 2,
 						"ko": 2,
 						"nl": 2
 					}
@@ -39111,6 +39203,7 @@
 						"id": 2,
 						"ko": 2,
 						"nl": 2,
+						"pt_BR": 2,
 						"ru": 2,
 						"tr": 2,
 						"zh": 2
@@ -39785,12 +39878,14 @@
 						"en": 2,
 						"es": 2,
 						"fr": 2,
+						"id": 2,
 						"it": 1,
 						"ko": 2,
 						"nl": 2,
 						"pl": 1,
 						"pt_BR": 2,
 						"ru": 2,
+						"tr": 2,
 						"zh": 2
 					}
 				},
@@ -40286,6 +40381,7 @@
 						"ja": 2,
 						"ko": 2,
 						"nl": 2,
+						"pt_BR": 2,
 						"tr": 2
 					}
 				},
@@ -41282,7 +41378,8 @@
 						"es": 2,
 						"fr": 2,
 						"ko": 2,
-						"nl": 2
+						"nl": 2,
+						"pt_BR": 2
 					}
 				},
 				"traceroute": {
@@ -41596,7 +41693,8 @@
 				"tsc": {
 					"status": {
 						"en": 2,
-						"ko": 1
+						"ko": 1,
+						"tr": 2
 					}
 				},
 				"tset": {
@@ -42092,6 +42190,7 @@
 						"id": 2,
 						"ko": 1,
 						"nl": 2,
+						"pt_BR": 2,
 						"tr": 2,
 						"zh": 1
 					}
@@ -42266,6 +42365,7 @@
 						"nl": 2,
 						"pt_BR": 2,
 						"ru": 2,
+						"tr": 2,
 						"uk": 2,
 						"zh": 2
 					}
@@ -43832,6 +43932,7 @@
 						"ko": 2,
 						"nl": 2,
 						"pl": 2,
+						"pt_BR": 2,
 						"tr": 2,
 						"zh": 2
 					}
@@ -47115,7 +47216,7 @@
 				"de": 7,
 				"el": 3,
 				"en": 100,
-				"es": 32,
+				"es": 31,
 				"fa": 4,
 				"fi": 8,
 				"fr": 13,
@@ -47124,12 +47225,12 @@
 				"id": 8,
 				"it": 18,
 				"ja": 4,
-				"ko": 72,
+				"ko": 71,
 				"lo": 3,
 				"ml": 9,
 				"nb": 3,
 				"ne": 3,
-				"nl": 29,
+				"nl": 34,
 				"no": 3,
 				"pl": 8,
 				"pt_BR": 11,
@@ -48351,6 +48452,11 @@
 					"status": {
 						"en": 2,
 						"ru": 2
+					}
+				},
+				"apt-rdepends": {
+					"status": {
+						"en": 2
 					}
 				},
 				"apt-reinstall": {
@@ -50319,6 +50425,7 @@
 						"en": 2,
 						"it": 2,
 						"ko": 1,
+						"nl": 2,
 						"zh": 1
 					}
 				},
@@ -51190,7 +51297,8 @@
 						"ar": 2,
 						"en": 2,
 						"ko": 2,
-						"pt_BR": 2
+						"pt_BR": 2,
+						"ru": 2
 					}
 				},
 				"dolphin": {
@@ -51718,6 +51826,11 @@
 						"pl": 2
 					}
 				},
+				"expiry": {
+					"status": {
+						"en": 2
+					}
+				},
 				"explodepkg": {
 					"status": {
 						"en": 2,
@@ -52000,6 +52113,16 @@
 						"en": 2,
 						"nl": 2,
 						"ru": 2
+					}
+				},
+				"flatpak-document-info": {
+					"status": {
+						"en": 2
+					}
+				},
+				"flatpak-documents": {
+					"status": {
+						"en": 2
 					}
 				},
 				"flatpak-history": {
@@ -53786,6 +53909,11 @@
 						"ko": 2
 					}
 				},
+				"grpck": {
+					"status": {
+						"en": 2
+					}
+				},
 				"grub-bios-setup": {
 					"status": {
 						"en": 2,
@@ -54017,7 +54145,8 @@
 						"es": 2,
 						"id": 2,
 						"it": 2,
-						"ko": 2
+						"ko": 2,
+						"nl": 2
 					}
 				},
 				"handlr": {
@@ -59218,6 +59347,7 @@
 						"id": 2,
 						"it": 2,
 						"ko": 2,
+						"nl": 2,
 						"pt_BR": 2,
 						"zh": 2
 					}
@@ -59896,6 +60026,11 @@
 						"en": 2,
 						"it": 2,
 						"nl": 2
+					}
+				},
+				"pwck": {
+					"status": {
+						"en": 2
 					}
 				},
 				"pwdx": {
@@ -62361,35 +62496,40 @@
 					"status": {
 						"en": 2,
 						"es": 2,
-						"ko": 2
+						"ko": 2,
+						"nl": 2
 					}
 				},
 				"systemctl-add-wants": {
 					"status": {
 						"en": 2,
 						"es": 2,
-						"ko": 2
+						"ko": 2,
+						"nl": 2
 					}
 				},
 				"systemctl-bind": {
 					"status": {
 						"en": 2,
 						"es": 2,
-						"ko": 2
+						"ko": 2,
+						"nl": 2
 					}
 				},
 				"systemctl-cancel": {
 					"status": {
 						"en": 2,
 						"es": 2,
-						"ko": 2
+						"ko": 2,
+						"nl": 2
 					}
 				},
 				"systemctl-cat": {
 					"status": {
 						"en": 2,
 						"es": 2,
-						"ko": 2
+						"ko": 2,
+						"nl": 2
 					}
 				},
 				"systemctl-condreload": {
@@ -62536,20 +62676,23 @@
 				"systemctl-daemon-reexec": {
 					"status": {
 						"en": 2,
-						"ko": 2
+						"ko": 2,
+						"nl": 2
 					}
 				},
 				"systemctl-daemon-reload": {
 					"status": {
 						"en": 2,
 						"es": 2,
-						"ko": 2
+						"ko": 2,
+						"nl": 2
 					}
 				},
 				"systemctl-default": {
 					"status": {
 						"en": 2,
-						"ko": 2
+						"ko": 2,
+						"nl": 2
 					}
 				},
 				"systemctl-disable": {
@@ -62564,14 +62707,16 @@
 					"status": {
 						"en": 2,
 						"es": 2,
-						"ko": 2
+						"ko": 2,
+						"nl": 2
 					}
 				},
 				"systemctl-emergency": {
 					"status": {
 						"en": 2,
 						"es": 2,
-						"ko": 2
+						"ko": 2,
+						"nl": 2
 					}
 				},
 				"systemctl-enable": {
@@ -62586,7 +62731,8 @@
 					"status": {
 						"en": 2,
 						"es": 2,
-						"ko": 2
+						"ko": 2,
+						"nl": 2
 					}
 				},
 				"systemctl-force-reload": {
@@ -62640,190 +62786,221 @@
 					"status": {
 						"en": 2,
 						"es": 2,
-						"ko": 2
+						"ko": 2,
+						"nl": 2
 					}
 				},
 				"systemctl-get-default": {
 					"status": {
 						"en": 2,
-						"ko": 2
+						"ko": 2,
+						"nl": 2
 					}
 				},
 				"systemctl-halt": {
 					"status": {
 						"en": 2,
 						"es": 2,
-						"ko": 2
+						"ko": 2,
+						"nl": 2
 					}
 				},
 				"systemctl-help": {
 					"status": {
 						"en": 2,
-						"ko": 2
+						"ko": 2,
+						"nl": 2
 					}
 				},
 				"systemctl-hibernate": {
 					"status": {
 						"en": 2,
-						"ko": 2
+						"ko": 2,
+						"nl": 2
 					}
 				},
 				"systemctl-hybrid-sleep": {
 					"status": {
 						"en": 2,
-						"ko": 2
+						"ko": 2,
+						"nl": 2
 					}
 				},
 				"systemctl-import-environment": {
 					"status": {
 						"en": 2,
-						"ko": 2
+						"ko": 2,
+						"nl": 2
 					}
 				},
 				"systemctl-is-active": {
 					"status": {
 						"en": 2,
 						"es": 2,
-						"ko": 2
+						"ko": 2,
+						"nl": 2
 					}
 				},
 				"systemctl-is-enabled": {
 					"status": {
 						"en": 2,
 						"es": 2,
-						"ko": 2
+						"ko": 2,
+						"nl": 2
 					}
 				},
 				"systemctl-is-failed": {
 					"status": {
 						"en": 2,
-						"ko": 2
+						"ko": 2,
+						"nl": 2
 					}
 				},
 				"systemctl-is-system-running": {
 					"status": {
 						"en": 2,
-						"ko": 2
+						"ko": 2,
+						"nl": 2
 					}
 				},
 				"systemctl-isolate": {
 					"status": {
 						"en": 2,
-						"ko": 2
+						"ko": 2,
+						"nl": 2
 					}
 				},
 				"systemctl-kexec": {
 					"status": {
 						"en": 2,
-						"ko": 2
+						"ko": 2,
+						"nl": 2
 					}
 				},
 				"systemctl-kill": {
 					"status": {
 						"en": 2,
-						"ko": 2
+						"ko": 2,
+						"nl": 2
 					}
 				},
 				"systemctl-link": {
 					"status": {
 						"en": 2,
-						"ko": 2
+						"ko": 2,
+						"nl": 2
 					}
 				},
 				"systemctl-list-automounts": {
 					"status": {
 						"en": 2,
-						"ko": 2
+						"ko": 2,
+						"nl": 2
 					}
 				},
 				"systemctl-list-dependencies": {
 					"status": {
 						"en": 2,
-						"ko": 2
+						"ko": 2,
+						"nl": 2
 					}
 				},
 				"systemctl-list-jobs": {
 					"status": {
 						"en": 2,
-						"ko": 2
+						"ko": 2,
+						"nl": 2
 					}
 				},
 				"systemctl-list-machines": {
 					"status": {
 						"en": 2,
-						"ko": 2
+						"ko": 2,
+						"nl": 2
 					}
 				},
 				"systemctl-list-paths": {
 					"status": {
 						"en": 2,
-						"ko": 2
+						"ko": 2,
+						"nl": 2
 					}
 				},
 				"systemctl-list-sockets": {
 					"status": {
 						"en": 2,
-						"ko": 2
+						"ko": 2,
+						"nl": 2
 					}
 				},
 				"systemctl-list-timers": {
 					"status": {
 						"en": 2,
-						"ko": 2
+						"ko": 2,
+						"nl": 2
 					}
 				},
 				"systemctl-list-unit-files": {
 					"status": {
 						"en": 2,
-						"ko": 2
+						"ko": 2,
+						"nl": 2
 					}
 				},
 				"systemctl-list-units": {
 					"status": {
 						"en": 2,
-						"ko": 2
+						"ko": 2,
+						"nl": 2
 					}
 				},
 				"systemctl-log-level": {
 					"status": {
 						"en": 2,
-						"ko": 2
+						"ko": 2,
+						"nl": 2
 					}
 				},
 				"systemctl-log-target": {
 					"status": {
 						"en": 2,
-						"ko": 2
+						"ko": 2,
+						"nl": 2
 					}
 				},
 				"systemctl-mask": {
 					"status": {
 						"en": 2,
-						"ko": 2
+						"ko": 2,
+						"nl": 2
 					}
 				},
 				"systemctl-mount-image": {
 					"status": {
 						"en": 2,
-						"ko": 2
+						"ko": 2,
+						"nl": 2
 					}
 				},
 				"systemctl-poweroff": {
 					"status": {
 						"en": 2,
-						"ko": 2
+						"ko": 2,
+						"nl": 2
 					}
 				},
 				"systemctl-preset": {
 					"status": {
 						"en": 2,
-						"ko": 2
+						"ko": 2,
+						"nl": 2
 					}
 				},
 				"systemctl-preset-all": {
 					"status": {
 						"en": 2,
-						"ko": 2
+						"ko": 2,
+						"nl": 2
 					}
 				},
 				"systemctl-reboot": {
@@ -62836,19 +63013,22 @@
 				"systemctl-reenable": {
 					"status": {
 						"en": 2,
-						"ko": 2
+						"ko": 2,
+						"nl": 2
 					}
 				},
 				"systemctl-reload": {
 					"status": {
 						"en": 2,
-						"ko": 2
+						"ko": 2,
+						"nl": 2
 					}
 				},
 				"systemctl-reload-or-restart": {
 					"status": {
 						"en": 2,
-						"ko": 2
+						"ko": 2,
+						"nl": 2
 					}
 				},
 				"systemctl-reload-or-try-restart": {
@@ -62901,19 +63081,22 @@
 				"systemctl-rescue": {
 					"status": {
 						"en": 2,
-						"ko": 2
+						"ko": 2,
+						"nl": 2
 					}
 				},
 				"systemctl-reset-failed": {
 					"status": {
 						"en": 2,
-						"ko": 2
+						"ko": 2,
+						"nl": 2
 					}
 				},
 				"systemctl-restart": {
 					"status": {
 						"en": 2,
-						"ko": 2
+						"ko": 2,
+						"nl": 2
 					}
 				},
 				"systemctl-revert": {
@@ -62927,69 +63110,80 @@
 				"systemctl-service-log-level": {
 					"status": {
 						"en": 2,
-						"ko": 2
+						"ko": 2,
+						"nl": 2
 					}
 				},
 				"systemctl-service-log-target": {
 					"status": {
 						"en": 2,
-						"ko": 2
+						"ko": 2,
+						"nl": 2
 					}
 				},
 				"systemctl-service-watchdogs": {
 					"status": {
 						"en": 2,
-						"ko": 2
+						"ko": 2,
+						"nl": 2
 					}
 				},
 				"systemctl-set-default": {
 					"status": {
 						"en": 2,
-						"ko": 2
+						"ko": 2,
+						"nl": 2
 					}
 				},
 				"systemctl-set-environment": {
 					"status": {
 						"en": 2,
-						"ko": 2
+						"ko": 2,
+						"nl": 2
 					}
 				},
 				"systemctl-set-property": {
 					"status": {
 						"en": 2,
-						"ko": 2
+						"ko": 2,
+						"nl": 2
 					}
 				},
 				"systemctl-show": {
 					"status": {
 						"en": 2,
-						"ko": 2
+						"ko": 2,
+						"nl": 2
 					}
 				},
 				"systemctl-show-environment": {
 					"status": {
 						"en": 2,
-						"ko": 2
+						"ko": 2,
+						"nl": 2
 					}
 				},
 				"systemctl-soft-reboot": {
 					"status": {
 						"en": 2,
-						"ko": 2
+						"ko": 2,
+						"nl": 2
 					}
 				},
 				"systemctl-start": {
 					"status": {
 						"en": 2,
 						"fr": 2,
-						"ko": 2
+						"ko": 2,
+						"nl": 2
 					}
 				},
 				"systemctl-status": {
 					"status": {
 						"en": 2,
 						"fr": 2,
-						"ko": 2
+						"ko": 2,
+						"nl": 2
 					}
 				},
 				"systemctl-stop": {
@@ -63004,25 +63198,29 @@
 				"systemctl-suspend": {
 					"status": {
 						"en": 2,
-						"ko": 2
+						"ko": 2,
+						"nl": 2
 					}
 				},
 				"systemctl-suspend-then-hibernate": {
 					"status": {
 						"en": 2,
-						"ko": 2
+						"ko": 2,
+						"nl": 2
 					}
 				},
 				"systemctl-switch-root": {
 					"status": {
 						"en": 2,
-						"ko": 2
+						"ko": 2,
+						"nl": 2
 					}
 				},
 				"systemctl-thaw": {
 					"status": {
 						"en": 2,
-						"ko": 2
+						"ko": 2,
+						"nl": 2
 					}
 				},
 				"systemctl-try-reload-or-restart": {
@@ -63044,55 +63242,64 @@
 				"systemctl-unmask": {
 					"status": {
 						"en": 2,
-						"ko": 2
+						"ko": 2,
+						"nl": 2
 					}
 				},
 				"systemctl-unset-environment": {
 					"status": {
 						"en": 2,
-						"ko": 2
+						"ko": 2,
+						"nl": 2
 					}
 				},
 				"systemctl-whoami": {
 					"status": {
 						"en": 2,
-						"ko": 2
+						"ko": 2,
+						"nl": 2
 					}
 				},
 				"systemd-ac-power": {
 					"status": {
 						"en": 2,
-						"ko": 2
+						"ko": 2,
+						"nl": 2
 					}
 				},
 				"systemd-analyze": {
 					"status": {
 						"en": 2,
 						"ko": 1,
+						"nl": 2,
 						"pl": 1
 					}
 				},
 				"systemd-analyze-calendar": {
 					"status": {
-						"en": 2
+						"en": 2,
+						"nl": 2
 					}
 				},
 				"systemd-ask-password": {
 					"status": {
 						"en": 2,
-						"ko": 1
+						"ko": 1,
+						"nl": 2
 					}
 				},
 				"systemd-cat": {
 					"status": {
 						"en": 2,
-						"ko": 1
+						"ko": 1,
+						"nl": 2
 					}
 				},
 				"systemd-cgls": {
 					"status": {
 						"en": 2,
-						"ko": 2
+						"ko": 2,
+						"nl": 2
 					}
 				},
 				"systemd-cgtop": {
@@ -63115,73 +63322,85 @@
 				"systemd-creds": {
 					"status": {
 						"en": 2,
-						"ko": 2
+						"ko": 2,
+						"nl": 2
 					}
 				},
 				"systemd-cryptenroll": {
 					"status": {
 						"en": 2,
-						"ko": 2
+						"ko": 2,
+						"nl": 2
 					}
 				},
 				"systemd-cryptsetup": {
 					"status": {
-						"en": 2
+						"en": 2,
+						"nl": 2
 					}
 				},
 				"systemd-delta": {
 					"status": {
 						"en": 2,
-						"ko": 2
+						"ko": 2,
+						"nl": 2
 					}
 				},
 				"systemd-detect-virt": {
 					"status": {
 						"en": 2,
-						"ko": 1
+						"ko": 1,
+						"nl": 2
 					}
 				},
 				"systemd-dissect": {
 					"status": {
 						"en": 2,
 						"es": 2,
-						"ko": 2
+						"ko": 2,
+						"nl": 2
 					}
 				},
 				"systemd-escape": {
 					"status": {
 						"en": 2,
-						"ko": 2
+						"ko": 2,
+						"nl": 2
 					}
 				},
 				"systemd-firstboot": {
 					"status": {
 						"en": 2,
-						"ko": 2
+						"ko": 2,
+						"nl": 2
 					}
 				},
 				"systemd-hwdb": {
 					"status": {
 						"en": 2,
-						"ko": 2
+						"ko": 2,
+						"nl": 2
 					}
 				},
 				"systemd-id128": {
 					"status": {
 						"en": 2,
-						"ko": 2
+						"ko": 2,
+						"nl": 2
 					}
 				},
 				"systemd-inhibit": {
 					"status": {
 						"en": 2,
-						"ko": 2
+						"ko": 2,
+						"nl": 2
 					}
 				},
 				"systemd-machine-id-setup": {
 					"status": {
 						"en": 2,
-						"ko": 2
+						"ko": 2,
+						"nl": 2
 					}
 				},
 				"systemd-mount": {
@@ -63195,25 +63414,29 @@
 				"systemd-notify": {
 					"status": {
 						"en": 2,
-						"ko": 2
+						"ko": 2,
+						"nl": 2
 					}
 				},
 				"systemd-nspawn": {
 					"status": {
 						"en": 2,
-						"ko": 2
+						"ko": 2,
+						"nl": 2
 					}
 				},
 				"systemd-path": {
 					"status": {
 						"en": 2,
-						"ko": 2
+						"ko": 2,
+						"nl": 2
 					}
 				},
 				"systemd-repart": {
 					"status": {
 						"en": 2,
-						"ko": 2
+						"ko": 2,
+						"nl": 2
 					}
 				},
 				"systemd-resolve": {
@@ -63227,6 +63450,7 @@
 					"status": {
 						"en": 2,
 						"ko": 2,
+						"nl": 2,
 						"pl": 2,
 						"pt_BR": 2
 					}
@@ -63234,13 +63458,15 @@
 				"systemd-socket-activate": {
 					"status": {
 						"en": 2,
-						"ko": 2
+						"ko": 2,
+						"nl": 2
 					}
 				},
 				"systemd-stdio-bridge": {
 					"status": {
 						"en": 2,
-						"ko": 2
+						"ko": 2,
+						"nl": 2
 					}
 				},
 				"systemd-sysext": {
@@ -63259,20 +63485,23 @@
 				"systemd-sysusers": {
 					"status": {
 						"en": 2,
-						"ko": 1
+						"ko": 1,
+						"nl": 2
 					}
 				},
 				"systemd-tmpfiles": {
 					"status": {
 						"en": 2,
 						"es": 1,
-						"ko": 1
+						"ko": 1,
+						"nl": 2
 					}
 				},
 				"systemd-tty-ask-password-agent": {
 					"status": {
 						"en": 2,
-						"ko": 2
+						"ko": 2,
+						"nl": 2
 					}
 				},
 				"systemd-umount": {
