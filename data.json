@@ -1,5 +1,5 @@
 {
-	"last_update": "Friday, 25-Dec-26 01:00:13 CET",
+	"last_update": "Saturday, 26-Dec-26 01:00:13 CET",
 	"languages": [
 		"en",
 		"ar",
@@ -13568,7 +13568,8 @@
 						"en": 2,
 						"ko": 1,
 						"nl": 2,
-						"pt_BR": 1
+						"pt_BR": 1,
+						"ru": 2
 					}
 				},
 				"fossil-add": {
@@ -13576,7 +13577,8 @@
 						"en": 2,
 						"ko": 2,
 						"nl": 2,
-						"pt_BR": 2
+						"pt_BR": 2,
+						"ru": 2
 					}
 				},
 				"fossil-ci": {
@@ -13632,7 +13634,8 @@
 						"es": 2,
 						"ko": 2,
 						"nl": 2,
-						"pt_BR": 2
+						"pt_BR": 2,
+						"ru": 2
 					}
 				},
 				"fossil-delete": {
@@ -13641,7 +13644,8 @@
 						"es": 2,
 						"ko": 2,
 						"nl": 2,
-						"pt_BR": 2
+						"pt_BR": 2,
+						"ru": 2
 					}
 				},
 				"fossil-forget": {
@@ -13683,7 +13687,8 @@
 						"es": 2,
 						"ko": 2,
 						"nl": 2,
-						"pt_BR": 2
+						"pt_BR": 2,
+						"ru": 2
 					}
 				},
 				"fossil-new": {
@@ -17051,7 +17056,8 @@
 						"ja": 2,
 						"ko": 2,
 						"ru": 2,
-						"tr": 2
+						"tr": 2,
+						"zh": 2
 					}
 				},
 				"git-show-tree": {
@@ -17394,7 +17400,8 @@
 						"it": 2,
 						"ja": 2,
 						"ko": 1,
-						"tr": 2
+						"tr": 2,
+						"zh": 2
 					}
 				},
 				"git-write-tree": {
@@ -19182,7 +19189,8 @@
 						"it": 2,
 						"ko": 2,
 						"nl": 2,
-						"pt_BR": 2
+						"pt_BR": 2,
+						"ru": 2
 					}
 				},
 				"helm-install": {
@@ -19190,7 +19198,8 @@
 						"en": 2,
 						"es": 2,
 						"ko": 2,
-						"nl": 2
+						"nl": 2,
+						"ru": 2
 					}
 				},
 				"helm-list": {
@@ -19221,13 +19230,15 @@
 				"helm-upgrade": {
 					"status": {
 						"en": 2,
-						"nl": 2
+						"nl": 2,
+						"ru": 2
 					}
 				},
 				"helmfile": {
 					"status": {
 						"en": 2,
-						"ko": 2
+						"ko": 2,
+						"ru": 2
 					}
 				},
 				"help": {
@@ -39064,6 +39075,7 @@
 				"sniff.py": {
 					"status": {
 						"en": 2,
+						"es": 2,
 						"ko": 2,
 						"nl": 2
 					}
