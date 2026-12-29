@@ -1,5 +1,5 @@
 {
-	"last_update": "Monday, 28-Dec-26 01:00:14 CET",
+	"last_update": "Tuesday, 29-Dec-26 01:00:13 CET",
 	"languages": [
 		"en",
 		"ar",
@@ -8785,6 +8785,7 @@
 				},
 				"curl": {
 					"status": {
+						"ar": 2,
 						"de": 2,
 						"en": 2,
 						"fa": 2,
@@ -16453,6 +16454,11 @@
 						"ko": 2
 					}
 				},
+				"git-graph": {
+					"status": {
+						"en": 2
+					}
+				},
 				"git-grep": {
 					"status": {
 						"en": 2,
@@ -16879,7 +16885,8 @@
 					"status": {
 						"en": 2,
 						"ja": 2,
-						"ko": 2
+						"ko": 2,
+						"zh": 2
 					}
 				},
 				"git-reauthor": {
@@ -17552,7 +17559,8 @@
 					"status": {
 						"en": 2,
 						"ja": 2,
-						"ko": 2
+						"ko": 2,
+						"zh": 2
 					}
 				},
 				"gita": {
@@ -24346,7 +24354,8 @@
 						"en": 2,
 						"ko": 2,
 						"nl": 2,
-						"ru": 2
+						"ru": 2,
+						"zh": 2
 					}
 				},
 				"kubectl-api-versions": {
@@ -24665,7 +24674,8 @@
 					"status": {
 						"en": 2,
 						"ko": 2,
-						"nl": 2
+						"nl": 2,
+						"zh": 2
 					}
 				},
 				"kubectl-wait": {
@@ -34660,6 +34670,11 @@
 						"ru": 2
 					}
 				},
+				"podman-search": {
+					"status": {
+						"en": 2
+					}
+				},
 				"podman-tag": {
 					"status": {
 						"en": 2
@@ -39229,6 +39244,7 @@
 				"slim": {
 					"status": {
 						"en": 2,
+						"es": 2,
 						"ko": 2,
 						"nl": 2
 					}
@@ -48536,6 +48552,11 @@
 					"status": {
 						"en": 2,
 						"ru": 2
+					}
+				},
+				"apt-build-dep": {
+					"status": {
+						"en": 2
 					}
 				},
 				"apt-cache": {
