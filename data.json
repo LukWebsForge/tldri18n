@@ -1,5 +1,5 @@
 {
-	"last_update": "Tuesday, 29-Dec-26 01:00:13 CET",
+	"last_update": "Wednesday, 30-Dec-26 01:00:13 CET",
 	"languages": [
 		"en",
 		"ar",
@@ -47506,7 +47506,7 @@
 				"ml": 9,
 				"nb": 3,
 				"ne": 3,
-				"nl": 34,
+				"nl": 38,
 				"no": 3,
 				"pl": 8,
 				"pt_BR": 12,
@@ -48545,12 +48545,14 @@
 				"apt-autoclean": {
 					"status": {
 						"en": 2,
+						"nl": 2,
 						"ru": 2
 					}
 				},
 				"apt-autoremove": {
 					"status": {
 						"en": 2,
+						"nl": 2,
 						"ru": 2
 					}
 				},
@@ -48570,6 +48572,7 @@
 						"id": 2,
 						"it": 2,
 						"ko": 2,
+						"nl": 2,
 						"pl": 2,
 						"pt_BR": 2,
 						"ru": 2,
@@ -48580,12 +48583,14 @@
 				"apt-changelog": {
 					"status": {
 						"en": 2,
+						"nl": 2,
 						"ru": 2
 					}
 				},
 				"apt-clean": {
 					"status": {
 						"en": 2,
+						"nl": 2,
 						"ru": 2
 					}
 				},
@@ -48596,6 +48601,7 @@
 						"es": 2,
 						"it": 2,
 						"ko": 2,
+						"nl": 2,
 						"ru": 2,
 						"zh": 2
 					}
@@ -48603,12 +48609,14 @@
 				"apt-depends": {
 					"status": {
 						"en": 2,
+						"nl": 2,
 						"ru": 2
 					}
 				},
 				"apt-download": {
 					"status": {
 						"en": 2,
+						"nl": 2,
 						"ru": 2
 					}
 				},
@@ -48623,6 +48631,7 @@
 						"id": 2,
 						"it": 2,
 						"ko": 2,
+						"nl": 2,
 						"pl": 2,
 						"pt_BR": 2,
 						"ru": 2,
@@ -48633,6 +48642,7 @@
 				"apt-full-upgrade": {
 					"status": {
 						"en": 2,
+						"nl": 2,
 						"ru": 2
 					}
 				},
@@ -48681,6 +48691,7 @@
 						"id": 2,
 						"it": 2,
 						"ko": 2,
+						"nl": 2,
 						"pl": 2,
 						"pt_BR": 2,
 						"ru": 2,
@@ -48694,6 +48705,7 @@
 						"es": 2,
 						"it": 2,
 						"ko": 2,
+						"nl": 2,
 						"ru": 2
 					}
 				},
@@ -48707,6 +48719,7 @@
 						"id": 2,
 						"it": 2,
 						"ko": 2,
+						"nl": 2,
 						"pl": 2,
 						"pt_BR": 2,
 						"ru": 2,
@@ -48719,6 +48732,7 @@
 						"es": 2,
 						"it": 2,
 						"ko": 2,
+						"nl": 2,
 						"pl": 2,
 						"ru": 2,
 						"uk": 2
@@ -48726,76 +48740,89 @@
 				},
 				"apt-policy": {
 					"status": {
-						"en": 2
+						"en": 2,
+						"nl": 2
 					}
 				},
 				"apt-purge": {
 					"status": {
 						"en": 2,
+						"nl": 2,
 						"ru": 2
 					}
 				},
 				"apt-rdepends": {
 					"status": {
-						"en": 2
+						"en": 2,
+						"nl": 2
 					}
 				},
 				"apt-reinstall": {
 					"status": {
 						"en": 2,
+						"nl": 2,
 						"ru": 2
 					}
 				},
 				"apt-remove": {
 					"status": {
 						"en": 2,
+						"nl": 2,
 						"ru": 2
 					}
 				},
 				"apt-search": {
 					"status": {
 						"en": 2,
+						"nl": 2,
 						"ru": 2
 					}
 				},
 				"apt-show": {
 					"status": {
 						"en": 2,
+						"nl": 2,
 						"ru": 2
 					}
 				},
 				"apt-showsrc": {
 					"status": {
 						"en": 2,
+						"nl": 2,
 						"ru": 2
 					}
 				},
 				"apt-source": {
 					"status": {
-						"en": 2
+						"en": 2,
+						"nl": 2
 					}
 				},
 				"apt-update": {
 					"status": {
 						"en": 2,
+						"nl": 2,
 						"ru": 2
 					}
 				},
 				"apt-upgrade": {
 					"status": {
 						"en": 2,
+						"nl": 2,
 						"ru": 2
 					}
 				},
 				"apt-why": {
 					"status": {
 						"en": 2,
+						"nl": 2,
 						"ru": 2
 					}
 				},
 				"apt-why-not": {
 					"status": {
 						"en": 2,
+						"nl": 2,
 						"ru": 2
 					}
 				},
@@ -58974,72 +59001,86 @@
 				"pct": {
 					"status": {
 						"en": 2,
-						"it": 2
+						"it": 2,
+						"nl": 2
 					}
 				},
 				"pct-clone": {
 					"status": {
-						"en": 2
+						"en": 2,
+						"nl": 2
 					}
 				},
 				"pct-config": {
 					"status": {
-						"en": 2
+						"en": 2,
+						"nl": 2
 					}
 				},
 				"pct-console": {
 					"status": {
-						"en": 2
+						"en": 2,
+						"nl": 2
 					}
 				},
 				"pct-cpusets": {
 					"status": {
-						"en": 2
+						"en": 2,
+						"nl": 2
 					}
 				},
 				"pct-create": {
 					"status": {
-						"en": 2
+						"en": 2,
+						"nl": 2
 					}
 				},
 				"pct-delsnapshot": {
 					"status": {
-						"en": 2
+						"en": 2,
+						"nl": 2
 					}
 				},
 				"pct-destroy": {
 					"status": {
-						"en": 2
+						"en": 2,
+						"nl": 2
 					}
 				},
 				"pct-enter": {
 					"status": {
-						"en": 2
+						"en": 2,
+						"nl": 2
 					}
 				},
 				"pct-exec": {
 					"status": {
-						"en": 2
+						"en": 2,
+						"nl": 2
 					}
 				},
 				"pct-fsck": {
 					"status": {
-						"en": 2
+						"en": 2,
+						"nl": 2
 					}
 				},
 				"pct-list": {
 					"status": {
-						"en": 2
+						"en": 2,
+						"nl": 2
 					}
 				},
 				"pct-listsnapshot": {
 					"status": {
-						"en": 2
+						"en": 2,
+						"nl": 2
 					}
 				},
 				"pct-mount": {
 					"status": {
-						"en": 2
+						"en": 2,
+						"nl": 2
 					}
 				},
 				"pct-move-volume": {
@@ -59098,67 +59139,80 @@
 				},
 				"pct-pull": {
 					"status": {
-						"en": 2
+						"en": 2,
+						"nl": 2
 					}
 				},
 				"pct-push": {
 					"status": {
-						"en": 2
+						"en": 2,
+						"nl": 2
 					}
 				},
 				"pct-reboot": {
 					"status": {
-						"en": 2
+						"en": 2,
+						"nl": 2
 					}
 				},
 				"pct-resize": {
 					"status": {
-						"en": 2
+						"en": 2,
+						"nl": 2
 					}
 				},
 				"pct-rollback": {
 					"status": {
-						"en": 2
+						"en": 2,
+						"nl": 2
 					}
 				},
 				"pct-set": {
 					"status": {
-						"en": 2
+						"en": 2,
+						"nl": 2
 					}
 				},
 				"pct-shutdown": {
 					"status": {
-						"en": 2
+						"en": 2,
+						"nl": 2
 					}
 				},
 				"pct-snapshot": {
 					"status": {
-						"en": 2
+						"en": 2,
+						"nl": 2
 					}
 				},
 				"pct-start": {
 					"status": {
-						"en": 2
+						"en": 2,
+						"nl": 2
 					}
 				},
 				"pct-status": {
 					"status": {
-						"en": 2
+						"en": 2,
+						"nl": 2
 					}
 				},
 				"pct-stop": {
 					"status": {
-						"en": 2
+						"en": 2,
+						"nl": 2
 					}
 				},
 				"pct-template": {
 					"status": {
-						"en": 2
+						"en": 2,
+						"nl": 2
 					}
 				},
 				"pct-unmount": {
 					"status": {
-						"en": 2
+						"en": 2,
+						"nl": 2
 					}
 				},
 				"pdbedit": {
@@ -60419,28 +60473,32 @@
 					"status": {
 						"en": 2,
 						"es": 1,
-						"ko": 1
+						"ko": 1,
+						"nl": 2
 					}
 				},
 				"qm-clone": {
 					"status": {
 						"en": 2,
 						"es": 2,
-						"ko": 2
+						"ko": 2,
+						"nl": 2
 					}
 				},
 				"qm-cloudinit": {
 					"status": {
 						"en": 2,
 						"es": 2,
-						"ko": 2
+						"ko": 2,
+						"nl": 2
 					}
 				},
 				"qm-config": {
 					"status": {
 						"en": 2,
 						"es": 2,
-						"ko": 2
+						"ko": 2,
+						"nl": 2
 					}
 				},
 				"qm-create": {
@@ -60448,21 +60506,24 @@
 						"de": 1,
 						"en": 2,
 						"es": 1,
-						"ko": 1
+						"ko": 1,
+						"nl": 2
 					}
 				},
 				"qm-delsnapshot": {
 					"status": {
 						"en": 2,
 						"es": 2,
-						"ko": 2
+						"ko": 2,
+						"nl": 2
 					}
 				},
 				"qm-destroy": {
 					"status": {
 						"en": 2,
 						"es": 2,
-						"ko": 2
+						"ko": 2,
+						"nl": 2
 					}
 				},
 				"qm-disk": {
@@ -60485,19 +60546,22 @@
 				},
 				"qm-guest-exec": {
 					"status": {
-						"en": 2
+						"en": 2,
+						"nl": 2
 					}
 				},
 				"qm-help": {
 					"status": {
 						"en": 2,
 						"es": 2,
-						"ko": 2
+						"ko": 2,
+						"nl": 2
 					}
 				},
 				"qm-import": {
 					"status": {
-						"en": 2
+						"en": 2,
+						"nl": 2
 					}
 				},
 				"qm-importdisk": {
@@ -60549,35 +60613,40 @@
 				},
 				"qm-importovf": {
 					"status": {
-						"en": 2
+						"en": 2,
+						"nl": 2
 					}
 				},
 				"qm-list": {
 					"status": {
 						"en": 2,
 						"es": 2,
-						"ko": 2
+						"ko": 2,
+						"nl": 2
 					}
 				},
 				"qm-listsnapshot": {
 					"status": {
 						"en": 2,
 						"es": 2,
-						"ko": 2
+						"ko": 2,
+						"nl": 2
 					}
 				},
 				"qm-migrate": {
 					"status": {
 						"en": 2,
 						"es": 2,
-						"ko": 2
+						"ko": 2,
+						"nl": 2
 					}
 				},
 				"qm-monitor": {
 					"status": {
 						"en": 2,
 						"es": 2,
-						"ko": 2
+						"ko": 2,
+						"nl": 2
 					}
 				},
 				"qm-move-disk": {
@@ -60678,33 +60747,38 @@
 					"status": {
 						"en": 2,
 						"es": 2,
-						"ko": 2
+						"ko": 2,
+						"nl": 2
 					}
 				},
 				"qm-nbdstop": {
 					"status": {
 						"en": 2,
 						"es": 2,
-						"ko": 2
+						"ko": 2,
+						"nl": 2
 					}
 				},
 				"qm-pending": {
 					"status": {
 						"en": 2,
 						"es": 2,
-						"ko": 2
+						"ko": 2,
+						"nl": 2
 					}
 				},
 				"qm-reboot": {
 					"status": {
 						"en": 2,
 						"es": 2,
-						"ko": 2
+						"ko": 2,
+						"nl": 2
 					}
 				},
 				"qm-remote-migrate": {
 					"status": {
-						"en": 2
+						"en": 2,
+						"nl": 2
 					}
 				},
 				"qm-rescan": {
@@ -60758,7 +60832,8 @@
 					"status": {
 						"en": 2,
 						"es": 2,
-						"ko": 2
+						"ko": 2,
+						"nl": 2
 					}
 				},
 				"qm-resize": {
@@ -60812,47 +60887,54 @@
 					"status": {
 						"en": 2,
 						"es": 2,
-						"ko": 2
+						"ko": 2,
+						"nl": 2
 					}
 				},
 				"qm-rollback": {
 					"status": {
 						"en": 2,
 						"es": 2,
-						"ko": 2
+						"ko": 2,
+						"nl": 2
 					}
 				},
 				"qm-sendkey": {
 					"status": {
 						"en": 2,
 						"es": 2,
-						"ko": 2
+						"ko": 2,
+						"nl": 2
 					}
 				},
 				"qm-set": {
 					"status": {
-						"en": 2
+						"en": 2,
+						"nl": 2
 					}
 				},
 				"qm-showcmd": {
 					"status": {
 						"en": 2,
 						"es": 2,
-						"ko": 2
+						"ko": 2,
+						"nl": 2
 					}
 				},
 				"qm-shutdown": {
 					"status": {
 						"en": 2,
 						"es": 2,
-						"ko": 2
+						"ko": 2,
+						"nl": 2
 					}
 				},
 				"qm-snapshot": {
 					"status": {
 						"en": 2,
 						"es": 1,
-						"ko": 1
+						"ko": 1,
+						"nl": 2
 					}
 				},
 				"qm-start": {
@@ -60861,7 +60943,8 @@
 						"en": 2,
 						"es": 2,
 						"fr": 2,
-						"ko": 2
+						"ko": 2,
+						"nl": 2
 					}
 				},
 				"qm-status": {
@@ -60869,7 +60952,8 @@
 						"en": 2,
 						"es": 2,
 						"fr": 2,
-						"ko": 2
+						"ko": 2,
+						"nl": 2
 					}
 				},
 				"qm-stop": {
@@ -60877,26 +60961,30 @@
 						"en": 2,
 						"es": 2,
 						"fr": 2,
-						"ko": 2
+						"ko": 2,
+						"nl": 2
 					}
 				},
 				"qm-suspend": {
 					"status": {
 						"en": 2,
 						"es": 2,
-						"ko": 2
+						"ko": 2,
+						"nl": 2
 					}
 				},
 				"qm-template": {
 					"status": {
 						"en": 2,
 						"es": 2,
-						"ko": 2
+						"ko": 2,
+						"nl": 2
 					}
 				},
 				"qm-terminal": {
 					"status": {
-						"en": 2
+						"en": 2,
+						"nl": 2
 					}
 				},
 				"qm-unlink": {
@@ -60950,21 +61038,24 @@
 					"status": {
 						"en": 2,
 						"es": 2,
-						"ko": 2
+						"ko": 2,
+						"nl": 2
 					}
 				},
 				"qm-vncproxy": {
 					"status": {
 						"en": 2,
 						"es": 2,
-						"ko": 2
+						"ko": 2,
+						"nl": 2
 					}
 				},
 				"qm-wait": {
 					"status": {
 						"en": 2,
 						"es": 2,
-						"ko": 2
+						"ko": 2,
+						"nl": 2
 					}
 				},
 				"qmrestore": {
@@ -62611,6 +62702,11 @@
 					"status": {
 						"en": 2,
 						"ko": 2
+					}
+				},
+				"steamos-wifi-set-backend": {
+					"status": {
+						"en": 2
 					}
 				},
 				"steamosctl": {
@@ -65176,13 +65272,15 @@
 				},
 				"virt-admin": {
 					"status": {
-						"en": 2
+						"en": 2,
+						"nl": 2
 					}
 				},
 				"virt-clone": {
 					"status": {
 						"en": 2,
-						"ko": 2
+						"ko": 2,
+						"nl": 2
 					}
 				},
 				"virt-convert": {
@@ -65193,43 +65291,50 @@
 				"virt-install": {
 					"status": {
 						"en": 2,
-						"ko": 2
+						"ko": 2,
+						"nl": 2
 					}
 				},
 				"virt-manager": {
 					"status": {
 						"en": 2,
-						"ko": 2
+						"ko": 2,
+						"nl": 2
 					}
 				},
 				"virt-qemu-run": {
 					"status": {
 						"en": 2,
 						"es": 2,
-						"ko": 2
+						"ko": 2,
+						"nl": 2
 					}
 				},
 				"virt-sparsify": {
 					"status": {
 						"en": 2,
-						"ko": 1
+						"ko": 1,
+						"nl": 2
 					}
 				},
 				"virt-sysprep": {
 					"status": {
 						"en": 2,
-						"ko": 1
+						"ko": 1,
+						"nl": 2
 					}
 				},
 				"virt-what": {
 					"status": {
-						"en": 2
+						"en": 2,
+						"nl": 2
 					}
 				},
 				"virt-xml": {
 					"status": {
 						"en": 2,
-						"ko": 2
+						"ko": 2,
+						"nl": 2
 					}
 				},
 				"virt-xml-validate": {
