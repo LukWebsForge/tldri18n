@@ -1,5 +1,5 @@
 {
-	"last_update": "Thursday, 31-Dec-26 01:00:13 CET",
+	"last_update": "Friday, 01-Jan-27 01:00:12 CET",
 	"languages": [
 		"en",
 		"ar",
@@ -17337,6 +17337,7 @@
 						"ko": 2,
 						"pt_BR": 2,
 						"ru": 2,
+						"ta": 2,
 						"tr": 2,
 						"uk": 1,
 						"zh": 1
@@ -48624,6 +48625,11 @@
 						"en": 2,
 						"nl": 2,
 						"ru": 2
+					}
+				},
+				"apt-edit-sources": {
+					"status": {
+						"en": 2
 					}
 				},
 				"apt-file": {
